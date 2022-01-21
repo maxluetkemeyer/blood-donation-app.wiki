@@ -77,7 +77,7 @@ Nach dem Absenden der Terminanfrage kann der User zum "Homescreen" zurückkehren
 #### 1.2.3. Fragenbearbeitung
 ***Hier Prozess der FAQ/Sicherheitsfragen-Bearbeitung erläutern***
 # 2. <a id="datenmodelle">Datenmodelle</a>
-In diesem Abschnitt wird auf die Datenbankmoelle eingegangen. So werden die Datensätze des Backends dargestellt und auf die jeweiligen Merkmale eingegangen.
+In diesem Abschnitt wird auf die Datenbankmodelle eingegangen. So werden die Datensätze des Backends dargestellt und auf die jeweiligen Merkmale eingegangen.
 ### 2.1. FAQ
 
 ### 2.2. Sicherheitsfragen
