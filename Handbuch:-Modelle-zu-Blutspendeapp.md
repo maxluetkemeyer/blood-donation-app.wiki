@@ -1,6 +1,6 @@
 # Modelle zu Blutspendeapp
 <ol type="1"> 
-<li>[Prozessmodelle](https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch%3A-Modelle-zu-Blutspendeapp/_edit#1-prozessmodelle)</li>
+<li><a href="#prozessmodelle">Prozessmodelle</a></li>
 <ol type="1">
 <li>App Modelle</li>
 <ol type="1">
@@ -14,20 +14,20 @@
 <li>Fragenbearbeitung</li>
 </ol>
 </ol>
-<li>Datenmodelle</li>
+<li><a href="#datenmodelle">Datenmodelle</a></li>
 <ol type="1">
 <li>FAQ</li>
 <li>Sicherheitsfragen</li>
 <li>Termindaten</li>
 </ol>
-<li>Konzeptmodelle</li>
+<li><a href="#konzeptmodelle">Konzeptmodelle</a></li>
 <ol type="1">
 <li>Verbindunsmodell/Distributionsmodell</li>
 </ol>
 </ol>
 </ol>
 
-# 1. Prozessmodelle
+# 1.  <a id="prozessmodelle">Prozessmodelle</a>
 In diesem Abschnitt werden die einzelnen Prozesse erläutert und dargestellt.
 ### 1.1. App Modelle
 #### 1.1.1. Gesamtfunktionalität
@@ -76,7 +76,7 @@ Nach dem Absenden der Terminanfrage kann der User zum "Homescreen" zurückkehren
 ***Hier Prozess beschreiben wie die Bearbeitung von Terminanfragen verläuft***
 #### 1.2.3. Fragenbearbeitung
 ***Hier Prozess der FAQ/Sicherheitsfragen-Bearbeitung erläutern***
-# 2. Datenmodelle
+# 2. <a id="datenmodelle">Datenmodelle</a>
 In diesem Abschnitt wird auf die Datenbankmoelle eingegangen. So werden die Datensätze des Backends dargestellt und auf die jeweiligen Merkmale eingegangen.
 ### 2.1. FAQ
 
@@ -84,7 +84,7 @@ In diesem Abschnitt wird auf die Datenbankmoelle eingegangen. So werden die Date
 
 ### 2.3. Termindaten
 
-# 3. Konzeptmodelle
+# 3. <a id="konzeptmodelle">Konzeptmodelle</a>
 
 ### 3.1. Verbindungsmodell/Distributionsmodell
 ***Darstellen wie Server mit Endgerät kommuniziert. Siehe z.B. Folie aus der Zwischenpräsentation***
