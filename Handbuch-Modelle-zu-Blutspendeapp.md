@@ -80,9 +80,11 @@ Nach dem Absenden der Terminanfrage kann der User zum "Homescreen" zurückkehren
 # 2. <a id="datenmodelle">Datenmodelle</a>
 In diesem Abschnitt wird auf die Datenbankmodelle eingegangen. So werden die Datensätze des Backends dargestellt und auf die jeweiligen Merkmale eingegangen.
 ### 2.1. FAQ
-
+***Bild Einfügen***<br>
+Die FAQ (Freuquently Asked Questions) items können in mehreren Sprachen abgespeichert und angepasst werden. Dabei hat jede Frage eine ID und auch eine Position an der sie am Ende zu sehen ist. Zu dieser Entität werden dann, abhängig davon wie viele Sprachen eingerichtet wurden, die passende Anzahl an Übersetzungsfragen erzuegt. Diese haben wieder eine ID. Natürlich beinhaltet diese Entität die Frage, in diesem Fall als "head" bezeichnet, und eine Antwort, der "body". Zu dem wird die jeweilige Sprache abgespeichert.
 ### 2.2. Sicherheitsfragen
-
+***Bild einfügen***<br>
+Die Sicherheitsfragen die im Buchungsprozess verwendet werden verhalten sich ähnlich zu den FAQ items.
 ### 2.3. Termindaten
 
 # 3. <a id="konzeptmodelle">Konzeptmodelle</a>
@@ -94,5 +96,5 @@ In diesem Abschnitt wird auf die Datenbankmodelle eingegangen. So werden die Dat
 ***Welche Methoden haben wir zum Testen verwendet? <br>
 Warum haben wir diese verwendet?<br>
 Welche Fälle decken wir damit ab?<br>
-Welche Fälle decken wir nicht damit ab?
+Welche Fälle decken wir nicht damit ab?***
 
