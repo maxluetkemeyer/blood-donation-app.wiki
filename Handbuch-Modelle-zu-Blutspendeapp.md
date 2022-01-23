@@ -23,6 +23,7 @@
 <li><a href="#konzeptmodelle">Konzeptmodelle</a></li>
 <ol type="1">
 <li>Verbindunsmodell/Distributionsmodell</li>
+<li>Testmodelle</li>
 </ol>
 </ol>
 </ol>
@@ -89,5 +90,9 @@ In diesem Abschnitt wird auf die Datenbankmodelle eingegangen. So werden die Dat
 ### 3.1. Verbindungsmodell/Distributionsmodell
 ***Darstellen wie Server mit Endgerät kommuniziert. Siehe z.B. Folie aus der Zwischenpräsentation***
 
-
+### 3.2. Testmodelle
+***Welche Methoden haben wir zum Testen verwendet? <br>
+Warum haben wir diese verwendet?<br>
+Welche Fälle decken wir damit ab?<br>
+Welche Fälle decken wir nicht damit ab?
 
