@@ -2,7 +2,7 @@
 <br>
 Quicklinks zu den einzelnen Seiten:<br>
 <ul>
-<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Anpassung-Erste-Konfiguration-App(Organisation)">Handbuch: Anpassung | Erste Konfiguration App(Organisation)</a> [Not started][Contributors: ]</li>
+<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Anpassung- Erste-Konfiguration-App(Organisation)">Handbuch: Anpassung | Erste Konfiguration App(Organisation)</a> [Not started][Contributors: ]</li>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-Admininterface">Handbuch: Benutzeranleitung Admininterface</a> [Not started][Contributors: ]</li>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-App">Handbuch: Benutzeranleitung-App</a> [In progress][Contributors: Niels]</li>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Deployment-Rollout-als-Organisation">Handbuch: Deployment | Rollout als Organisation</a> [Not started][Contributors: ]</li>
