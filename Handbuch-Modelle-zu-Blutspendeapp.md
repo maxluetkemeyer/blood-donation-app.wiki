@@ -102,6 +102,7 @@ Der Termin beinhaltet Attribute wie ID, den Startzeitpunkt und die Dauer. Zu ein
 <li>Ob die Person schon Blut gespendet hat</li>
 <li>Telefonnummer</li>
 </ul>
+
 # 3. <a id="konzeptmodelle">Konzeptmodelle</a>
 
 ### 3.1. Verbindungsmodell/Distributionsmodell
