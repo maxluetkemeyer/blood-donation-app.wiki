@@ -84,9 +84,24 @@ In diesem Abschnitt wird auf die Datenbankmodelle eingegangen. So werden die Dat
 Die FAQ (Freuquently Asked Questions) items können in mehreren Sprachen abgespeichert und angepasst werden. Dabei hat jede Frage eine ID und auch eine Position an der sie am Ende zu sehen ist. Zu dieser Entität werden dann, abhängig davon wie viele Sprachen eingerichtet wurden, die passende Anzahl an Übersetzungsfragen erzuegt. Diese haben wieder eine ID. Natürlich beinhaltet diese Entität die Frage, in diesem Fall als "head" bezeichnet, und eine Antwort, der "body". Zu dem wird die jeweilige Sprache abgespeichert.
 ### 2.2. Sicherheitsfragen
 ***Bild einfügen***<br>
-Die Sicherheitsfragen die im Buchungsprozess verwendet werden verhalten sich ähnlich zu den FAQ items.
+Die Sicherheitsfragen die im Buchungsprozess verwendet werden verhalten sich ähnlich zu den FAQ items. Die einzelnen Fragen haben haben eine ID eine Position und einen Indikator, ob die Eingabe "ja" richtig ist. Für die einzelnen Textelemente werden wieder je nach Sprachauswahl entsprechende Übersetzungsentität erstellt. Unterschied zu den FAQ Fragen ist: Der "head" enthält die Fragen überschrift und der "body" enthält die spezifische Frage.
 ### 2.3. Termindaten
-
+***Bild einfügen***<br>
+Das Modell für die Termine beinhaltet drei Entitäten.<br>
+<ul>
+<li>Termin an sich</li>
+<li>Die Buchungsanfrage</li>
+<li>Die Person die den termin gebucht hat</li>
+</ul>
+Der Termin beinhaltet Attribute wie ID, den Startzeitpunkt und die Dauer. Zu einem Termin kann keine oder eine Buchungsanfrage zugeordnet werde. Eine Buchungsanfrage besteht aus einer ID, dem Zeitpunkt der Erstellung und dem aktuellen Status. Gleichermaßen kann einem Termin eine oder keine Person zugeordnet werden. Folgende Attribute sind für eine Person notwendig: <br>
+<ul>
+<li>ID</li>
+<li>Name</li>
+<li>Geburtsdatum</li>
+<li>Geschlecht</li>
+<li>Ob die Person schon Blut gespendet hat</li>
+<li>Telefonnummer</li>
+</ul>
 # 3. <a id="konzeptmodelle">Konzeptmodelle</a>
 
 ### 3.1. Verbindungsmodell/Distributionsmodell
