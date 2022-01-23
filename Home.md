@@ -5,7 +5,7 @@ Quicklinks zu den einzelnen Seiten:<br>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Anpassung- Erste-Konfiguration-App(Organisation)">Handbuch: Anpassung | Erste Konfiguration App(Organisation)</a> [Not started][Contributors: ]</li>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-Admininterface">Handbuch: Benutzeranleitung Admininterface</a> [Not started][Contributors: ]</li>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-App">Handbuch: Benutzeranleitung-App</a> [In progress][Contributors: Niels]</li>
-<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Deployment-Rollout-als-Organisation">Handbuch: Deployment | Rollout als Organisation</a> [Not started][Contributors: ]</li>
+<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Deployment-Rollout-als-Organisation">Handbuch: Deployment | Rollout als Organisation</a> [In progress][Contributors: LukasJ]</li>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Installationsanweisung-Admininterface(GitHub)">Handbuch: Installationsanweisung Admininterface(GitHub)</a> [Not started][Contributors: ]</li>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch Installationsanweisung-App(GitHub)">Handbuch: Installationsanweisung App(GitHub)</a> [Not started][Contributors: ]</li>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Installationsanweisung-Backend">Handbuch Installationsanweisung Backend</a> [Not started][Contributors: ]</li>
