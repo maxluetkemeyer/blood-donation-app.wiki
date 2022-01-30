@@ -46,27 +46,27 @@ Es wird empfholen, die App immer auf den neuesten Stand zu halten und Updates zu
 <ol type="1">
     <li>Onboarding Screen</li>
     <br>
-        <p> Der <b>Onboarding Screen</b> dient in erster Linie dazu den Nutzer zu begrüßen und ihn über Neuerungen innerhalb des UKM-Blutspendezentrums zu informieren. Darüberhinaus kann er einen zusätzlichen Wissenstransfer genutzt werden, bspw. um kurz und verständlich das Blutgruppensystem des menschlichen Körpers zu erklären. Der <b>Onboarding Screen</b> erscheint ehe es zum Homebildschirm der App geht. Es gibt auch die Möglichkeit ihn zu überspringen ohne sich alle Seiten durchzulesen und somit direkt in die App zu gelangen. </p>
+        <p> Der <b>Onboarding Screen</b> dient in erster Linie dazu die Nutzer zu begrüßen und sie über Neuerungen innerhalb des UKM-Blutspendezentrums zu informieren. Darüberhinaus kann er für einen zusätzlichen Wissenstransfer genutzt werden, bspw. um kurz und verständlich das Blutgruppensystem des menschlichen Körpers zu erklären. Der <b>Onboarding Screen</b> erscheint ehe es zum Homebildschirm der App geht. Es gibt auch die Möglichkeit ihn zu überspringen ohne sich vorher alle Seiten durchlesen zu müssen und somit direkt in die App zu gelangen. </p>
     <li>Homescreen (Start Button)</li>
     <br>
-    <p><b>Text hier einfügen</p>
+    <p><b>Text hier einfügen</b></p>
     <li>Terminbuchung/Appointments</li>
     <br>
-    <p><b>Text hier einfügen</p>
+    <p><b>Text hier einfügen</b></p>
     <li>Karte/Map</li>
     <br>
-    <p><b>Text hier einfügen</p>
+        <p>Die Kartenfunktion dient zur besseren Orientierung. Neben der hinterlegten Adresse des Gebäudes der Institution gibt es auch eine Navigationsfunktion. Hierfür klickt man einfach auf die angegebene Adresse und wird dann zu dem lokal auf seinem Smartphone/Tablet hinterlegten Navigationsprovider weitergeleitet und kann eine Routenführung starten. Zusätzlich soll sie den Nutzern eine vorab Hilfestellung geben, damit sich diese vor Wahrnehmung ihres Termins ein erstes Bild von dem Gebäude (sowohl von aussen als auch von innen) machen können. </p>
     <li>FAQ</li>
     <br>
-    <p><b>Text hier einfügen</p>
+    <p>Das FAQ (=Frequently Asked Questions) ist eine Sammlung häufig gestellter Fragen mit den dazugehörigen Antworten. Die Nutzer der App haben durch das FAQ die Gelegenheit, bei aufkommenden Fragen (insbesondere vor der Terminbuchung oder dem Antreten der Blutspende) sich zu informieren.</p>
     <li>Sidemenu (drei Punktemenü)</li>
     <br>
     <ol type="a">
         <li>Your Data</li>
         <br>
-        <p><b>Text hier einfügen</p>
+        <p>Der Abschnitt dient der Bearbeitung der persönlichen Daten. Diese Daten, werden lediglich lokal auf dem eigenen Gerät gespeichert. Sie können dafür genutzt werden, bei der nächsten Terminbuchung wieder verwendet zu werden und können bei möglichen Falschangaben hier bearbeitet werden. Bei den Daten handelt es sich um den Vor- und Zunamen der Nutzer, sowie dem Geburtstdatum. Bei der Buchung eines Termins sind diese Daten Pflichtangaben.</p>
         <li>Imprint</li>  
         <br>
-        <p><b>Text hier einfügen</p>
+        <p>Das Impressum ist in erster Linie eine Kennzeichnung der Verantworlichen und dient vor allem dem Verbraucherschutz. Die Nutzer haben durch die gemachten Angaben die Möglichkeit, die angebotenen Dienste auf Seriösität zu prüfen, ehe diese in Anspruch genommen werden.</p>
     </ol>
 </ol>
