@@ -147,3 +147,47 @@ None
 * **Notes:**
 
   <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+
+### 1.1.3 Terminstatus anzeigen
+
+* **URL**
+
+  /appointment_status
+
+* **Methoden:**
+  
+
+  `GET`
+  
+*  **URL Parameter**
+
+  **Required:**
+ 
+   `id=[Integer]`
+
+
+* **Sample Success Response:**
+  
+
+  * **Code:** 200 <br />
+    **Content:** 
+```json
+[
+    {
+        "id": 1,
+        "request": {
+            "id": 1,
+            "created": "2022-02-15T11:57:13.094841Z",
+            "status": "requested"
+        }
+    }
+]
+```
+
+ 
+* **Error Response:**
+
+
+* **Notes:**
+
+  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
