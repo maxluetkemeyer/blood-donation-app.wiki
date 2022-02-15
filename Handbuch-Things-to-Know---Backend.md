@@ -12,17 +12,13 @@ Dokumentation Endpunkte
 <details>
 <summary> Details </summary>
 
-* **URL**
+| | |
+| ----------- | ----------- |
+| URL | /appointments?date=YYYY-MM-DD |
+| Methoden | `GET` |
+| URL Parameter | Benötigt: `date=[dateField]` |
 
-  /appointments?date=YYYY-MM-DD
-
-* **Methoden:** `GET`
-  
-*  **URL Parameter**
-
-   **Required:** `date=[dateField]`
-
-* **Sample Success Response:**
+* **Erfolgreiche Anfrage:**
   
 
   * **Code:** 200 <br />
@@ -45,7 +41,7 @@ Dokumentation Endpunkte
 ```
 
  
-* **Error Response:**
+* **Fehlermeldung:**
 
 
 * **Notes:**
@@ -56,17 +52,17 @@ Dokumentation Endpunkte
 
 ### 1.1.2 Termin buchen
 
-* **URL**
+<details>
+<summary> Details </summary>
 
-  /appointment
+| | |
+| ----------- | ----------- |
+| URL | /appointment |
+| Methoden | `POST` |
+| URL Parameter |  |
 
-* **Methoden:** `POST`
-  
-*  **URL Parameter** 
 
-   **None**
-
-* **Sample Call:**
+* **Beispielanfrage:**
 ```json
  {
     "id": 1,
@@ -88,7 +84,7 @@ Dokumentation Endpunkte
 }
 ```
 
-* **Sample Success Response:**
+* **Erfolgreiche Anfrage:**
   
 
   * **Code:** 200 <br />
@@ -115,7 +111,7 @@ Dokumentation Endpunkte
 ```
 
  
-* **Error Response:**
+* **Fehlermeldung:**
 
   * **Code:** 400 BAD REQUEST <br />
     **Content:** 
@@ -126,30 +122,24 @@ Dokumentation Endpunkte
 }
 ```
 
-  OR
-
-  * **Code:** 422 UNPROCESSABLE ENTRY <br />
-    **Content:** `{ error : "Email Invalid" }`
-
-
 * **Notes:**
 
   <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
+</details>
+
 ### 1.1.3 Terminstatus anzeigen
 
-* **URL**
+<details>
+<summary> Details </summary>
 
-  /appointment_status
+| | |
+| ----------- | ----------- |
+| URL | /appointment_status |
+| Methoden | `GET` |
+| URL Parameter | Benötigt: `id=[Integer]` |
 
-* **Methoden:** `GET`
-  
-*  **URL Parameter**
-
-   **Required:** `id=[Integer]`
-
-
-* **Sample Success Response:**
+* **Erfolgreiche Anfrage:**
   
 
   * **Code:** 200 <br />
@@ -168,27 +158,28 @@ Dokumentation Endpunkte
 ```
 
  
-* **Error Response:**
+* **Fehlermeldung:**
 
 
 * **Notes:**
 
   <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
+</details>
 
 ### 1.1.4 FAQ-Fragen anzeigen
 
-* **URL**
+<details>
+<summary> Details </summary>
 
-  /faqquestions
+| | |
+| ----------- | ----------- |
+| URL | /faqquestions |
+| Methoden | `GET` |
+| URL Parameter |  |
 
-* **Methoden:** `GET`
-  
-*  **URL Parameter**
 
-   **None**
-
-* **Sample Success Response:**
+* **Erfolgreiche Anfrage:**
   
 
   * **Code:** 200 <br />
@@ -202,20 +193,21 @@ Dokumentation Endpunkte
 * **Notes:**
 
   <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+
+</details>
 
 ### 1.1.5 Spenderfragen anzeigen
 
-* **URL**
+<details>
+<summary> Details </summary>
 
-  /donationquestions
+| | |
+| ----------- | ----------- |
+| URL | /donationquestions |
+| Methoden | `GET` |
+| URL Parameter |  |
 
-* **Methoden:** `GET`
-  
-*  **URL Parameter**
-
-   **None** 
-
-* **Sample Success Response:**
+* **Erfolgreiche Anfrage:**
   
 
   * **Code:** 200 <br />
@@ -229,3 +221,6 @@ Dokumentation Endpunkte
 * **Notes:**
 
   <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+
+</details>
+
