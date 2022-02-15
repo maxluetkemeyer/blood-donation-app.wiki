@@ -8,8 +8,9 @@ Dokumentation Endpunkte
 
 ## 1.1 User-API
 
+### 1.1.1 Freie Termine anzeigen
 <details>
-<summary> 1.1.1 Freie Termine anzeigen </summary>
+<summary> Details </summary>
 
 * **URL**
 
