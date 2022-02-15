@@ -11,7 +11,7 @@ Dokumentation Endpunkte
 
 * **URL**
 
-  /appointments?date=<YYYY-MM-DD>
+  /appointments?date=YYYY-MM-DD
 
 * **Methoden:**
   
