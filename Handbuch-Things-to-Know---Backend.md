@@ -17,8 +17,7 @@ Dokumentation Endpunkte
   
 *  **URL Parameter**
 
-
-   **Required:** `date=[DateField]`
+   **Required:** `date=[dateField]`
 
 * **Sample Success Response:**
   
@@ -60,7 +59,8 @@ Dokumentation Endpunkte
 * **Methoden:** `POST`
   
 *  **URL Parameter** 
-      None
+
+   **None**
 
 * **Sample Call:**
 ```json
@@ -142,7 +142,7 @@ Dokumentation Endpunkte
   
 *  **URL Parameter**
 
-  **Required:** `id=[Integer]`
+   **Required:** `id=[Integer]`
 
 
 * **Sample Success Response:**
@@ -182,7 +182,7 @@ Dokumentation Endpunkte
   
 *  **URL Parameter**
 
-None
+   **None**
 
 * **Sample Success Response:**
   
@@ -209,7 +209,7 @@ None
   
 *  **URL Parameter**
 
-None
+   **None** 
 
 * **Sample Success Response:**
   
