@@ -59,7 +59,8 @@ Dokumentation Endpunkte
 
 * **Methoden:** `POST`
   
-*  **URL Parameter** None
+*  **URL Parameter** 
+      None
 
 * **Sample Call:**
 ```json
