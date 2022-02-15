@@ -13,17 +13,12 @@ Dokumentation Endpunkte
 
   /appointments?date=YYYY-MM-DD
 
-* **Methoden:**
-  
-
-  `GET`
+* **Methoden:** `GET`
   
 *  **URL Parameter**
 
 
-   **Required:**
- 
-   `date=[DateField]`
+   **Required:** `date=[DateField]`
 
 * **Sample Success Response:**
   
@@ -62,13 +57,9 @@ Dokumentation Endpunkte
 
   /appointment
 
-* **Methoden:**
+* **Methoden:** `POST`
   
-
-  `POST`
-  
-*  **URL Parameter**
-None
+*  **URL Parameter** None
 
 * **Sample Call:**
 ```json
@@ -146,16 +137,11 @@ None
 
   /appointment_status
 
-* **Methoden:**
-  
-
-  `GET`
+* **Methoden:** `GET`
   
 *  **URL Parameter**
 
-  **Required:**
- 
-   `id=[Integer]`
+  **Required:** `id=[Integer]`
 
 
 * **Sample Success Response:**
@@ -191,10 +177,7 @@ None
 
   /faqquestions
 
-* **Methoden:**
-  
-
-  `GET`
+* **Methoden:** `GET`
   
 *  **URL Parameter**
 
@@ -221,10 +204,7 @@ None
 
   /donationquestions
 
-* **Methoden:**
-  
-
-  `GET`
+* **Methoden:** `GET`
   
 *  **URL Parameter**
 
