@@ -191,3 +191,64 @@ None
 * **Notes:**
 
   <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+
+
+### 1.1.4 FAQ-Fragen anzeigen
+
+* **URL**
+
+  /faqquestions
+
+* **Methoden:**
+  
+
+  `GET`
+  
+*  **URL Parameter**
+
+None
+
+* **Sample Success Response:**
+  
+
+  * **Code:** 200 <br />
+    **Content:** 
+```json
+[{ "TODO": "TODO"}]             
+```
+
+
+
+* **Notes:**
+
+  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+
+### 1.1.5 Spenderfragen anzeigen
+
+* **URL**
+
+  /donationquestions
+
+* **Methoden:**
+  
+
+  `GET`
+  
+*  **URL Parameter**
+
+None
+
+* **Sample Success Response:**
+  
+
+  * **Code:** 200 <br />
+    **Content:** 
+```json
+[{ "TODO": "TODO"}]             
+```
+
+
+
+* **Notes:**
+
+  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
