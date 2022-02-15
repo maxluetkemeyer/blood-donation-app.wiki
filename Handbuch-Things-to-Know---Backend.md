@@ -1,13 +1,15 @@
 Weitere Informationen zum Backend<br>
 Updates/Issues mit docker etc.
 
+
 # 1. Endpunkte
 
 Dokumentation Endpunkte
 
 ## 1.1 User-API
 
-### 1.1.1 Freie Termine anzeigen
+<details>
+<summary> 1.1.1 Freie Termine anzeigen </summary>
 
 * **URL**
 
@@ -49,6 +51,7 @@ Dokumentation Endpunkte
 
   <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
+</details>
 
 ### 1.1.2 Termin buchen
 
