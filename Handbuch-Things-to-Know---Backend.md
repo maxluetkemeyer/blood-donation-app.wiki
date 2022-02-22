@@ -18,7 +18,7 @@ Dokumentation Endpunkte
 | Methoden | `GET` |
 | URL Parameter | Benötigt: `date=[dateField]` |
 
-* **Erfolgreiche Anfrage:**
+* **JSON Response:**
   
 
   * **Code:** 200 <br />
@@ -62,7 +62,7 @@ Dokumentation Endpunkte
 | URL Parameter |  |
 
 
-* **Beispielanfrage:**
+* **JSON Anfrage:**
 ```json
  {
     "id": 1,
@@ -84,7 +84,7 @@ Dokumentation Endpunkte
 }
 ```
 
-* **Erfolgreiche Anfrage:**
+* **JSON Response:**
   
 
   * **Code:** 200 <br />
@@ -139,7 +139,7 @@ Dokumentation Endpunkte
 | Methoden | `GET` |
 | URL Parameter | Benötigt: `id=[Integer]` |
 
-* **Erfolgreiche Anfrage:**
+* **JSON Response:**
   
 
   * **Code:** 200 <br />
@@ -179,7 +179,7 @@ Dokumentation Endpunkte
 | URL Parameter |  |
 
 
-* **Erfolgreiche Anfrage:**
+* **JOSN Response:**
   
 
   * **Code:** 200 <br />
@@ -223,4 +223,6 @@ Dokumentation Endpunkte
   <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
+
+
 
