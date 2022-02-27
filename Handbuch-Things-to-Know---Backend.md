@@ -175,7 +175,7 @@ ACHTUNG/ BUG: Der Response ist bisher in eine Liste gekapselt!
 
 | | |
 | ----------- | ----------- |
-| URL | /donationquestions |
+| URL | /appointment_cancel?id=0 |
 | Methoden | `GET` |
 | URL Parameter |  |
 
@@ -185,14 +185,8 @@ ACHTUNG/ BUG: Der Response ist bisher in eine Liste gekapselt!
   * **Code:** 200 <br />
     **Content:** 
 ```json
-[{ "TODO": "TODO"}]             
+successful           
 ```
-
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
 
