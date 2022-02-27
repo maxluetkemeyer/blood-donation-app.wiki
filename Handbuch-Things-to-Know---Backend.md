@@ -19,10 +19,7 @@ Dokumentation Endpunkte
 | URL Parameter | Benötigt: `date=[dateField]` |
 
 * **JSON Response:**
-  
-
-  * **Code:** 200 <br />
-    **Content:** 
+	**Code:** `200`
 ```json
 [{
 
@@ -40,14 +37,6 @@ Dokumentation Endpunkte
 ]             
 ```
 
- 
-* **Fehlermeldung:**
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
-
 </details>
 
 ### 1.1.2 Termin buchen
@@ -59,7 +48,6 @@ Dokumentation Endpunkte
 | ----------- | ----------- |
 | URL | /appointment |
 | Methoden | `POST` |
-| URL Parameter |  |
 
 
 * **JSON Anfrage:**
@@ -85,10 +73,8 @@ Dokumentation Endpunkte
 ```
 
 * **JSON Response:**
-  
+	**Code:** `201`
 
-  * **Code:** 201 <br />
-    **Content:** 
 ```json
 {
     "id": 1,
@@ -110,21 +96,6 @@ Dokumentation Endpunkte
 }
 ```
 
- 
-* **Fehlermeldung:**
-
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** 
-```json
-{
-    "error": "HTTP_400_BAD_REQUEST",
-    "message": "du bist ein schlingel"
-}
-```
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
 
@@ -140,11 +111,9 @@ Dokumentation Endpunkte
 | URL Parameter | Benötigt: `id=[Integer]` |
 
 * **JSON Response:**
-  
-
-  * **Code:** 200 <br />
-    **Content:** 
-ACHTUNG/ BUG: Der Response ist bisher in eine Liste gekapselt!
+	**Code:** `200`
+	
+WARNUNG/ BUG: Der Response ist bisher noch zusätzlich in eine Liste gekapselt!
 ```json
 
 {
@@ -158,14 +127,6 @@ ACHTUNG/ BUG: Der Response ist bisher in eine Liste gekapselt!
 
 ```
 
- 
-* **Fehlermeldung:**
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
-
 </details>
 
 ### 1.1.4 Termin stornieren
@@ -177,14 +138,11 @@ ACHTUNG/ BUG: Der Response ist bisher in eine Liste gekapselt!
 | ----------- | ----------- |
 | URL | /appointment_cancel?id=0 |
 | Methoden | `GET` |
-| URL Parameter |  |
+| URL Parameter | Benötigt: `id=[Integer]` |
 
 * **Erfolgreiche Anfrage:**
-  
-
-  * **Code:** 200 <br />
-    **Content:** 
-```json
+	**Code:** `200`
+```
 successful           
 ```
 
@@ -199,14 +157,10 @@ successful
 | ----------- | ----------- |
 | URL | /faqquestions |
 | Methoden | `GET` |
-| URL Parameter |  |
 
 
 * **JOSN Response:**
-  
-
-  * **Code:** 200 <br />
-    **Content:** 
+	**Code:** `200`
 ```json
 {
     "faqQuestions": [
@@ -229,12 +183,6 @@ successful
 }           
 ```
 
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
-
 </details>
 
 ### 1.1.6 Spenderfragen anzeigen
@@ -246,22 +194,30 @@ successful
 | ----------- | ----------- |
 | URL | /donationquestions |
 | Methoden | `GET` |
-| URL Parameter |  |
 
 * **Erfolgreiche Anfrage:**
-  
-
-  * **Code:** 200 <br />
-    **Content:** 
+	**Code:** `200`
 ```json
-[{ "TODO": "TODO"}]             
+{
+    "donationQuestions": [
+        {
+            "id": 0,
+            "position": 0,
+            "isYesCorrect": false
+        },
+        ...
+    ],
+    "donationQuestionTranslations": [
+        {
+            "id": 0,
+            "body": "",
+            "language": "",
+            "donationQuestion": 0
+        },
+        ...
+    ]
+}               
 ```
-
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
 
