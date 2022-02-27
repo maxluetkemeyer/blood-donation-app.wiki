@@ -145,16 +145,16 @@ Dokumentation Endpunkte
   * **Code:** 200 <br />
     **Content:** 
 ```json
-[
-    {
+
+{
+    "id": 1,
+    "request": {
         "id": 1,
-        "request": {
-            "id": 1,
-            "created": "2022-02-15T11:57:13.094841Z",
-            "status": "requested"
-        }
+        "created": "2022-02-15T11:57:13.094841Z",
+        "status": "requested"
     }
-]
+}
+
 ```
 
  
