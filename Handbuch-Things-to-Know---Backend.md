@@ -144,6 +144,7 @@ Dokumentation Endpunkte
 
   * **Code:** 200 <br />
     **Content:** 
+ACHTUNG/ BUG: Der Response ist bisher in eine Liste gekapselt!
 ```json
 
 {
