@@ -135,7 +135,7 @@ Dokumentation Endpunkte
 
 | | |
 | ----------- | ----------- |
-| URL | /appointment_status |
+| URL | /appointment_status?id=0 |
 | Methoden | `GET` |
 | URL Parameter | Benötigt: `id=[Integer]` |
 
