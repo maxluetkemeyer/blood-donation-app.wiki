@@ -185,7 +185,25 @@ Dokumentation Endpunkte
   * **Code:** 200 <br />
     **Content:** 
 ```json
-[{ "TODO": "TODO"}]             
+{
+    "faqQuestions": [
+        {
+            "id": 0,
+            "position": 0
+        },
+        ...
+    ],
+    "faqQuestionTranslations": [
+        {
+            "id": 0,
+            "head": "",
+            "body": "",
+            "language": "",
+            "faqQuestion": 0
+        },
+        ...
+    ]
+}           
 ```
 
 
