@@ -168,7 +168,35 @@ ACHTUNG/ BUG: Der Response ist bisher in eine Liste gekapselt!
 
 </details>
 
-### 1.1.4 FAQ-Fragen anzeigen
+### 1.1.4 Termin stornieren
+
+<details>
+<summary> Details </summary>
+
+| | |
+| ----------- | ----------- |
+| URL | /donationquestions |
+| Methoden | `GET` |
+| URL Parameter |  |
+
+* **Erfolgreiche Anfrage:**
+  
+
+  * **Code:** 200 <br />
+    **Content:** 
+```json
+[{ "TODO": "TODO"}]             
+```
+
+
+
+* **Notes:**
+
+  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+
+</details>
+
+### 1.1.5 FAQ-Fragen anzeigen
 
 <details>
 <summary> Details </summary>
@@ -215,7 +243,7 @@ ACHTUNG/ BUG: Der Response ist bisher in eine Liste gekapselt!
 
 </details>
 
-### 1.1.5 Spenderfragen anzeigen
+### 1.1.6 Spenderfragen anzeigen
 
 <details>
 <summary> Details </summary>
