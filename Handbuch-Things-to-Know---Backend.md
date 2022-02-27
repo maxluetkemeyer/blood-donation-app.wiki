@@ -223,18 +223,21 @@ successful
 
 ## 2.1 Admin-API
 
-URL für den Websocket: /websocket
+URL für den Websocket: `/websocket`
 
-### 2.1.1 Termine erstellen
+### 2.1.1 Termin erstellen
 <details>
 <summary> Details </summary>
 
-
+| | |
+| ----------- | ----------- |
+| action | `/createAppointment` |
+| data | `Appointment` |
 * **JSON Anfrage:**
 ```json
 {
    "action":"createAppointment",
-   "request_id":123,
+   "request_id": 0,
    "data":{
       "start":"2022-01-11T12:00:00Z",
       "duration":60,
@@ -248,52 +251,32 @@ URL für den Websocket: /websocket
 ```
 
 * **JSON Response:**
-  
 
-  * **Code:** 201 <br />
-    **Content:** 
+| | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
+
 ```json
 {
-    "id": 1,
-    "start": "2022-02-15T12:00:00Z",
-    "duration": 60,
+    "id": 0,
+    "start": "YYYY-MM-DDTHH:mm:SSZ",
+    "duration": 15,
     "person": {
-        "id": 1,
-        "name": "Max Mustermann",
-        "birthday": "2000-01-01",
+        "id": 0,
+        "name": "John Doe",
+        "birthday": "YYYY-MM-DD",
         "gender": "male",
         "firstDonation": true,
-        "telephoneNumber": "123456"
+        "telephoneNumber": "123456789"
     },
     "request": {
-        "id": 1,
-        "created": "2022-02-15T11:57:13.094841Z",
+        "id": 0,
+        "created": "YYYY-MM-DDTHH:mm:ss.000000Z",
         "status": "requested"
     }
 }
 ```
- 
-* **Fehlermeldung:**
 
-* **Code:** 400 BAD REQUEST <br />
-    **Content:** 
-```json
-{
-   "errors":[],
-   "data":{
-      "error":"HTTP_400_BAD_REQUEST",
-      "message":"du bist ein schlingel"
-   },
-   "action":"createAppointment",
-   "response_status":400,
-   "request_id":123
-}
-```
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
 
@@ -626,3 +609,8 @@ URL für den Websocket: /websocket
   <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
+
+
+* Termin löschen
+* Termin Bearbeiten
+* Termine abbonieren
