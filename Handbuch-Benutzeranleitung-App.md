@@ -49,10 +49,10 @@ Es wird empfohlen, die App immer auf dem neuesten Stand zu halten und Updates zu
     <li>Sidemenu (Drei-Punkte-Menü)</li>
     <br>
     <ol type="a">
-        <li>DEUTSCHE ÜBERSETZUNG Your Data</li>
+        <li>Ihre Daten/Your Data</li>
         <br>
         <p>Dieser Abschnitt dient der Bearbeitung der persönlichen Daten. Die angegebenen Daten (Vorname, Nachname, Geburtsdatum) werden lediglich lokal auf dem Smartphone der Nutzer gespeichert und werden dafür genutzt die gebuchten Blutspendetermine den jeweiligen Spender:innen zu zuordnen. Bei einer wiederholten Terminbuchung werden diese Angaben automatisch für die Nutzer übernommen. Sollen die angegebenen Daten verändert werden, ist dies über einen Klick auf das jeweilige Feld möglich. </p>
-        <li>Imprint</li>  
+        <li>Impressum/Imprint</li>  
         <br>
         <p>Das Impressum ist in erster Linie eine Kennzeichnung der Verantworlichen/Herausgeber und dient dem Verbraucherschutz. Die Nutzer:innen haben durch die Angaben im Impressum die Möglichkeit, die angebotenen Dienste auf Seriösität zu prüfen, bevor sie diese in Anspruch nehmen.</p>
     </ol>
