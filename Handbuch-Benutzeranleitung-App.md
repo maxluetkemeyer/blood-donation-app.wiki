@@ -39,21 +39,21 @@ Es wird empfohlen, die App immer auf dem neuesten Stand zu halten und Updates zu
     <p>Durch die Navigationsanzeige können sich Nutzer:innen zum Startbildschirm, der Terminbuchung, der Karte und dem FAQ führen lassen.</p>
     <li>Terminbuchung/Appointments</li>
     <br>
-    <p>Die Terminbuchung ist das Herz und somit die Hauptfunktionalität der App. Um zu der Terminbuchung zu gelangen wählt man diese auf dem Startbildschirm aus. Nach dem Start wählt man ein für sich passendes Datum, an dem die Blutspende von der Institution angeboten wird aus. Danach sucht man sich noch eine zur Verfügung stehende Uhrzeit aus. Anschließend werden einem allgemeine gesundheitliche und für die Blutspende vor ab essentielle Fragen gestellt. Sollte man diese verneint beantwortet haben, gelangt man zum letzten Schritt, den Personalien. Diese müssen nun angegeben (Name und Geburtsdatum) und anschließend bestätigt werden. In einer kleinen Übersichtsmeldung wird einem nun der gebuchte Termin als Erinnerung angezeigt.</p>
+    <p>Die Terminbuchung stellt die Hauptfunktionalität der App dar. Nach dem Start der Terminbuchung kann der Nutzer oder die Nutzerin ein für sich passendes Datum auswählen und sich die verfügbaren Termine an diesem Tag anzeigen lassen. Nach der Auswahl einer Uhrzeit werden den Nutzer:innen Fragen zu Ihrem aktuellen Gesundheitszustand gestellt, um die Spendetauglichkeit zu ermitteln. Sollte eine oder mehrere dieser Fragen inkorrekt beantwortet werden, wird die Terminbuchung wegen Spendeuntauglichkeit abgebrochen. Ist dies nicht der Fall, gelangt der Nutzer oder die Nutzerin zum letzten Schritt der Terminbuchung - den Personalien. Diese (Name und Geburtsdatum) müssen nun angegeben und anschließend zusammen mit dem ausgewählten Termin bestätigt werden. In einer kleinen Bestätigungsmeldung wird den Nutzer:innen nun der gebuchte Termin angezeigt.</p>
     <li>Karte/Map</li>
     <br>
-        <p>Die Kartenfunktion dient zur besseren Orientierung. Neben der hinterlegten Adresse des Gebäudes der Institution gibt es auch eine Navigationsfunktion. Hierfür klickt man auf die angegebene Adresse und wird dann zu dem lokal auf seinem Smartphone/Tablet hinterlegten Navigationsprovider weitergeleitet, von wo aus dann eine Routenführung gestartet werden kann. Zusätzlich soll sie den Nutzern eine vorab Hilfestellung geben, damit sich diese vor Wahrnehmung ihres Termins ein erstes Bild von dem Gebäude (sowohl von aussen als auch von innen) machen können. </p>
+        <p>Die Kartenfunktion dient zur besseren Orientierung für die Blutspender:innen vor Ort. Neben der hinterlegten Adresse des Gebäudes der jeweiligen Blutspendeeinrichtung gibt es auch eine Navigationsfunktion. Hierfür klickt der Nutzer oder die Nutzerin auf die angegebene Adresse und wird so zu dem lokal installierten Kartendienst des Smartphones weitergeleitet, von wo aus anschließend auch eine Routenführung gestartet werden kann. Zusätzlich sollen die 360°-Fotos dazu dienen, dass sich die Nutzer:innen schon vor Wahrnehmung ihres Blutspendetermins ein Bild von dem Gebäude (sowohl von außen als auch von innen) machen können. </p>
     <li>FAQ</li>
     <br>
-    <p>Das FAQ (=Frequently Asked Questions) ist eine Sammlung häufig gestellter Fragen mit den dazugehörigen Antworten. Hierdurch soll, bei aufkommenden Fragen (insbesondere vor der Terminbuchung oder dem Antreten der Blutspende) eine Informationsübersicht geboten werden.</p>
+    <p>Das FAQ (Frequently Asked Questions) ist eine Sammlung häufig gestellter Fragen mit den dazugehörigen Antworten. Hierdurch soll, bei aufkommenden Fragen (insbesondere vor der Terminbuchung oder dem Antreten der Blutspende) eine Informationsübersicht geboten werden.</p>
     <li>Sidemenu (Drei-Punkte-Menü)</li>
     <br>
     <ol type="a">
-        <li>Your Data</li>
+        <li>DEUTSCHE ÜBERSETZUNG Your Data</li>
         <br>
-        <p>Der Abschnitt dient der Bearbeitung der persönlichen Daten. Diese Daten werden lediglich lokal auf dem eigenen Gerät gespeichert. Sie können dafür genutzt werden, bei der nächsten Terminbuchung wieder verwendet zu werden und können bei möglichen Falschangaben hier bearbeitet und geändert werden. Bei den Daten handelt es sich um den Vor- und Zunamen, sowie dem Geburtstdatum. Bei der Buchung eines Termins sind diese Daten Pflichtangaben.</p>
+        <p>Dieser Abschnitt dient der Bearbeitung der persönlichen Daten. Die angegebenen Daten (Vorname, Nachname, Geburtsdatum) werden lediglich lokal auf dem Smartphone der Nutzer gespeichert und werden dafür genutzt die gebuchten Blutspendetermine den jeweiligen Spender:innen zu zuordnen. Bei einer wiederholten Terminbuchung werden diese Angaben automatisch für die Nutzer übernommen. Sollen die angegebenen Daten verändert werden, ist dies über einen Klick auf das jeweilige Feld möglich. </p>
         <li>Imprint</li>  
         <br>
-        <p>Das Impressum ist in erster Linie eine Kennzeichnung der Verantworlichen und Herausgeber. Es dient vor allem dem Verbraucherschutz. Die Nutzer haben durch die gemachten Angaben die Möglichkeit, die angebotenen Dienste auf Seriösität zu prüfen, ehe diese in Anspruch genommen werden.</p>
+        <p>Das Impressum ist in erster Linie eine Kennzeichnung der Verantworlichen/Herausgeber und dient dem Verbraucherschutz. Die Nutzer:innen haben durch die Angaben im Impressum die Möglichkeit, die angebotenen Dienste auf Seriösität zu prüfen, bevor sie diese in Anspruch nehmen.</p>
     </ol>
 </ol>
