@@ -614,3 +614,6 @@ URL für den Websocket: `/websocket`
 * Termin löschen
 * Termin Bearbeiten
 * Termine abbonieren
+* Statistiken abfragen
+=====
+* Termine löschen cronjob
