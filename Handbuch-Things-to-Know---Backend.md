@@ -315,8 +315,7 @@ URL für den Websocket: `/websocket`
  | | |
 | ----------- | ----------- |
 | fields | `action, request_id, response_status, errors, data` |
-  * **Code:** 201 <br />
-    **Content:** 
+
 ```json
 {
    "errors":[],
@@ -393,14 +392,13 @@ URL für den Websocket: `/websocket`
    }
 }
 ```
-| | |
-| ----------- | ----------- |
-| fields | `action, request_id, response_status, errors, data` |
 * **JSON Response:**
   
+  
+ | | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
 
-  * **Code:** 201 <br />
-    **Content:** 
 ```json
 {
    "errors":[],
@@ -491,14 +489,13 @@ URL für den Websocket: `/websocket`
    }
 }
 ```
-| | |
-| ----------- | ----------- |
-| fields | `action, request_id, response_status, errors, data` |
 * **JSON Response:**
   
-
-  * **Code:** 201 <br />
-    **Content:** 
+  
+ | | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
+  
 ```json
 {
    "errors":[],
@@ -561,14 +558,14 @@ URL für den Websocket: `/websocket`
    "request_id":123
 }
 ```
-| | |
-| ----------- | ----------- |
-| fields | `action, request_id, response_status, errors, data` |
 * **JSON Response:**
   
+  
+ | | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
+  
 
-  * **Code:** 200 <br />
-    **Content:** 
 ```json
 {
    "errors":[
@@ -625,14 +622,13 @@ URL für den Websocket: `/websocket`
    "request_id":123
 }
 ```
-| | |
-| ----------- | ----------- |
-| fields | `action, request_id, response_status, errors, data` |
 * **JSON Response:**
   
-
-  * **Code:** 200 <br />
-    **Content:** 
+  
+ | | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
+  
 ```json
 {
    "errors":[],
@@ -688,14 +684,14 @@ URL für den Websocket: `/websocket`
    }
 }
 ```
-| | |
-| ----------- | ----------- |
-| fields | `action, request_id, response_status, errors, data` |
 * **JSON Response:**
   
+  
+ | | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
+  
 
-  * **Code:** 201 <br />
-    **Content:** 
 ```json
 {
    "errors":[],
@@ -759,14 +755,13 @@ URL für den Websocket: `/websocket`
 	   "id":1
 	}
 ```
-| | |
-| ----------- | ----------- |
-| fields | `action, request_id, response_status, errors, data` |
 * **JSON Response:**
   
+  
+ | | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
 
-  * **Code:** 204 <br />
-    **Content:** 
 ```json
 {
    "errors":[],
@@ -802,10 +797,12 @@ URL für den Websocket: `/websocket`
 	   "request_id":123
 	}
 ```
-| | |
+* **JSON Response:**
+  
+  
+ | | |
 | ----------- | ----------- |
 | fields | `action, request_id, response_status, errors, data` |
-* **JSON Response:**
   
 
   * **Code:** 200 <br />
