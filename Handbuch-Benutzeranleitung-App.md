@@ -3,7 +3,7 @@
 
 ## App finden und installieren
 
-Um die App benutzen zu können, muss sie zunächst auf Ihr Handy gebracht werden. Dafür gehen Sie bitte in den für Ihr Handy vorgesehenen App Store (**Android** Geräte, bspw. Samsung, Huawei o.ä. wechseln in den **Google Play Store**, Geräte von Apple, bspw. iPhone, iPad mit iOS wechseln in den **App Store**).
+Damit Sie die App benutzen können, müssen sie zunächst auf Ihrem Smartphone installieren. Dafür gehen Sie in den für Ihr Smartphone vorgesehenen App Store (**Android** Geräte, bspw. Samsung, Huawei o.ä. wechseln in den **Google Play Store**, Geräte von Apple, bspw. iPhone, iPad mit iOS wechseln in den **App Store**).
 
 <p>
     <img src="https://i.computer-bild.de/imgs/9/2/0/6/8/9/5/Google-Play-Store-1024x576-9ce09826a7d684a4.jpg" width="180"/>
@@ -19,9 +19,9 @@ Suchen Sie nach **_"Name der App einfügen"_** mit dem Symbol **_"Bild/Cover ein
 
 ## Allgemeine Hinweise zur App
 
-Damit Sie die App benutzen können benötigen Sie zunächst die installierte App auf ihrem Smartphone/Tablet (vgl. Schritt "_App finden und installieren_"). Um die Funktionen (insbesondere die Buchung eines Termins im UKM-Blutspende Zentrum und die Verwendung der Karte) der App nutzen zu können, benötigen Sie eine stabile Internetverbindung. Hier können bei der Verwendung von mobilen Daten Kosten anfallen (Informationen hierzu finden Sie bei Ihrem jeweiligen Netzbetreiber).
+Damit Sie die App benutzen können, muss die App zunächst auf Ihrem Smartphone installiert sein (vgl. Schritt "_App finden und installieren_"). Um die Funktionen der App (insbesondere die Buchung eines Termins und die Verwendung der Karte) nutzen zu können, benötigen Sie eine stabile Internetverbindung. Hier können bei der Verwendung von mobilen Daten Kosten anfallen (Informationen hierzu finden Sie bei Ihrem jeweiligen Netzbetreiber).
 
-Es wird empfholen, die App immer auf den neuesten Stand zu halten und Updates zu installieren, damit sichergestellt werden kann, dass die App reibungslos funktioniert. Hierfür können bspw. Benachritungen über App Updates aktiviert werden oder auch das automatische Installieren von Updates in den jewieligen Einstellungen des Endgerätes.
+Es wird empfohlen, die App immer auf dem neuesten Stand zu halten und Updates zu installieren, damit sichergestellt werden kann, dass die App reibungslos funktioniert. Hierfür können Sie Benachrichtigungen über Updates in dem App Store Ihres jeweiligen Smartphones aktivierten oder auch das automatische Installieren von Updates in den jeweiligen Einstellungen gestatten.
 <br>
 <br>
 
@@ -30,10 +30,13 @@ Es wird empfholen, die App immer auf den neuesten Stand zu halten und Updates zu
 <ol type="1">
     <li>Onboarding Screen</li>
     <br>
-        <p> Der <b>Onboarding Screen</b> dient in erster Linie dazu die Nutzer zu begrüßen und sie über Neuerungen innerhalb des UKM-Blutspendezentrums zu informieren. Darüberhinaus kann er für einen zusätzlichen Wissenstransfer genutzt werden. Der <b>Onboarding Screen</b> erscheint ehe es zum Homebildschirm der App geht. </p>
+        <p> Der <b>Onboarding Screen</b> dient in erster Linie dazu die Nutzer:innen zu begrüßen und sie über Neuigkeiten der jeweiligen Blutspendeeinrichtung zu informieren. Darüber hinaus kann er für einen zusätzlichen Wissenstransfer genutzt werden. Der <b>Onboarding Screen</b> erscheint beim ersten Start der App. </p>
     <li>Homescreen (Start Button)</li>
     <br>
-    <p>Der Homescreen oder auch Startbildschirm ist die Anzeige der App, welche einem nach Beenden des Onboardingscreens präsentiert wird. Er ist der zentrale Bereich der App von dem auf jede Funktion (Terminbuchung, Karte, FAQs, Einstellungen) der App zugegriffen werden kann. Man erreicht ihn von jeder Hauptfunktion der App und kann zu ihm zurückkehren. </p>
+    <p>Der Homescreen ist der Startbildschirm der App und wird den Nutzer:innen nach dem Beenden des Onboardings angezeigt. Vom Homescreen aus können sich die Nutzer:innen durch den Button "XXXXXXXXX" zur Terminbuchung führen lassen.</p>
+<li>Navigationsanzeige/Navigation Bar</li>
+    <br>
+    <p>Durch die Navigationsanzeige können sich Nutzer:innen zum Startbildschirm, der Terminbuchung, der Karte und dem FAQ führen lassen.</p>
     <li>Terminbuchung/Appointments</li>
     <br>
     <p>Die Terminbuchung ist das Herz und somit die Hauptfunktionalität der App. Um zu der Terminbuchung zu gelangen wählt man diese auf dem Startbildschirm aus. Nach dem Start wählt man ein für sich passendes Datum, an dem die Blutspende von der Institution angeboten wird aus. Danach sucht man sich noch eine zur Verfügung stehende Uhrzeit aus. Anschließend werden einem allgemeine gesundheitliche und für die Blutspende vor ab essentielle Fragen gestellt. Sollte man diese verneint beantwortet haben, gelangt man zum letzten Schritt, den Personalien. Diese müssen nun angegeben (Name und Geburtsdatum) und anschließend bestätigt werden. In einer kleinen Übersichtsmeldung wird einem nun der gebuchte Termin als Erinnerung angezeigt.</p>
