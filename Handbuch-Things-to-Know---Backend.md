@@ -1,3 +1,4 @@
+
 Weitere Informationen zum Backend<br>
 Updates/Issues mit docker etc.
 
@@ -284,7 +285,10 @@ URL für den Websocket: `/websocket`
 <details>
 <summary> Details </summary>
 
-
+| | |
+| ----------- | ----------- |
+| action | `/createCapacities` |
+| data | `Capacity` |
 * **JSON Anfrage:**
 ```json
 {
@@ -307,7 +311,10 @@ URL für den Websocket: `/websocket`
 
 * **JSON Response:**
   
-
+  
+ | | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
   * **Code:** 201 <br />
     **Content:** 
 ```json
@@ -342,39 +349,53 @@ URL für den Websocket: `/websocket`
 
 </details>
 
-### 2.1.3 Übersetzung für Spenderfrage erstellen
+### 2.1.3 Spenderfragen erstellen
 <details>
 <summary> Details </summary>
 
-
+| | |
+| ----------- | ----------- |
+| action | `/createDonationQuestions` |
+| data | `DonationQuestion` |
 * **JSON Anfrage:**
 ```json
 {
-   "action":"createDonationQuestionTranslations",
+   "action":"createDonationQuestions",
    "request_id":123,
-   "data":[
-      {
-         "head":"Test1",
-         "body":"Test1",
-         "language":"de_DE",
-         "donationQuestion":{
+   "data":{
+      "translationData":[
+         {
+            "id":1,
+            "body":"Test1",
+            "language":"de_DE",
+            "donationQuestion":1
+         },
+         {
+            "id":2,
+            "head":"Test2",
+            "body":"Test2",
+            "language":"fr_FR",
+            "donationQuestion":2
+         }
+      ],
+      "questionData":[
+         {
+            "id":1,
             "position":0,
             "isYesCorrect":true
-         }
-      },
-      {
-         "head":"Test2",
-         "body":"Test2",
-         "language":"de_DE",
-         "donationQuestion":{
+         },
+         {
+            "id":2,
             "position":1,
-            "isYesCorrect":false
+            "isYesCorrect":true
          }
-      }
-   ]
+      ]
+   }
 }
 ```
-
+| | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
 * **JSON Response:**
   
 
@@ -383,31 +404,35 @@ URL für den Websocket: `/websocket`
 ```json
 {
    "errors":[],
-   "data":[
-      {
-         "id":1,
-         "head":"Test1",
-         "body":"Test1",
-         "language":"de_DE",
-         "donationQuestion":{
+   "data":{
+      "donationQuestions":[
+         {
             "id":1,
             "position":0,
             "isYesCorrect":true
-         }
-      },
-      {
-         "id":2,
-         "head":"Test2",
-         "body":"Test2",
-         "language":"de_DE",
-         "donationQuestion":{
+         },
+         {
             "id":2,
             "position":1,
-            "isYesCorrect":false
+            "isYesCorrect":true
          }
-      }
-   ],
-   "action":"createDonationQuestionTranslations",
+      ],
+      "donationQuestionTranslations":[
+         {
+            "id":1,
+            "body":"Test1",
+            "language":"de_DE",
+            "donationQuestion":1
+         },
+         {
+            "id":2,
+            "body":"Test2",
+            "language":"fr_FR",
+            "donationQuestion":2
+         }
+      ]
+   },
+   "action":"createDonationQuestions",
    "response_status":201,
    "request_id":123
 }
@@ -423,37 +448,52 @@ URL für den Websocket: `/websocket`
 
 </details>
 
-### 2.1.4 Übersetzung für FAQ-Frage erstellen
+### 2.1.4 FAQ-Fragen erstellen
 <details>
 <summary> Details </summary>
 
-
+| | |
+| ----------- | ----------- |
+| action | `/createFaqQuestion` |
+| data | `FaqQuestion` |
 * **JSON Anfrage:**
 ```json
 {
-   "action":"createFaqQuestionTranslations",
+   "action":"createFaqQuestions",
    "request_id":123,
-   "data":[
-      {
-         "head":"Test1",
-         "body":"Test1",
-         "language":"de_DE",
-         "faqQuestion":{
-            "position":0
+   "data":{
+      "translationData":[
+         {
+            "id":1,
+            "head":"Test1",
+            "body":"Test1",
+            "language":"de_DE",
+            "faqQuestion":1
+         },
+         {
+            "id":2,
+            "head":"Test2",
+            "body":"Test2",
+            "language":"fr_FR",
+            "faqQuestion":2
          }
-      },
-      {
-         "head":"Test2",
-         "body":"Test2",
-         "language":"de_DE",
-         "faqQuestion":{
+      ],
+      "questionData":[
+         {
+            "id":1,
+            "position":0
+         },
+         {
+            "id":2,
             "position":1
          }
-      }
-   ]
+      ]
+   }
 }
 ```
-
+| | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
 * **JSON Response:**
   
 
@@ -462,29 +502,35 @@ URL für den Websocket: `/websocket`
 ```json
 {
    "errors":[],
-   "data":[
-      {
-         "id":1,
-         "head":"Test1",
-         "body":"Test1",
-         "language":"de_DE",
-         "faqQuestion":{
+   "data":{
+      "faqQuestions":[
+         {
             "id":1,
             "position":0
-         }
-      },
-      {
-         "id":2,
-         "head":"Test2",
-         "body":"Test2",
-         "language":"de_DE",
-         "faqQuestion":{
+         },
+         {
             "id":2,
             "position":1
          }
-      }
-   ],
-   "action":"createFaqQuestionTranslations",
+      ],
+      "faqQuestionTranslations":[
+         {
+            "id":1,
+            "head":"Test1",
+            "body":"Test1",
+            "language":"de_DE",
+            "faqQuestion":1
+         },
+         {
+            "id":2,
+            "head":"Test2",
+            "body":"Test2",
+            "language":"fr_FR",
+            "faqQuestion":2
+         }
+      ]
+   },
+   "action":"createFaqQuestions",
    "response_status":201,
    "request_id":123
 }
@@ -504,7 +550,10 @@ URL für den Websocket: `/websocket`
 <details>
 <summary> Details </summary>
 
-
+| | |
+| ----------- | ----------- |
+| action | `/getAllAppointments` |
+| data | `Appointment` |
 * **JSON Anfrage:**
 ```json
 {
@@ -512,7 +561,9 @@ URL für den Websocket: `/websocket`
    "request_id":123
 }
 ```
-
+| | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
 * **JSON Response:**
   
 
@@ -563,7 +614,10 @@ URL für den Websocket: `/websocket`
 <details>
 <summary> Details </summary>
 
-
+| | |
+| ----------- | ----------- |
+| action | `/getAllCapacities` |
+| data | `Capacity` |
 * **JSON Anfrage:**
 ```json
 {
@@ -571,7 +625,9 @@ URL für den Websocket: `/websocket`
    "request_id":123
 }
 ```
-
+| | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
 * **JSON Response:**
   
 
@@ -610,10 +666,183 @@ URL für den Websocket: `/websocket`
 
 </details>
 
+### 2.1.7 Termin bearbeiten
+<details>
+<summary> Details </summary>
 
-* Termin löschen
-* Termin Bearbeiten
-* Termine abbonieren
+| | |
+| ----------- | ----------- |
+| action | `/updateAppointment` |
+| data | `Appointment` |
+* **JSON Anfrage:**
+```json
+{
+   "action":"updateAppointment",
+   "request_id":123,
+   "pk":1,
+   "data":{
+      "request":{
+         "created":"2024-01-01T00:00:00",
+         "status":"confirmed"
+      }
+   }
+}
+```
+| | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
+* **JSON Response:**
+  
+
+  * **Code:** 201 <br />
+    **Content:** 
+```json
+{
+   "errors":[],
+   "data":{
+      "faqQuestions":[
+         {
+            "id":1,
+            "position":0
+         },
+         {
+            "id":2,
+            "position":1
+         }
+      ],
+      "faqQuestionTranslations":[
+         {
+            "id":1,
+            "head":"Test1",
+            "body":"Test1",
+            "language":"de_DE",
+            "faqQuestion":1
+         },
+         {
+            "id":2,
+            "head":"Test2",
+            "body":"Test2",
+            "language":"fr_FR",
+            "faqQuestion":2
+         }
+      ]
+   },
+   "action":"createFaqQuestions",
+   "response_status":201,
+   "request_id":123
+}
+```
+ 
+* **Fehlermeldung:**
+
+
+
+* **Notes:**
+
+  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+
+</details>
+
+### 2.1.8 Termin löschen
+<details>
+<summary> Details </summary>
+
+| | |
+| ----------- | ----------- |
+| action | `/deleteAppointment` |
+| data | `Appointment` |
+* **JSON Anfrage:**
+```json
+	{
+	   "action":"deleteCapacity",
+	   "request_id":123,
+	   "id":1
+	}
+```
+| | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
+* **JSON Response:**
+  
+
+  * **Code:** 204 <br />
+    **Content:** 
+```json
+{
+   "errors":[],
+   "data":"success",
+   "action":"deleteAppointment",
+   "response_status":204,
+   "request_id":123
+}
+```
+ 
+* **Fehlermeldung:**
+
+
+
+* **Notes:**
+
+  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+
+</details>
+
+### 2.1.9 Termine abonnieren
+<details>
+<summary> Details </summary>
+
+| | |
+| ----------- | ----------- |
+| action | `/subscribe_to_appointment_activity` |
+| data | `Appointment` |
+* **JSON Anfrage:**
+```json
+	{
+	   "action":"subscribe_to_appointment_activity",
+	   "request_id":123
+	}
+```
+| | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
+* **JSON Response:**
+  
+
+  * **Code:** 200 <br />
+    **Content:** 
+```json
+{
+   "id":4,
+   "start":"2022-01-01T12:00:00Z",
+   "duration":60,
+   "person":{
+      "id":2,
+      "name":"Websocket Tester",
+      "birthday":null,
+      "gender":"",
+      "firstDonation":false,
+      "telephoneNumber":null
+   },
+   "request":{
+      "id":4,
+      "created":"2022-03-01T16:41:30.940390Z",
+      "status":"pending"
+   }
+}
+```
+ 
+* **Fehlermeldung:**
+
+
+
+* **Notes:**
+
+  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+
+</details>
+
+
+
 * Statistiken abfragen
 =====
 * Termine löschen cronjob
