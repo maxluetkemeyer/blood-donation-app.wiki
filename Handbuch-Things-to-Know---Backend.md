@@ -840,6 +840,8 @@ URL für den Websocket: `/websocket`
 
 
 
+* Alle FAQ abfragen
+* Alle DonationQuestions abfragen
 * Statistiken abfragen
 =====
 * Termine löschen cronjob
