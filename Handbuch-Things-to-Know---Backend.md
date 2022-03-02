@@ -1,4 +1,5 @@
 
+
 Weitere Informationen zum Backend<br>
 Updates/Issues mit docker etc.
 
@@ -232,7 +233,7 @@ URL für den Websocket: `/websocket`
 
 | | |
 | ----------- | ----------- |
-| action | `/createAppointment` |
+| action | `createAppointment` |
 | data | `Appointment` |
 * **JSON Anfrage:**
 ```json
@@ -287,7 +288,7 @@ URL für den Websocket: `/websocket`
 
 | | |
 | ----------- | ----------- |
-| action | `/createCapacities` |
+| action | `createCapacities` |
 | data | `Capacity` |
 * **JSON Anfrage:**
 ```json
@@ -354,7 +355,7 @@ URL für den Websocket: `/websocket`
 
 | | |
 | ----------- | ----------- |
-| action | `/createDonationQuestions` |
+| action | `createDonationQuestions` |
 | data | `DonationQuestion` |
 * **JSON Anfrage:**
 ```json
@@ -452,7 +453,7 @@ URL für den Websocket: `/websocket`
 
 | | |
 | ----------- | ----------- |
-| action | `/createFaqQuestion` |
+| action | `createFaqQuestion` |
 | data | `FaqQuestion` |
 * **JSON Anfrage:**
 ```json
@@ -549,7 +550,7 @@ URL für den Websocket: `/websocket`
 
 | | |
 | ----------- | ----------- |
-| action | `/getAllAppointments` |
+| action | `getAllAppointments` |
 | data | `Appointment` |
 * **JSON Anfrage:**
 ```json
@@ -613,7 +614,7 @@ URL für den Websocket: `/websocket`
 
 | | |
 | ----------- | ----------- |
-| action | `/getAllCapacities` |
+| action | `getAllCapacities` |
 | data | `Capacity` |
 * **JSON Anfrage:**
 ```json
@@ -668,7 +669,7 @@ URL für den Websocket: `/websocket`
 
 | | |
 | ----------- | ----------- |
-| action | `/updateAppointment` |
+| action | `updateAppointment` |
 | data | `Appointment` |
 * **JSON Anfrage:**
 ```json
@@ -745,7 +746,7 @@ URL für den Websocket: `/websocket`
 
 | | |
 | ----------- | ----------- |
-| action | `/deleteAppointment` |
+| action | `deleteAppointment` |
 | data | `Appointment` |
 * **JSON Anfrage:**
 ```json
@@ -788,7 +789,7 @@ URL für den Websocket: `/websocket`
 
 | | |
 | ----------- | ----------- |
-| action | `/subscribe_to_appointment_activity` |
+| action | `subscribe_to_appointment_activity` |
 | data | `Appointment` |
 * **JSON Anfrage:**
 ```json
@@ -838,10 +839,153 @@ URL für den Websocket: `/websocket`
 
 </details>
 
+### 2.1.10 Alle FAQ-Fragen abfragen
+<details>
+<summary> Details </summary>
+
+| | |
+| ----------- | ----------- |
+| action | `getAllFaqQuestions` |
+| data | `FaqQuestion` |
+* **JSON Anfrage:**
+```json
+	{
+	   "action":"getAllFaqQuestions",
+	   "request_id":123
+	}
+```
+* **JSON Response:**
+  
+  
+ | | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
+  
+
+  * **Code:** 200 <br />
+    **Content:** 
+```json
+{
+   "errors":[],
+   "data":{
+      "faqQuestions":[
+         {
+            "id":1,
+            "position":0
+         },
+         {
+            "id":2,
+            "position":1
+         }
+      ],
+      "faqQuestionTranslations":[
+         {
+            "id":1,
+            "head":"Test1",
+            "body":"Test1",
+            "language":"de_DE",
+            "faqQuestion":1
+         },
+         {
+            "id":2,
+            "head":"Test2",
+            "body":"Test2",
+            "language":"fr_FR",
+            "faqQuestion":2
+         }
+      ]
+   },
+   "action":"getAllFaqQuestions",
+   "response_status":200,
+   "request_id":123
+}
+```
+ 
+* **Fehlermeldung:**
 
 
-* Alle FAQ abfragen
-* Alle DonationQuestions abfragen
+
+* **Notes:**
+
+  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+
+</details>
+
+
+### 2.1.11 Alle Spenderfragen abfragen
+<details>
+<summary> Details </summary>
+
+| | |
+| ----------- | ----------- |
+| action | `getAllDonationQuestions` |
+| data | `DonationQuestion` |
+* **JSON Anfrage:**
+```json
+	{
+	   "action":"getAllDonationQuestions",
+	   "request_id":123
+	}
+```
+* **JSON Response:**
+  
+  
+ | | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
+  
+
+  * **Code:** 200 <br />
+    **Content:** 
+```json
+{
+   "errors":[],
+   "data":{
+      "donationQuestions":[
+         {
+            "id":1,
+            "position":0,
+            "isYesCorrect":true
+         },
+         {
+            "id":2,
+            "position":1,
+            "isYesCorrect":true
+         }
+      ],
+      "donationQuestionTranslations":[
+         {
+            "id":1,
+            "body":"Test1",
+            "language":"de_DE",
+            "donationQuestion":1
+         },
+         {
+            "id":2,
+            "body":"Test2",
+            "language":"fr_FR",
+            "donationQuestion":2
+         }
+      ]
+   },
+   "action":"getAllDonationQuestions",
+   "response_status":200,
+   "request_id":123
+}
+```
+ 
+* **Fehlermeldung:**
+
+
+
+* **Notes:**
+
+  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+
+</details>
+
+
+
 * Statistiken abfragen
 =====
 * Termine löschen cronjob
