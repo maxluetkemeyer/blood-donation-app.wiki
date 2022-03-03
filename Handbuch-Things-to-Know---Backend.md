@@ -55,21 +55,14 @@ Dokumentation Endpunkte
 * **JSON Anfrage:**
 ```json
  {
-    "id": 1,
     "start": "2022-02-15T12:00:00Z",
     "duration": 60,
     "person": {
-        "id": 1,
         "name": "Max Mustermann",
         "birthday": "2000-01-01",
         "gender": "male",
         "firstDonation": true,
         "telephoneNumber": "123456"
-    },
-    "request": {
-        "id": 1,
-        "created": "2022-02-15T11:57:13.094841Z",
-        "status": "requested"
     }
 }
 ```
