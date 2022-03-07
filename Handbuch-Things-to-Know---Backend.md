@@ -688,9 +688,7 @@ URL für den Websocket: `/websocket`
 
 ```json
 {
-   "errors":[
-      
-   ],
+   "errors":[],
    "data":{
       "id":1,
       "start":"2022-01-01T12:08:00",
