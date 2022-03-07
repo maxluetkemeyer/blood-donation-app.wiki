@@ -669,7 +669,7 @@ URL für den Websocket: `/websocket`
 {
    "action":"updateAppointment",
    "request_id":123,
-   "pk":1,
+   "id":1,
    "data":{
       "request":{
          "created":"2024-01-01T00:00:00",
