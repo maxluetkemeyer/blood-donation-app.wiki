@@ -669,8 +669,8 @@ URL für den Websocket: `/websocket`
 {
    "action":"updateAppointment",
    "request_id":123,
-   "id":1,
    "data":{
+      "id":1,
       "request":{
          "created":"2024-01-01T00:00:00",
          "status":"confirmed"
@@ -688,37 +688,29 @@ URL für den Websocket: `/websocket`
 
 ```json
 {
-   "errors":[],
+   "errors":[
+      
+   ],
    "data":{
-      "faqQuestions":[
-         {
-            "id":1,
-            "position":0
-         },
-         {
-            "id":2,
-            "position":1
-         }
-      ],
-      "faqQuestionTranslations":[
-         {
-            "id":1,
-            "head":"Test1",
-            "body":"Test1",
-            "language":"de_DE",
-            "faqQuestion":1
-         },
-         {
-            "id":2,
-            "head":"Test2",
-            "body":"Test2",
-            "language":"fr_FR",
-            "faqQuestion":2
-         }
-      ]
+      "id":1,
+      "start":"2022-01-01T12:08:00",
+      "duration":10,
+      "person":{
+         "id":1,
+         "name":"Test",
+         "birthday":"2022-03-03",
+         "gender":"",
+         "firstDonation":true,
+         "telephoneNumber":""
+      },
+      "request":{
+         "id":1,
+         "created":"2024-01-01T00:00:00",
+         "status":"confirmed"
+      }
    },
-   "action":"createFaqQuestions",
-   "response_status":201,
+   "action":"updateAppointment",
+   "response_status":200,
    "request_id":123
 }
 ```
