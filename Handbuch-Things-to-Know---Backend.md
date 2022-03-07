@@ -103,7 +103,7 @@ Dokumentation Endpunkte
 | ----------- | ----------- |
 | URL | /appointment_status?id=0 |
 | Methoden | `GET` |
-| URL Parameter | Benötigt: `id=[Integer]` |
+| URL Parameter | Benötigt: `id=[Integer]` vom Termin |
 
 * **JSON Response:**
 	**Code:** `200`
