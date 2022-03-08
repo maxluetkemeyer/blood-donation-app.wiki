@@ -12,9 +12,15 @@ Packages:
 
 
 
-Diese Packages können manuell installiert werden, oder indem man den Befehl `pip install -r requirements.txt` einmal im userApi Ordner und einmal im adminApi Order ausführt. 
+Diese Packages können manuell installiert werden, oder indem man den Befehl 
 
-Anschließend muss der Redisserver gestartet werden. `docker run -p 6379:6379 -d redis:5` 
+`pip install -r requirements.txt`
+
+ einmal im userApi Ordner und einmal im adminApi Order ausführt. 
+
+Anschließend muss der Redisserver gestartet werden. 
+
+`docker run -p 6379:6379 -d redis:5` 
 
 Nun muss die Datenbank initialisiert werden mit:  
 
