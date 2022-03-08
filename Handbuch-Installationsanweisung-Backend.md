@@ -45,6 +45,7 @@ Anschließend muss der Redisserver gestartet werden.
 Nun muss die Datenbank initialisiert werden mit:  
 
 `python3 manage.py makemigrations` danach 
+
 `python3 manage.py migrate`. 
 
 Anschließend wird der Server mit `python3 manage.py runserver` gestartet.
