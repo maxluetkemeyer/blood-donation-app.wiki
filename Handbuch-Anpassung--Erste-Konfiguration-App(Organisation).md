@@ -163,7 +163,7 @@ BLOOD-DONATION-APP
 
 #### logo.png
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/assets/images/logo.png" width="300"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/assets/images/logo.jpeg" width="300"/>
 
 </td>
 </tr>
