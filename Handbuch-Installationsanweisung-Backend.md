@@ -2,35 +2,35 @@
 ## Manuelle Installation
 Requirements: 
 
-Docker 
+* Docker 
 
-Python Version 3.9
+* Python Version 3.9
 
 Packages:
 
-Django>=3.0,<4.0
+* Django>=3.0,<4.0
 
-psycopg2>=2.8
+* psycopg2>=2.8
 
-mysqlclient
+* mysqlclient
 
-channels
+* channels
 
-djangorestframework
+* djangorestframework
 
-markdown
+* markdown
 
-django-filter
+* django-filter
 
-channels_redis
+* channels_redis
 
-djangochannelsrestframework
+* djangochannelsrestframework
 
-django_crontab
-
-
+* django_crontab
 
 
+
+Als allererstes muss das Git Projekt  geklont werden. [https://github.com/Deebronee/Blooddonation-backend](https://github.com/Deebronee/Blooddonation-backend)
 
 Diese Packages können manuell installiert werden, oder indem man den Befehl 
 
@@ -49,3 +49,5 @@ Nun muss die Datenbank initialisiert werden mit:
 `python3 manage.py migrate`. 
 
 Anschließend wird der Server mit `python3 manage.py runserver` gestartet.
+
+## Installation mit Docker
