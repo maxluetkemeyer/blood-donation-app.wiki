@@ -2,7 +2,7 @@
 ## Manuelle Installation
 Requirements: 
 
-* Docker 
+* Docker: [https://www.docker.com/get-started](https://www.docker.com/get-started)
 
 * Python Version 3.9
 
@@ -51,3 +51,12 @@ Nun muss die Datenbank initialisiert werden mit:
 Anschließend wird der Server mit `python3 manage.py runserver` gestartet.
 
 ## Installation mit Docker
+Für die Installation mit Docker ist die Installation von:
+
+Docker [https://www.docker.com/get-started](https://www.docker.com/get-started)
+
+Und 
+
+Docker-compose [https://docs.docker.com/compose/install/ ](https://docs.docker.com/compose/install/ )
+
+Benötigt.
