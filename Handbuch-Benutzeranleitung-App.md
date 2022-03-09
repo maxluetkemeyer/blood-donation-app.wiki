@@ -10,9 +10,10 @@ Damit Sie die App benutzen können, müssen sie zunächst auf Ihrem Smartphone i
     <img src="https://cdn-icons-png.flaticon.com/512/831/831276.png" width="100" height="100"/>
 </p>
 
-**!!!TODO: Namen und Cover der App einfügen!!!**
-
 Suchen Sie nach **_"Name der App einfügen"_** mit dem Symbol **_"Bild/Cover einfügen"_**. Klicken Sie anschließend auf **_installieren_**. Die App ist für Sie **_kostenfrei_**!
+
+## !!! ANPASSEN!!! Bei fertigem Design: Screenshots einfügen (spez. unten bei Funktionsbeschreibungen)
+- Screenshots im Ordner (Teams)
 
 <br>
 <br>
