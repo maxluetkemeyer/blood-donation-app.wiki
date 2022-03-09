@@ -1,5 +1,6 @@
 
 
+
 Weitere Informationen zum Backend<br>
 Updates/Issues mit docker etc.
 
@@ -333,12 +334,7 @@ URL für den Websocket: `/websocket`
 }
 ```
  
-* **Fehlermeldung:**
 
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
 
@@ -430,13 +426,7 @@ URL für den Websocket: `/websocket`
 }
 ```
  
-* **Fehlermeldung:**
 
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
 
@@ -527,13 +517,7 @@ URL für den Websocket: `/websocket`
 }
 ```
  
-* **Fehlermeldung:**
 
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
 
@@ -591,13 +575,6 @@ URL für den Websocket: `/websocket`
 }
 ```
  
-* **Fehlermeldung:**
-
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
 
@@ -645,15 +622,6 @@ URL für den Websocket: `/websocket`
    "request_id":123
 }
 ```
- 
-* **Fehlermeldung:**
-
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
-
 </details>
 
 ### 2.1.7 Termin bearbeiten
@@ -713,13 +681,6 @@ URL für den Websocket: `/websocket`
 }
 ```
  
-* **Fehlermeldung:**
-
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
 
@@ -756,30 +717,26 @@ URL für den Websocket: `/websocket`
 }
 ```
  
-* **Fehlermeldung:**
-
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
 
-### 2.1.9 Termine abonnieren
+### 2.1.9 Neue Termine abfragen
 <details>
 <summary> Details </summary>
 
 | | |
 | ----------- | ----------- |
-| action | `subscribe_to_appointment_activity` |
+| action | `newAppointments` |
 | data | `Appointment` |
 * **JSON Anfrage:**
 ```json
-	{
-	   "action":"subscribe_to_appointment_activity",
-	   "request_id":123
-	}
+{
+   "action":"newAppointments",
+   "request_id":123,
+   "data":{
+      "id":2
+   }
+}
 ```
 * **JSON Response:**
   
@@ -793,32 +750,51 @@ URL für den Websocket: `/websocket`
     **Content:** 
 ```json
 {
-   "id":4,
-   "start":"2022-01-01T12:00:00Z",
-   "duration":60,
-   "person":{
-      "id":2,
-      "name":"Websocket Tester",
-      "birthday":null,
-      "gender":"",
-      "firstDonation":false,
-      "telephoneNumber":null
-   },
-   "request":{
-      "id":4,
-      "created":"2022-03-01T16:41:30.940390Z",
-      "status":"pending"
-   }
+   "errors":[],
+   "data":[
+      {
+         "id":3,
+         "start":"2022-01-01T12:00:00",
+         "duration":60,
+         "person":{
+            "id":1,
+            "name":"Max Mustermann",
+            "birthday":"2000-01-01",
+            "gender":"male",
+            "firstDonation":true,
+            "telephoneNumber":"123456"
+         },
+         "request":{
+            "id":3,
+            "created":"2022-03-09T12:29:14.692562",
+            "status":"pending"
+         }
+      },
+      {
+         "id":4,
+         "start":"2022-01-01T12:00:00",
+         "duration":60,
+         "person":{
+            "id":1,
+            "name":"Max Mustermann",
+            "birthday":"2000-01-01",
+            "gender":"male",
+            "firstDonation":true,
+            "telephoneNumber":"123456"
+         },
+         "request":{
+            "id":4,
+            "created":"2022-03-09T12:29:15.176562",
+            "status":"pending"
+         }
+      }
+   ],
+   "action":"newAppointments",
+   "response_status":200,
+   "request_id":123
 }
 ```
  
-* **Fehlermeldung:**
-
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
 
 </details>
 
@@ -884,14 +860,6 @@ URL für den Websocket: `/websocket`
 }
 ```
  
-* **Fehlermeldung:**
-
-
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
-
 </details>
 
 
@@ -956,19 +924,61 @@ URL für den Websocket: `/websocket`
    "request_id":123
 }
 ```
- 
-* **Fehlermeldung:**
 
+</details>
 
+### 2.1.12 Statistik abfragen
+<details>
+<summary> Details </summary>
 
-* **Notes:**
+| | |
+| ----------- | ----------- |
+| action | `getStatistic` |
+| data | `Statistic` |
+* **JSON Anfrage:**
+```json
+	{
+	   "action":"getStatistic",
+	   "request_id":123
+	}
+```
+* **JSON Response:**
+  
+  
+ | | |
+| ----------- | ----------- |
+| fields | `action, request_id, response_status, errors, data` |
+  
 
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+  * **Code:** 200 <br />
+    **Content:** 
+```json
+{
+   "errors":[],
+   "data":[
+      {
+         "id":1,
+         "numberOfFirstTimeDonations":0,
+         "totalBookedAppointments":4,
+         "aged18to27":0,
+         "aged28to37":0,
+         "aged38to47":0,
+         "aged48to57":0,
+         "aged58to68":0,
+         "acceptedRequests":0,
+         "rejectedRequests":0,
+         "cancelledRequests":1
+      }
+   ],
+   "action":"getStatistic",
+   "response_status":200,
+   "request_id":123
+}
+```
+
 
 </details>
 
 
-
-* Statistiken abfragen
 =====
 * Termine löschen cronjob
