@@ -257,8 +257,6 @@ Im Folgenden ist ein Beispiel, was passiert, wenn man die *theme.dart* Datei an 
 <tr>
 <td>
 
-**theme.dart**
-
 ```dart
 
 Color _primaryColor = const Color(0xff0b4874);
