@@ -1,10 +1,9 @@
 # App-Konfiguration
 ___
-TODO: Einleitung
-- Einleitung in Wiki Abschnitt
-  - Was wird erklärt
-  - Möglichkeiten
-  - Notwendige Bedingungen - verweis auf installationsguides von Admin, App und Backend
+
+In dem Folgenden Wiki Abschnitt, wird erklärt, wie jede Blutspendeeinrichtung die App und auch das Admin-Interface konfigurieren und anpassen kann. Dafür gibt es einige Möglichkeiten, wie Logos, Wortwahl, oder auch ganze Fragen im FAQ ändern. Damit all diese Editierungsmöglichkeiten erreichbar sind, müssen zunächst die App, das Admin-Interface und das Backend Installiert werden. Dafür gibt es das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch Installationsanweisung-App(GitHub)">Handbuch: Installationsanweisung App(GitHub)</a>, das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Installationsanweisung-Admininterface(GitHub)">Handbuch: Installationsanweisung Admininterface(GitHub)</a> und zuletzt das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Installationsanweisung-Backend">Handbuch Installationsanweisung Backend</a>. 
+
+Wenn all diese Schritte erfolgreich durchgeführt wurden, kann mit der Konfiguration begonnen werden.
 
 ## Inhaltsverzeichnis
 
@@ -14,7 +13,6 @@ TODO: Einleitung
     - [1.1 Localization](#11-localization)
       - [Neue Sprachen hinzufügen](#neue-sprachen-hinzufügen)
       - [Neue Inhalte in vorhandenen Dateien](#neue-inhalte-in-vorhandenen-dateien)
-      - [Beispielhaft: Localization](#beispielhaft-localization)
     - [1.2 Bilder](#12-bilder)
     - [1.3 Theme](#13-theme)
   - [2. Admin-Frontend](#2-admin-frontend)
@@ -44,7 +42,7 @@ Um neue Sprachen hinzuzufügen, muss die Datei kopiert werden und die Textfelder
 
 Zunächst müssen alle Pakete neu geladen werden mit ```flutter pub get```, oder die *pubspec.yaml* Datei muss in VSCode gespeichert werden, was den selben Efekt hat.
 
-Damit VSCode's [interner linter](TODO:) mit dieser neuen Datei arbeiten kann, muss das Fenster einmal geschlossen werden. Wenn man nun das Fenster wieder öffnet, kann die neue Sprache problemlos eingesetzt werden.
+Damit VSCode's [interner linter](https://docs.flutter.dev/development/tools/vs-code) mit dieser neuen Datei arbeiten kann, muss das Fenster einmal geschlossen werden. Wenn man nun das Fenster wieder öffnet, kann die neue Sprache problemlos eingesetzt werden.
 
 #### Neue Inhalte in vorhandenen Dateien
 
@@ -52,7 +50,7 @@ Falls man neue Wörter und Sätze zu dem Programm hinzufügen möchte, wegen neu
 
 Wenn man bei allen Dokumenten die neuen Inhalte hinzugefügt wurden, dann wird genauso verfahren, wie bei dem [Hinzufügen einer neuen Sprache](#neue-sprachen-hinzufügen)
 
-#### Beispielhaft: Localization
+**Beispielhaft: Localization**
 
 <table>
 <tr>
@@ -187,11 +185,11 @@ BLOOD-DONATION-APP
 </tr>
 </table>
 
-**TODO: Screenshot aus App mit Veränderung**
-
 ### 1.3 Theme
 
-**TODO: Erklärung**
+Das Theme der App bestimmt den "Look and Feel" der App. Dieser ist aktuell sehr auf das [UKM](https://www.UKM.de) zugeschnitten und muss bei der Anpassung der App an die eigene Blutspendeanstalt angepasst werden.
+
+**Beispielhaft: Theme-Datei**
 
 <table>
 <tr>
@@ -241,21 +239,80 @@ final ThemeData lightTheme = ThemeData(
 </tr>
 </table>
 
-**TODO: Theme Unterschied zwischen Farbenwahl**
+Im Folgenden ist ein Beispiel, was passiert, wenn man die *theme.dart* Datei an den eigenen "Look and Feel" anpasst.
+
+<table>
+<tr>
+<td>
+
+**Theme Datei**
+
+</td>
+<td>
+
+**App**
+
+</td>
+</tr>
+<tr>
+<td>
+
+**theme.dart**
+
+```dart
+
+Color _primaryColor = const Color(0xff0b4874);
+Color _accentLight = const Color(0xfff2f9fa); 
+Color _accentDark = const Color(0xff5f7a8e);
+
+final ThemeData lightTheme = ThemeData(
+  primaryColor: _primaryColor,
+...
+
+```
+
+</td>
+<td>
+
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/images/Screen_theme_before.png" width="200"/>
+
+</td>
+</tr>
+<tr>
+<td>
+
+```dart
+
+Color _primaryColor = Colors.redAccent;
+Color _accentLight = Colors.black12;
+Color _accentDark = const Color(0xff5f7a8e);
+
+final ThemeData lightTheme = ThemeData(
+  primaryColor: _primaryColor,
+...
+
+```
+
+</td>
+<td>
+
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/images/Screen_theme_after.png" width="200"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 2. Admin-Frontend
 
-- Kurzer Hinweis auf Benutzeranleitung Admininterface und aktueller Screenshot
-
-**TODO: Einleitung, wo genutzt und wie genutzt**
+Das Admin-Frontend bildet neben dem User-Frontend unsere App aus der Sicht der tatsächlichen Nutzer. Dabei ist stellt das Admin-Frontend das Interface dar, welches Mitarbeiter benutzen, um Termine freizuschalten, Termine zu akzeptieren und die App selbst zu editieren. Wie das Admin-Interface funktioniert, wird im <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-Admininterface">Handbuch: Benutzeranleitung Admininterface</a> erklärt
 
 ### 2.1 Settings
 
-**TODO: Screenshots zu den Settings**
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/images/Settings_overview.png" width="300"/>
 
-- Wo findet man die Settings?
+Die "Settings" im Admin-Interface ermöglichen es, mobil und reibungslos neue FAQ- und Spenderfragen zu der App hinzuzufügen. Wie dies im exakten funktioniert, wird im Folgenden erklärt.
 
 **TODO: Screenshots zu dem Faq und den Donation Questions**
 
@@ -279,8 +336,6 @@ final ThemeData lightTheme = ThemeData(
 
 
 Auch im Admin Interface erlaubt es Localization uns uns, das Interface in mehrere Sprachen zu übersetzen. Für das Admin Interface ist aktuell nur eine Sprache implementiert, diese ist Englisch. Dabei handelt es sich um die Standard-Sprache in flutters Localization-Package. Wie man neue Sprachpakete hinzufügt oder bereits vorhandene editiert, [siehe oben](#11-localization).
-
-**TODO: Erklärung**
 
 <table>
 <tr>
@@ -335,11 +390,9 @@ BLOOD-DONATION-APP
 </tr>
 </table>
 
-- Erklärung der Files
-
 ### 2.3 Theme
 
-**TODO: Erklärung**
+Wie auch in der [App](#13-theme), hat auch das Admin-Interface eine Theme Datei, in welcher der "Look and Feel" der Applikation definiert wird. Wenn dieser geändert werden soll, sollte wie auch bei der [App](#13-theme) Verfahren werden.
 
 <table>
 <tr>
@@ -392,5 +445,3 @@ ThemeData lightTheme = ThemeData(
 </td>
 </tr>
 </table>
-
-**TODO: Theme Unterschied zwischen Farbenwahl**
