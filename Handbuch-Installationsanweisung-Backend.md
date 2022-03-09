@@ -60,3 +60,11 @@ Und
 Docker-compose [https://docs.docker.com/compose/install/ ](https://docs.docker.com/compose/install/ )
 
 Benötigt.
+
+Des Weiteren muss das Git Projekt [https://github.com/Deebronee/Blooddonation-backend](https://github.com/Deebronee/Blooddonation-backend) geklont werde. Danach muss in den Docker-2 Branch gewechselt werden. In diesem muss nun der Befehl: 
+
+`docker-compose up`
+
+Eingegeben werden. 
+
+
