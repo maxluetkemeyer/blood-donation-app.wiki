@@ -1,6 +1,6 @@
 # App-Konfiguration
 ___
-
+TODO: Einleitung
 - Einleitung in Wiki Abschnitt
   - Was wird erklärt
   - Möglichkeiten
@@ -12,33 +12,47 @@ ___
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. User-Frontend](#1-user-frontend)
     - [1.1 Localization](#11-localization)
-        - [app_de.arb](#app_dearb)
-        - [app_en.arb](#app_enarb)
+      - [Neue Sprachen hinzufügen](#neue-sprachen-hinzufügen)
+      - [Neue Inhalte in vorhandenen Dateien](#neue-inhalte-in-vorhandenen-dateien)
+      - [Beispielhaft: Localization](#beispielhaft-localization)
     - [1.2 Bilder](#12-bilder)
-      - [logo_square.png](#logo_squarepng)
-      - [logo.png](#logopng)
     - [1.3 Theme](#13-theme)
-        - [theme.dart](#themedart)
   - [2. Admin-Frontend](#2-admin-frontend)
     - [2.1 Settings](#21-settings)
       - [2.1.1 FAQ](#211-faq)
       - [2.1.2 Donation Questions](#212-donation-questions)
     - [2.2 Localization](#22-localization)
-        - [app_en.arb](#app_enarb-1)
     - [2.3 Theme](#23-theme)
-        - [theme.dart](#themedart-1)
+        - [theme.dart](#themedart)
+
+
+---
 
 ## 1. User-Frontend
 
-- Kurzer Verweis Benutzeranleitung App und aktueller Screenshot
-
-**TODO: Einleitung, wo genutzt und wie genutzt**
+Das User-Frontend bildet neben dem Admin-Frontend unsere App aus der Sicht der tatsächlichen Nutzer. Dabei stellt das User-Frontend die App dar, die der Nutzer tatsächlich benutzt, um einen Termin zu buchen. Wie diese App funktioniert, wird im <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-App">Handbuch: Benutzeranleitung-App</a> erklärt.
 
 ### 1.1 Localization
 
-Localization erlaubt es uns, unsere App in mehreren Sprachen anzubieten, ohne jedes mal die eingestellte Sprache prüfen zu müssen. Im Hintergrund wird die Einstellungssprache des Gerätes gesucht und dann wird in den dem entsprechenden Dateien nach dem eingestellten Begriff oder wortlaut gesucht.
+Localization erlaubt es uns, unsere App in mehreren Sprachen anzubieten, ohne jedes mal die eingestellte Sprache prüfen zu müssen. Im Hintergrund wird die Einstellungssprache des Gerätes herausgefunden, und dann wird in den dem entsprechenden Dateien nach dem eingestellten Begriff oder wortlaut gesucht.
 
-**TODO: Erklärung**
+Diese Dateien können bearbeitet und erweitert werden. Wie das funktioniert, wird im Anschluss erklärt.
+
+#### Neue Sprachen hinzufügen
+
+Um neue Sprachen hinzuzufügen, muss die Datei kopiert werden und die Textfelder müssen bearbeitet werden. Dabei wird eine Fehlermeldung auftreten, die über zwei Schritte entfernt wird.
+
+Zunächst müssen alle Pakete neu geladen werden mit ```flutter pub get```, oder die *pubspec.yaml* Datei muss in VSCode gespeichert werden, was den selben Efekt hat.
+
+Damit VSCode's [interner linter](TODO:) mit dieser neuen Datei arbeiten kann, muss das Fenster einmal geschlossen werden. Wenn man nun das Fenster wieder öffnet, kann die neue Sprache problemlos eingesetzt werden.
+
+#### Neue Inhalte in vorhandenen Dateien
+
+Falls man neue Wörter und Sätze zu dem Programm hinzufügen möchte, wegen neuen Features oder aus anderen Gründen, muss diese Editierung in allen *.arb* Dokumenten statt finden. Sonst betitelt flutter diese Änderungen als fehlerhaft und kompiliert nicht.
+
+Wenn man bei allen Dokumenten die neuen Inhalte hinzugefügt wurden, dann wird genauso verfahren, wie bei dem [Hinzufügen einer neuen Sprache](#neue-sprachen-hinzufügen)
+
+#### Beispielhaft: Localization
 
 <table>
 <tr>
@@ -71,7 +85,7 @@ BLOOD-DONATION-APP
 </td>
 <td>
 
-##### app_de.arb
+**app_de.arb**
 
 ```dart
 
@@ -90,7 +104,7 @@ BLOOD-DONATION-APP
 
 ```
 
-##### app_en.arb
+**app_en.arb**
 
 ```dart
 
@@ -113,11 +127,17 @@ BLOOD-DONATION-APP
 </tr>
 </table>
 
-- Erklärung der Files
+Die Dateien enthalten dabei eine Map, die String zu String überführt. Zusätzlich kann, wie man bei der Variable *appTitle* sieht, weitere Informationen, zu jedem einzelnen Variable zu geben, die bei der Programmierung der App helfen können.
+
+Bei Benutzung in der Programmierumgebung, kann es hilfbar sein, sich die [Dokumentation](https://docs.flutter.dev/development/accessibility-and-localization/internationalization) von flutters Localization anzuschauen.
 
 ### 1.2 Bilder
 
-**TODO: Bilder Erklärung**
+In unserem Projekt wurden viele Bilder verwendet, die sich speziell auf unseren initialen Partner, das [UKM](https://www.ukm.de/) beziehen. Um die App und auch das Admin Interface an die Bedürfnisse und den Stil des eigenen Krankenhauses oder Blutspendeeinrichtung anzupassen, müssen einige Bilder bearbeitet werden. 
+
+Diese können in dem Ordner ```blood-donation-app > assets > images``` bearbeitet werden. Am einfachsten ist es dabei, die Bilder unter dem selben Namen zu speichern, aber es können selbstverständlich auch die Namen im Code bearbeitet werden, wenn dies gewünscht ist.
+
+Nach dem Hinzufügen von Bildern, muss ```flutter pub get``` aufgerufen werden, damit die neuen assets geladen werden. Falls neue Bilder hinzugefügt werden sollen, müssen diese in der *pubspec.yaml*-Datei registriert werden, worauf wieder ein Aufruf von ```flutter pub get``` folgen muss.
 
 <table>
 <tr>
@@ -142,9 +162,7 @@ BLOOD-DONATION-APP
 │   │   ...
 │   └───images
 │       │   blood_drop.riv
-│       │   block_screen_design_mock.png
 │       │   entrance_panorama.jpg
-│       │   home_screen_design_mock.png
 │       │   logo_square.png
 │       │   logo.png
 │       │   ...
@@ -155,13 +173,13 @@ BLOOD-DONATION-APP
 
 <td>
 
-#### logo_square.png
+**logo_square.png**
 
 
 
 <img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/assets/images/logo_square.png" width="300"/>
 
-#### logo.png
+**logo.png**
 
 <img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/assets/images/logo.jpeg" width="300"/>
 
@@ -205,7 +223,7 @@ BLOOD-DONATION-APP
 </td>
 <td>
 
-##### theme.dart
+**theme.dart**
 
 ```dart
 
@@ -224,6 +242,8 @@ final ThemeData lightTheme = ThemeData(
 </table>
 
 **TODO: Theme Unterschied zwischen Farbenwahl**
+
+---
 
 ## 2. Admin-Frontend
 
@@ -258,7 +278,7 @@ final ThemeData lightTheme = ThemeData(
 ### 2.2 Localization
 
 
-Auch im Admin Interface erlaubt es Localization uns uns, das Interface in mehrere Sprachen zu übersetzen. [s.o.](#11-localization)
+Auch im Admin Interface erlaubt es Localization uns uns, das Interface in mehrere Sprachen zu übersetzen. Für das Admin Interface ist aktuell nur eine Sprache implementiert, diese ist Englisch. Dabei handelt es sich um die Standard-Sprache in flutters Localization-Package. Wie man neue Sprachpakete hinzufügt oder bereits vorhandene editiert, [siehe oben](#11-localization).
 
 **TODO: Erklärung**
 
@@ -292,7 +312,7 @@ BLOOD-DONATION-APP
 </td>
 <td>
 
-##### app_en.arb
+**app_en.arb**
 
 ```dart
 
