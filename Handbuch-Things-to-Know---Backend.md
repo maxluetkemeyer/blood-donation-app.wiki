@@ -1,6 +1,7 @@
 
 
 
+
 Weitere Informationen zum Backend<br>
 Updates/Issues mit docker etc.
 
@@ -546,9 +547,7 @@ URL für den Websocket: `/websocket`
 
 ```json
 {
-   "errors":[
-      
-   ],
+   "errors":[],
    "data":[
       {
          "id":1,
@@ -641,7 +640,7 @@ URL für den Websocket: `/websocket`
       "id":1,
       "request":{
          "created":"2024-01-01T00:00:00",
-         "status":"confirmed"
+         "status":"accepted"
       }
    }
 }
@@ -672,7 +671,7 @@ URL für den Websocket: `/websocket`
       "request":{
          "id":1,
          "created":"2024-01-01T00:00:00",
-         "status":"confirmed"
+         "status":"accepted"
       }
    },
    "action":"updateAppointment",
