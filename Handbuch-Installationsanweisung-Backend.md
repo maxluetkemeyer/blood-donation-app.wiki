@@ -24,7 +24,9 @@ Als allererstes muss das Git Projekt  geklont werden. [https://github.com/Deebro
 
 Diese Packages können manuell installiert werden, oder indem man den Befehl 
 
-`pip install -r requirements.txt`
+```
+pip install -r requirements.txt
+```
 
  einmal im userApi Ordner und einmal im adminApi Order ausführt. Anschließend muss der Redisserver gestartet werden. 
 
