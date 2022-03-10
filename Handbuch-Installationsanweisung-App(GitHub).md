@@ -1,10 +1,10 @@
- <h2>
+ <h3>
         Im Folgenden wird die Installation der App erklärt, 
         führen Sie die aufgeführten Schritte in der hier angegebenen 
         Reihenfolge durch, anschließend können Sie auf ihrem Rechner 
         lokal eine Testversion der App ausführen und den Quellcode 
         nach Ihrem Belieben einsehen und verändern.
-    </h2>
+    </h3>
     <ol>
         <li>
             <h3>
