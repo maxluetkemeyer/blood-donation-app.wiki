@@ -1,7 +1,7 @@
 # App-Konfiguration
 ___
 
-In dem Folgenden Wiki Abschnitt, wird erklärt, wie jede Blutspendeeinrichtung die App und auch das Admin-Interface konfigurieren und anpassen kann. Dafür gibt es einige Möglichkeiten, wie Logos, Wortwahl, oder auch ganze Fragen im FAQ ändern. Damit all diese Editierungsmöglichkeiten erreichbar sind, müssen zunächst die App, das Admin-Interface und das Backend Installiert werden. Dafür gibt es das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch Installationsanweisung-App(GitHub)">Handbuch: Installationsanweisung App(GitHub)</a>, das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Installationsanweisung-Admininterface(GitHub)">Handbuch: Installationsanweisung Admininterface(GitHub)</a> und zuletzt das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Installationsanweisung-Backend">Handbuch Installationsanweisung Backend</a>. 
+In dem folgenden Wiki Abschnitt, wird erklärt, wie jede Blutspendeeinrichtung die App und auch die Verwaltungsoberfläche konfigurieren und anpassen kann. Dafür gibt es einige Möglichkeiten, wie Logos, Wortwahl, oder auch ganze Fragen im FAQ ändern. Damit all diese Editierungsmöglichkeiten erreichbar sind, müssen zunächst die App, die Verwaltungsoberfläche und das Backend installiert werden. Dafür gibt es das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch Installationsanweisung-App(GitHub)">Handbuch: Installationsanweisung App(GitHub)</a>, das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Installationsanweisung-Admininterface(GitHub)">Handbuch: Installationsanweisung Verwaltungsoberfläche(GitHub)</a> und zuletzt das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Installationsanweisung-Backend">Handbuch Installationsanweisung Backend</a>. 
 
 Wenn all diese Schritte erfolgreich durchgeführt wurden, kann mit der Konfiguration begonnen werden.
 
@@ -32,7 +32,7 @@ Das User-Frontend bildet neben dem Admin-Frontend unsere App aus der Sicht der t
 
 ### 1.1 Localization
 
-Localization erlaubt es uns, unsere App in mehreren Sprachen anzubieten, ohne jedes mal die eingestellte Sprache prüfen zu müssen. Im Hintergrund wird die Einstellungssprache des Gerätes herausgefunden, und dann wird in den dem entsprechenden Dateien nach dem eingestellten Begriff oder wortlaut gesucht.
+Localization erlaubt es uns, unsere App in mehreren Sprachen anzubieten, ohne jedes Mal die eingestellte Sprache prüfen zu müssen. Im Hintergrund wird die Einstellungssprache des Gerätes herausgefunden, und dann wird in den entsprechenden Dateien nach dem eingestellten Begriff oder Wortlaut gesucht.
 
 Diese Dateien können bearbeitet und erweitert werden. Wie das funktioniert, wird im Anschluss erklärt.
 
@@ -40,13 +40,13 @@ Diese Dateien können bearbeitet und erweitert werden. Wie das funktioniert, wir
 
 Um neue Sprachen hinzuzufügen, muss die Datei kopiert werden und die Textfelder müssen bearbeitet werden. Dabei wird eine Fehlermeldung auftreten, die über zwei Schritte entfernt wird.
 
-Zunächst müssen alle Pakete neu geladen werden mit ```flutter pub get```, oder die *pubspec.yaml* Datei muss in VSCode gespeichert werden, was den selben Efekt hat.
+Zunächst müssen alle Pakete neu geladen werden, mit ```flutter pub get```, oder die *pubspec.yaml* Datei muss in VSCode gespeichert werden, was denselben Effekt hat.
 
 Damit VSCode's [interner linter](https://docs.flutter.dev/development/tools/vs-code) mit dieser neuen Datei arbeiten kann, muss das Fenster einmal geschlossen werden. Wenn man nun das Fenster wieder öffnet, kann die neue Sprache problemlos eingesetzt werden.
 
 #### Neue Inhalte in vorhandenen Dateien
 
-Falls man neue Wörter und Sätze zu dem Programm hinzufügen möchte, wegen neuen Features oder aus anderen Gründen, muss diese Editierung in allen *.arb* Dokumenten statt finden. Sonst betitelt flutter diese Änderungen als fehlerhaft und kompiliert nicht.
+Falls man neue Wörter und Sätze zu dem Programm hinzufügen möchte, wegen neuen Features oder aus anderen Gründen, muss diese Editierung in allen *.arb* Dokumenten stattfinden. Sonst betitelt flutter diese Änderungen als fehlerhaft und kompiliert nicht.
 
 Wenn man bei allen Dokumenten die neuen Inhalte hinzugefügt wurden, dann wird genauso verfahren, wie bei dem [Hinzufügen einer neuen Sprache](#neue-sprachen-hinzufügen)
 
@@ -125,17 +125,17 @@ BLOOD-DONATION-APP
 </tr>
 </table>
 
-Die Dateien enthalten dabei eine Map, die String zu String überführt. Zusätzlich kann, wie man bei der Variable *appTitle* sieht, weitere Informationen, zu jedem einzelnen Variable zu geben, die bei der Programmierung der App helfen können.
+Die Dateien enthalten dabei eine Map, die String zu String überführt. Zusätzlich kann, wie man bei der Variable *appTitle* sieht, weitere Informationen, zu jeder einzelnen Variable zu geben, die bei der Programmierung der App helfen können.
 
-Bei Benutzung in der Programmierumgebung, kann es hilfbar sein, sich die [Dokumentation](https://docs.flutter.dev/development/accessibility-and-localization/internationalization) von flutters Localization anzuschauen.
+Bei Benutzung in der Programmierumgebung, kann es hilfreich sein, sich die [Dokumentation](https://docs.flutter.dev/development/accessibility-and-localization/internationalization) von flutters Localization anzuschauen.
 
 ### 1.2 Bilder
 
-In unserem Projekt wurden viele Bilder verwendet, die sich speziell auf unseren initialen Partner, das [UKM](https://www.ukm.de/) beziehen. Um die App und auch das Admin Interface an die Bedürfnisse und den Stil des eigenen Krankenhauses oder Blutspendeeinrichtung anzupassen, müssen einige Bilder bearbeitet werden. 
+In unserem Projekt wurden viele Bilder verwendet, die sich speziell auf unseren initialen Partner, das [UKM](https://www.ukm.de/) beziehen. Um die App und auch die Verwaltungsoberfläche an die Bedürfnisse und den Stil des eigenen Krankenhauses oder Blutspendeeinrichtung anzupassen, müssen einige Bilder bearbeitet werden. 
 
-Diese können in dem Ordner ```blood-donation-app > assets > images``` bearbeitet werden. Am einfachsten ist es dabei, die Bilder unter dem selben Namen zu speichern, aber es können selbstverständlich auch die Namen im Code bearbeitet werden, wenn dies gewünscht ist.
+Diese können in dem Ordner ```blood-donation-app > assets > images``` bearbeitet werden. Am einfachsten ist es dabei, die Bilder unter demselben Namen zu speichern, aber es können selbstverständlich auch die Namen im Code bearbeitet werden, wenn dies gewünscht ist.
 
-Nach dem Hinzufügen von Bildern, muss ```flutter pub get``` aufgerufen werden, damit die neuen assets geladen werden. Falls neue Bilder hinzugefügt werden sollen, müssen diese in der *pubspec.yaml*-Datei registriert werden, worauf wieder ein Aufruf von ```flutter pub get``` folgen muss.
+Nach dem Hinzufügen von Bildern, muss ```flutter pub get``` aufgerufen werden, damit die neuen Assets geladen werden. Falls neue Bilder hinzugefügt werden sollen, müssen diese in der *pubspec.yaml*-Datei registriert werden, worauf wieder ein Aufruf von ```flutter pub get``` folgen muss.
 
 <table>
 <tr>
@@ -304,13 +304,13 @@ final ThemeData lightTheme = ThemeData(
 
 ## 2. Admin-Frontend
 
-Das Admin-Frontend bildet neben dem User-Frontend unsere App aus der Sicht der tatsächlichen Nutzer. Dabei ist stellt das Admin-Frontend das Interface dar, welches Mitarbeiter benutzen, um Termine freizuschalten, Termine zu akzeptieren und die App selbst zu editieren. Wie das Admin-Interface funktioniert, wird im <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-Admininterface">Handbuch: Benutzeranleitung Admininterface</a> erklärt
+Das Admin-Frontend bildet neben dem User-Frontend unsere App, aus der Sicht der tatsächlichen Nutzer. Dabei stellt die Verwaltungsoberfläche das Interface dar, welches Mitarbeiter benutzen, um Termine freizuschalten, Termine zu akzeptieren und die App selbst zu editieren. Wie die Verwaltungsoberfläche funktioniert, wird im <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-Admininterface">Handbuch: Benutzeranleitung Verwaltungsobefläche</a> erklärt.
 
 ### 2.1 Settings
 
 <img src="https://github.com/maxluetkemeyer/blood-donation-app/images/Settings_overview.png" width="300"/>
 
-Die "Settings" im Admin-Interface ermöglichen es, mobil und reibungslos neue FAQ- und Spenderfragen zu der App hinzuzufügen. Wie dies im exakten funktioniert, wird im Folgenden erklärt.
+Die "Settings" in der Verwaltungsoberfläche ermöglichen es, mobil und reibungslos neue FAQ- und Spenderfragen zu der App hinzuzufügen. Wie dies genau funktioniert, wird im Folgenden erklärt.
 
 **TODO: Screenshots zu dem Faq und den Donation Questions**
 
@@ -333,7 +333,7 @@ Die "Settings" im Admin-Interface ermöglichen es, mobil und reibungslos neue FA
 ### 2.2 Localization
 
 
-Auch im Admin Interface erlaubt es Localization uns uns, das Interface in mehrere Sprachen zu übersetzen. Für das Admin Interface ist aktuell nur eine Sprache implementiert, diese ist Englisch. Dabei handelt es sich um die Standard-Sprache in flutters Localization-Package. Wie man neue Sprachpakete hinzufügt oder bereits vorhandene editiert, [siehe oben](#11-localization).
+Auch in der Verwaltungsoberfläche erlaubt es Localization uns, das Interface in mehrere Sprachen zu übersetzen. Für die Verwaltungsoberfläche ist aktuell nur eine Sprache implementiert, diese ist Englisch. Dabei handelt es sich um die Standard-Sprache in flutters Localization-Package. Wie man neue Sprachpakete hinzufügt oder bereits vorhandene editiert, [siehe oben](#11-localization).
 
 <table>
 <tr>
@@ -390,7 +390,7 @@ BLOOD-DONATION-APP
 
 ### 2.3 Theme
 
-Wie auch in der [App](#13-theme), hat auch das Admin-Interface eine Theme Datei, in welcher der "Look and Feel" der Applikation definiert wird. Wenn dieser geändert werden soll, sollte wie auch bei der [App](#13-theme) Verfahren werden.
+Wie auch in der [App](#13-theme), hat auch die Verwaltungsoberfläche eine Theme Datei, in welcher der "Look and Feel" der Applikation definiert wird. Wenn dieser geändert werden soll, sollte wie auch bei der [App](#13-theme) Verfahren werden.
 
 <table>
 <tr>
