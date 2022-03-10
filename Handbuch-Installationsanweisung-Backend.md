@@ -1,5 +1,7 @@
 # Backend Installation
 
+Das Backend ist die Software, die mit den Daten arbeitet und diese speichert. In unserem Fall ist dies ein Server, der sowohl mit der adminApi als auch mit der userApi kommuniziert. Die Software, die auf diesem Server läuft, braucht folgende Dinge:
+ 
 Requirements: 
 
 * [Docker](https://www.docker.com/get-started)
