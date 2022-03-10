@@ -28,7 +28,7 @@ Wenn all diese Schritte erfolgreich durchgeführt wurden, kann mit der Konfigura
 
 ## 1. User-Frontend
 
-Das User-Frontend bildet neben dem Admin-Frontend unsere App aus der Sicht der tatsächlichen Nutzer. Dabei stellt das User-Frontend die App dar, die der Nutzer tatsächlich benutzt, um einen Termin zu buchen. Wie diese App funktioniert, wird im <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-App">Handbuch: Benutzeranleitung-App</a> erklärt.
+Das User-Frontend bildet neben dem Admin-Frontend, unsere App aus der Sicht der tatsächlichen Nutzer. Dabei stellt das User-Frontend die App dar, die der Nutzer tatsächlich benutzt, um einen Termin zu buchen. Wie diese App funktioniert, wird im <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-App">Handbuch: Benutzeranleitung-App</a> erklärt.
 
 ### 1.1 Localization
 
