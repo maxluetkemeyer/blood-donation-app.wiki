@@ -7,7 +7,7 @@
 <ol>
     <li>
         <h3>
-            Den Quell-Code von Git herunterladen:
+            Den Quell-Code über Git herunterladen:
         </h3>
         <a href="https://github.com/maxluetkemeyer/blood-donation-app">Git Repository</a>
     </li>
