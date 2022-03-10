@@ -2,7 +2,7 @@
 ## Manuelle Installation
 Requirements: 
 
-* Docker: [https://www.docker.com/get-started](https://www.docker.com/get-started)
+* Docker: [Docker](https://www.docker.com/get-started)
 * Python Version 3.9
 
 Packages:
@@ -45,7 +45,7 @@ Für die Installation mit Docker ist die Installation von:
 
 Docker [https://www.docker.com/get-started](https://www.docker.com/get-started)
 
-Und 
+und 
 
 Docker-compose [https://docs.docker.com/compose/install/ ](https://docs.docker.com/compose/install/ )
 
