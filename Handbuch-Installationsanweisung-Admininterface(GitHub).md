@@ -1,9 +1,9 @@
-<h2>
+<h3>
     Im Folgenden wird die Installation der Verwaltungsoberfläche erklärt, 
     führen Sie die aufgeführten Schritte in der hier angegebenen Reihenfolge durch, 
     anschließend können Sie eine Testversion der Verwaltungsoberfläche auf Ihrem 
     Rechner lokal ausführen und den Quellcode nach Ihrem Belieben einsehen und verändern.
-</h2>
+</h3>
 <ol>
     <li>
         <h3>
@@ -49,4 +49,3 @@
     </li>
 </ol>
 <br>
-Verknüpfung ans backend
