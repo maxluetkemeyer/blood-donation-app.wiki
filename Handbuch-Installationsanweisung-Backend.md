@@ -2,23 +2,23 @@
 
 Das Backend ist die Software, die mit den Daten arbeitet und diese speichert. In unserem Fall ist dies ein Server, der sowohl mit der adminApi als auch mit der userApi kommuniziert. Die Software, die auf diesem Server läuft, braucht folgende Dinge:
  
-Requirements: 
+1. Requirements: 
 
-* [Docker](https://www.docker.com/get-started)
-* [Python Version 3.9](https://www.python.org/downloads/)
+> * [Docker](https://www.docker.com/get-started)
+> * [Python Version 3.9](https://www.python.org/downloads/)
 
-Packages:
+2. Packages:
 
-* Django>=3.0,<4.0
-* psycopg2>=2.8
-* mysqlclient
-* channels
-* djangorestframework
-* markdown
-* django-filter
-* channels_redis
-* djangochannelsrestframework
-* django_crontab
+> * Django>=3.0,<4.0
+> * psycopg2>=2.8
+> * mysqlclient
+> * channels
+> * djangorestframework
+> * markdown
+> * django-filter
+> * channels_redis
+> * djangochannelsrestframework
+> * django_crontab
 
 
 ## Manuelle Installation
