@@ -3,29 +3,19 @@
 Requirements: 
 
 * Docker: [https://www.docker.com/get-started](https://www.docker.com/get-started)
-
 * Python Version 3.9
 
 Packages:
 
 * Django>=3.0,<4.0
-
 * psycopg2>=2.8
-
 * mysqlclient
-
 * channels
-
 * djangorestframework
-
 * markdown
-
 * django-filter
-
 * channels_redis
-
 * djangochannelsrestframework
-
 * django_crontab
 
 
@@ -36,9 +26,7 @@ Diese Packages können manuell installiert werden, oder indem man den Befehl
 
 `pip install -r requirements.txt`
 
- einmal im userApi Ordner und einmal im adminApi Order ausführt. 
-
-Anschließend muss der Redisserver gestartet werden. 
+ einmal im userApi Ordner und einmal im adminApi Order ausführt. Anschließend muss der Redisserver gestartet werden. 
 
 `docker run -p 6379:6379 -d redis:5` 
 
