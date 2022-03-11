@@ -314,8 +314,32 @@ Die "Settings" im Admin-Interface ermöglichen es, mobil und reibungslos neue FA
 
 #### 2.1.1 FAQ
 
+<table>
+<tr>
+<td>
+
+**Screenshot Admin-Interface**
+
+</td>
+<td>
+
+**Screenshot App**
+
+</td>
+</tr>
+<tr>
+<td>
+
 <img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Screen_Faq_set.png" width="700"/>
 
+</td>
+<td>
+
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Screen_Faq_app.png" width="300"/>
+
+</td>
+</tr>
+<table>
 
 In den FAQ Einstellungen können ohne auf den Code direkt zuzugreifen, neue FAQ Fragen erstellt, alte Fragen gelöscht, die Reihenfolge und der Inhalt der Fragen geändert werden. Dies ist in dem oben gezeigten Interface dargestellt. Im folgenden werden die einzelnen Aktivitäten erklärt.
 
@@ -340,8 +364,32 @@ Zusätzlich kann die Reihenfolge der Fragen geändert werden. dies geschieht üb
 Nachdem Änderungen an den Fragen durchgeführt wurden, MÜSSEN die Änderungen gespeichert werden um einen Effekt auf Nutzerseite zu bewirken. Wenn dies nicht passiert, dann werden die Änderungen nach schließen der Applikation gelöscht. Um dies zu vermeiden, existiert der Speicherknopf oben rechts im Fenster. Wenn dieser gedrückt wird, wird der aktuelle Status der Admin FAQ-Settings gespeichert.
 
 #### 2.1.2 Donation Questions
+<table>
+<tr>
+<td>
+
+**Screenshot Admin-Interface**
+
+</td>
+<td>
+
+**Screenshot App**
+
+</td>
+</tr>
+<tr>
+<td>
 
 <img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Screen_Don_set.png" width="700"/>
+
+</td>
+<td>
+
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Screen_Don_app.png" width="300"/>
+
+</td>
+</tr>
+<table>
 
 In den Spenderfragen Einstellungen können ohne auf den Code direkt zuzugreifen, neue Spenderfragen erstellt, alte Fragen gelöscht, die Reihenfolge und der Inhalt der Fragen geändert werden. Dies ist in dem oben gezeigten Interface dargestellt. Die einzelnen Aktivitäten sind dabei sehr ähnlich wie bei dem [FAQ](#211-faq) mit dem Unterschied, dass nur eine Frage eingegeben wird und eine Option, ob "ja" oder "nein" die gewünschte Antwort des Users bei den Spenderfragen ist. Dies ist, um dem Admin alle Möglichkeiten offen zu lassen beim Fragen erstellen. So sollte die Frage "Sind sie Älter als 18?" mit "ja" beantwortet werden, jedoch die Frage "Sind sie HIV positiv getestet?" mit "nein". Neben diesen beiden Änderungen kann man sich an dem [FAQ](#211-faq) orientieren. 
 
