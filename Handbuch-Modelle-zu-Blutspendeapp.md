@@ -114,31 +114,31 @@ Die Tests wurden mit Hilfe der Packages „Test“, sowie „Flutter_Test“ und
  Mit den Tests sollen reale und sinnvolle Aktionen von Nutzern in der App abgebildet werden und durch die Tests können wir sicherstellen, dass die Abläufe fehlerfrei möglich sind. Die Tests sind in einzelne Funktionalitäten gegliedert. Dabei stehen die Pfeile für die Aktionen von Usern und die Blöcke für die Anzeige, die aus der Interaktion folgt. Aufgrund der Dynamik der App war es bei einzelnen Aspekten nicht möglich, die Tests statisch zu schreiben. An der Stelle wurden die Tests manuell ausgeführt und sind nicht in der Testdatei implementiert. Im Folgenden werden die durchgeführten Tests genauer beschrieben.
 
 #### 3.2.1. Onboarding
-***Bild einfügen***<br>
+https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Onboarding.drawio.png<br>
 Das Onboarding findet statt, wenn ein Nutzer die App zum ersten Mal benutzt. Dabei werden ihm vier Informationsseiten angezeigt, wie zum Beispiel Informationen zu dem A-B-0 System bei den Blutgruppen. Ziel des Tests ist die Verknüpfung zwischen den einzelnen Seiten und die Navigation über diese sicherzustellen. Wenn man das Onboarding vollständig durchlaufen hat, gelangt man zum Startbildschirm und der Test ist absolviert. Bei den weiteren Tests wird dieser Schritt durch die Funktion init() übersprungen.
 
 #### 3.2.2. Navigation
-***Bild einfügen***<br>
+https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Navigation.drawio.png
 Nach dem Onboarding kann ein Nutzer mit der App interagieren. Dabei gibt es vier Hauptseiten, die über die Navigationsbar erreichbar sind: Den Startbildschirm, die Buchungsübersicht, die Kartenübersicht und die FAQ Übersicht. Dieser Test stellt sicher, dass ein Nutzer von jeder Übersicht in jede beliebige andere Übersicht wechseln kann. Die Pfeile sind nach den Definitionen der Navigationsaktionen benannt.
 
 #### 3.2.3 Buchungsprozess
-***Bild einfügen***<br>
+https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Buchungsprozess.drawio.png<br>
 Weil für das Testen des Buchungsprozesses mögliche Termine vorhanden sein müssen, handelt es sich bei dem Buchungsprozess um einen stark-dynamischen Prozess. Dieser wurde nicht implementiert, sondern manuell getestet.<br>
 Der Buchungsprozess ist der Kern der Blutspende-App. Dabei gibt es zwei Abfragen, die nicht von dem Nutzer durchgeführt werden: Die vorhandenen Nutzerdaten und eine aktive Zeitsperre für das Blutspenden. Wenn der Buchungsprozess ohne vorhandene Nutzerdaten gestartet wird, muss ein Nutzer zuerst seinen Namen und sein Geburtsdatum eingeben. Damit alle Namen akzeptiert werden, gibt es fünf verschiedene Namen, die bei den Tests verwendet werden. Diese setzen sich aus Vor- Zwischen- und Nachnamen, sowie Namen mit Sonderzeichen und Doppel-Namen zusammen. Weiterhin werden Geburtsdatum und die Telefonnummer gefordert. Nachdem der Nutzer seine Daten eingegeben hat, kann er den Tag für die Blutspende auswählen. Sollte der Tag wegen einer Zeitsperre ungültig sein, kann diese umgangen werden, oder es wird ein anderer Tag ausgewählt. Letztlich wird der Nutzer nach der präferierten Uhrzeit gefragt und es müssen alle Fragen, die eine Person vom Blutspenden ausschließen, beantwortet werden. Durch zwei weitere Bestätigungen wird der Termin gebucht und der Nutzer befindet sich auf der Startseite. Während dem gesamten Prozess, kann ein Nutzer den Buchungsvorgang abbrechen, wodurch er, nach einer Bestätigung, bei der Übersicht zum Buchungsprozess landet.
 
 #### 3.2.4. Karte
-***Bild einfügen***<br>
+https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Karte.drawio.png<br>
 Die Übersicht der Karte wird getestet, indem einmal das angezeigte 360° Bild ausgewählt wird. Dazu wird noch die Anzeige der Karte, sowie die Verlinkung zu Google Maps getestet, wo der richtige Eingang am UKM bereits als Zielort eingetragen sein soll. 
 
 #### 3.2.5. FAQ
-***Bild einfügen***<br>
+https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Faq.drawio.png<br>
 Bei den FAQ soll ein Nutzer häufig gestellte Fragen angezeigt bekommen, falls er sich ebenfalls bei etwas unklar ist. Dabei soll maximal eine Antwort für eine entsprechende Frage angezeigt werden. Dementsprechend wird durch das Ausklappen einer weiteren Antwort die bisher angezeigt geschlossen. Auch durch das erneute Auswählen der gleichen Frage wird die Antwort wieder eingeklappt. Da die einzelnen Fragen durch das Admin-Interface definiert werden, wurden auch diese Tests nur manuell durchgeführt.
 
 #### 3.2.6. Nutzerdaten
-***Bild einfügen***<br>
+https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/UserData.drawio.png<br>
 Zu den Nutzerdaten gelangt ein Nutzer, indem er das erweiterte Menu auswählt und dort die Nutzerdaten anklickt. Auf der Seite werden der Name, das Geburtsdatum, das Geschlecht, die Telefonnummer, sowie der letzte Blutspendetermin angezeigt. Indem die Felder ausgewählt werden, können die gespeicherten Daten verändert werden. Wie auch schon bei dem Buchungsprozess werden dabei verschiedene Namen und Daten eingegeben, um auf die Funktionalität zu prüfen. So werden beispielsweise Angaben von Telefonnummern mit Slash oder einem Bindestrich getestet.
 
 #### 3.2.7. Impressum
-***Bild einfügen***<br>
+https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Impressum.drawio.png<br>
 Zuletzt wird auch die Impressumsansicht getestet. Diese kann über das gleiche Menu aufgerufen werden, wie die Nutzerdaten. Das Ziel ist, dass das Impressum vollständig und fehlerfrei angezeigt wird.
 
