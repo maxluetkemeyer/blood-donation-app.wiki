@@ -57,7 +57,7 @@ Dokumentation Endpunkte
 * **JSON Anfrage:**
 ```json
  {
-    "start": "2022-02-15T12:00:00Z",
+    "start": "2022-02-15T12:00:00",
     "duration": 60,
     "person": {
         "name": "Max Mustermann",
@@ -75,7 +75,7 @@ Dokumentation Endpunkte
 ```json
 {
     "id": 1,
-    "start": "2022-02-15T12:00:00Z",
+    "start": "2022-02-15T12:00:00",
     "duration": 60,
     "person": {
         "id": 1,
@@ -87,7 +87,7 @@ Dokumentation Endpunkte
     },
     "request": {
         "id": 1,
-        "created": "2022-02-15T11:57:13.094841Z",
+        "created": "2022-02-15T11:57:13.094841",
         "status": "requested"
     }
 }
@@ -117,7 +117,7 @@ WARNUNG/ BUG: Der Response ist bisher noch zusätzlich in eine Liste gekapselt!
     "id": 1,
     "request": {
         "id": 1,
-        "created": "2022-02-15T11:57:13.094841Z",
+        "created": "2022-02-15T11:57:13.094841",
         "status": "requested"
     }
 }
@@ -236,7 +236,7 @@ URL für den Websocket: `/websocket`
    "action":"createAppointment",
    "request_id": 0,
    "data":{
-      "start":"2022-01-11T12:00:00Z",
+      "start":"2022-01-11T12:00:00",
       "duration":60,
       "person":{
          "name":"Websocket Tester",
@@ -256,7 +256,7 @@ URL für den Websocket: `/websocket`
 ```json
 {
     "id": 0,
-    "start": "YYYY-MM-DDTHH:mm:SSZ",
+    "start": "YYYY-MM-DDTHH:mm:SS",
     "duration": 15,
     "person": {
         "id": 0,
@@ -268,7 +268,7 @@ URL für den Websocket: `/websocket`
     },
     "request": {
         "id": 0,
-        "created": "YYYY-MM-DDTHH:mm:ss.000000Z",
+        "created": "YYYY-MM-DDTHH:mm:ss.000000",
         "status": "requested"
     }
 }
@@ -318,13 +318,13 @@ URL für den Websocket: `/websocket`
    "data":[
       {
          "id":3,
-         "start":"2022-01-01T12:00:00Z",
+         "start":"2022-01-01T12:00:00",
          "duration":180,
          "slots":30
       },
       {
          "id":4,
-         "start":"2022-01-01T14:00:00Z",
+         "start":"2022-01-01T14:00:00",
          "duration":120,
          "slots":10
       }
@@ -551,7 +551,7 @@ URL für den Websocket: `/websocket`
    "data":[
       {
          "id":1,
-         "start":"2022-02-15T12:00:00Z",
+         "start":"2022-02-15T12:00:00",
          "duration":60,
          "person":{
             "id":1,
@@ -563,7 +563,7 @@ URL für den Websocket: `/websocket`
          },
          "request":{
             "id":1,
-            "created":"2022-02-15T11:57:13.094841Z",
+            "created":"2022-02-15T11:57:13.094841",
             "status":"requested"
          }
       }
@@ -605,13 +605,13 @@ URL für den Websocket: `/websocket`
    "data":[
       {
          "id":3,
-         "start":"2022-01-01T12:00:00Z",
+         "start":"2022-01-01T12:00:00",
          "duration":180,
          "slots":30
       },
       {
          "id":4,
-         "start":"2022-01-01T14:00:00Z",
+         "start":"2022-01-01T14:00:00",
          "duration":120,
          "slots":10
       }
