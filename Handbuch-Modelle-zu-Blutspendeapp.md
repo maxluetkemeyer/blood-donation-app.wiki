@@ -76,7 +76,10 @@ Nachdem eine Terminanfrage angenommen wurde, muss sie eventuell noch in einen in
 Aus der Sicht der Nutzer: Nachdem ein Nutzer eine Terminanfrage abgeschickt hat, wird diese als „Ausstehend“ angezeigt. Wenn die Anfrage über die Verwaltungsoberfläche bearbeitet wurde, erhält der Nutzer eine Benachrichtigung, ob der Termin angenommen oder abgelehnt wurde.
 
 #### 1.2.3. Fragenbearbeitung
-***Hier Prozess der FAQ/Sicherheitsfragen-Bearbeitung erläutern***
+Die Fragen, die in den Frequently Asked Questions gelistet sind, sowie die Sicherheitsfragen, können über die Verwaltungsoberfläche verändert werden. Sie sind im Backend gespeichert und werden alle 15 Minuten aktualisiert.
+Die Fragen können in der Verwaltungsoberfläche über das erweiternde Menu und dann unter Einstellungen gefunden werden. Wenn eine weitere Frage angelegt wird, muss sowohl die Fragestellung als auch die Antwort in den angebotenen Sprachen eingegeben werden. Grundsätzlich sind die Sprachen Englisch und Deutsch, diese können jedoch ebenfalls verändert werden.
+Wenn es eine Änderung bei einer oder mehrerer der Fragen gab, aktualisiert das Backend, nach einer gewissen Zeit, alle Fragen. Diese werden daraufhin den Nutzern entweder bei den FAQ-Fragen, oder bei den Sicherheitsfragen angezeigt.
+
 # 2. <a id="datenmodelle">Datenmodelle</a>
 In diesem Abschnitt wird auf die Datenbankmodelle eingegangen. So werden die Datensätze des Backends dargestellt und auf die jeweiligen Merkmale eingegangen.
 ### 2.1. FAQ
