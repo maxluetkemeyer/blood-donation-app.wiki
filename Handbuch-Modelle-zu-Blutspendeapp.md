@@ -65,9 +65,16 @@ Nach dem Absenden der Terminanfrage kann der User zum "Home-Screen" zurückkehre
 ### 1.2. Backendmodelle
 
 #### 1.2.1. Terminkapazitätverwaltung
-***Hier darstellen was passiert wenn man die Kapazität im "Planner" verändert***
+Die Kapazität gibt an, wie viele maximale Termine für einen Zeitraum verfügbar sind. Sie kann in der Verwaltungsoberfläche in dem Fenster „Arbeitszeiten“ verändert werden. Die Terminplanung ist im Backend implementiert und freie Termine werden automatisch generiert oder gelöscht, wenn es eine Änderung bei den Kapazitäten gab. Grundsätzlich wird die definierte Anzahl an Terminen pro Viertelstunde erstellt. Dieser Zeitraum kann jedoch auch manuell, im Backend, abgeändert werden.
 #### 1.2.2. Buchungsbearbeitung
-***Hier Prozess beschreiben wie die Bearbeitung von Terminanfragen verläuft***
+Die Bearbeitung der Terminanfragen findet über die Verwaltungsoberfläche statt. Dort gibt es zwei Möglichkeiten, um Anfragen von Nutzern zu bearbeiten: Über die Anfragenmaske oder direkt über den Kalender.
+-	In dem Anfragen-Fenster werden die angefragten Termine auf der linken Seite der Verwaltungsoberfläche angezeigt. Dort kann ein bestimmter Termin ausgewählt werden, wodurch mehr Daten über die Anfrage aufgelistet werden. So wird unter Anderem der Name, oder auch die Telefonnummer von Spendern angezeigt. Neben den Daten erscheinen auch Schaltflächen mit den Ausschriften „Bestätigen“ und „Ablehnen“. Durch einen Klick auf die entsprechende Schaltfläche wird die Anfrage entweder angenommen oder abgelehnt. Die Veränderung wird anschließend automatisch im Backend berücksichtigt und, durch die Verwendung des Websockets, an den Nutzer übermittelt.
+-	Termine können auch über das Kalender-Fenster bearbeitet werden. Dort sind angefragte Termine gekennzeichnet und können einzeln ausgewählt werden. Bei den Informationen zu einem Termin wird ebenfalls der Status als „Ausstehend“ angezeigt. Dieser kann zu „Angenommen“ oder „Abgelehnt“ verändert werden, wodurch die Anfrage bearbeitet wurde. Auch in diesem Fall wird der Nutzer automatisch über das Backend benachrichtigt.<br>
+
+Nachdem eine Terminanfrage angenommen wurde, muss sie eventuell noch in einen internen Kalender eingetragen werden.<br>
+<br>
+Aus der Sicht der Nutzer: Nachdem ein Nutzer eine Terminanfrage abgeschickt hat, wird diese als „Ausstehend“ angezeigt. Wenn die Anfrage über die Verwaltungsoberfläche bearbeitet wurde, erhält der Nutzer eine Benachrichtigung, ob der Termin angenommen oder abgelehnt wurde.
+
 #### 1.2.3. Fragenbearbeitung
 ***Hier Prozess der FAQ/Sicherheitsfragen-Bearbeitung erläutern***
 # 2. <a id="datenmodelle">Datenmodelle</a>
