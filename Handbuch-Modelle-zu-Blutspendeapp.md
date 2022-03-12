@@ -1,42 +1,12 @@
 # Modelle zu Blutspendeapp
-<ol type="1"> 
-<li><a href="#prozessmodelle">Prozessmodelle</a></li>
-<ol type="1">
-<li>App Modelle</li>
-<ol type="1">
-<li>Gesamtfunktionalitäten</li>
-<li>Buchungsprozess</li>
-</ol>
-<li>Backend Modelle</li>
-<ol type ="1">
-<li>Terminkapazitätverwaltung</li>
-<li>Buchungsbearbeitung</li>
-<li>Fragenbearbeitung</li>
-</ol>
-</ol>
-<li><a href="#datenmodelle">Datenmodelle</a></li>
-<ol type="1">
-<li>FAQ</li>
-<li>Sicherheitsfragen</li>
-<li>Termindaten</li>
-</ol>
-<li><a href="#konzeptmodelle">Konzeptmodelle</a></li>
-<ol type="1">
-<li>Verbindunsmodell/Distributionsmodell</li>
-<li>Testmodelle</li>
-</ol>
-</ol>
-</ol>
-Wenn all diese Schritte erfolgreich durchgeführt wurden, kann mit der Konfiguration begonnen werden.
+
 
 ## Inhaltsverzeichnis
 
-- [Prozessmodelle](#prozessmodelle)
-  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-  - [1. User-Frontend](#1-user-frontend)
-    - [1.1 Localization](#11-localization)
-      - [Neue Sprachen hinzufügen](#neue-sprachen-hinzufügen)
-      - [Neue Inhalte in vorhandenen Dateien](#neue-inhalte-in-vorhandenen-dateien)
+- [1. Prozessmodelle](#1prozessmodelle)
+    - [1.1 App Modelle](#11-app-modelle)
+      - [1.1.1 Gesamtfunktionalitäten](#gesamtfunktionalitäten)
+      - [1.1.2](#neue-inhalte-in-vorhandenen-dateien)
     - [1.2 Bilder](#12-bilder)
     - [1.3 Theme](#13-theme)
   - [2. Admin-Frontend](#2-admin-frontend)
