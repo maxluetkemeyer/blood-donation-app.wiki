@@ -61,9 +61,8 @@ b. Prozess wird weitergeführt.
 - Je nach tatsächlicher Implementierung werden jetzt die weiteren persönlichen Daten eingegeben und die Buchung bestätigt. 
 - Der Buchungsstatus wird an den App-Server übermittelt. <br>
 a. Buchung abgebrochen: Reservierung wird revidiert. <br>
-b. Buchung abgesendet: Termin an Mitarbeiter:in des UKM übermitteln. 
-- Mitarbeiter:in entscheidet, ob der Termin angenommen werden soll. 
-- Wenn der Termin angenommen wird, muss der Termin in das LIS eingetragen werden. 
+b. Buchung abgesendet: Termin an Mitarbeiter:in des Unternehmens übermitteln. 
+- Mitarbeiter:in entscheidet, ob der Termin angenommen werden soll.  
 - Terminrückmeldung wird an die App übermittelt. 
 - Endnutzer:in wird über die Rückmeldung informiert. 
 
@@ -129,7 +128,7 @@ Der Buchungsprozess ist der Kern der Blutspende-App. Dabei gibt es zwei Abfragen
 
 #### 3.2.4. Karte
 https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Karte.drawio.png<br>
-Die Übersicht der Karte wird getestet, indem einmal das angezeigte 360° Bild ausgewählt wird. Dazu wird noch die Anzeige der Karte, sowie die Verlinkung zu Google Maps getestet, wo der richtige Eingang am UKM bereits als Zielort eingetragen sein soll. 
+Die Übersicht der Karte wird getestet, indem einmal das angezeigte 360° Bild ausgewählt wird. Dazu wird noch die Anzeige der Karte, sowie die Verlinkung zu Google Maps getestet, wo der richtige Eingang zum Unternehmen bereits als Zielort eingetragen sein soll. 
 
 #### 3.2.5. FAQ
 https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Faq.drawio.png<br>
