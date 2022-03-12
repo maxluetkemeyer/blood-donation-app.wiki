@@ -3,7 +3,7 @@ ___
 
 
 ## 1. Grundsätzliches
-Bitte beachten sie: Diese Softwareanwendungen wurden durch Studierende entwickelt und es wird keine Haftung übernommen. Ob und wie die Software verwendet werden kann, ist in der Lizenz festgehalten. Da auch andere OpenSource Quellen verwendet, müssen außerdem auch die jeweiligen Lizenzen beachtet werden.
+Bitte beachten sie: Diese Softwareanwendungen wurden durch Studierende entwickelt und es wird keine Haftung übernommen. Ob und wie die Software verwendet werden kann, ist in der Lizenz festgehalten. Da auch andere OpenSource Quellen verwendet werden, müssen außerdem diese jeweiligen Lizenzen beachtet werden.
 
 ## 2. Reihenfolge der Tätigkeiten
 1. Laden sie den Softwarecode herunter. 
