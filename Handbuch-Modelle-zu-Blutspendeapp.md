@@ -27,7 +27,28 @@
 </ol>
 </ol>
 </ol>
+Wenn all diese Schritte erfolgreich durchgeführt wurden, kann mit der Konfiguration begonnen werden.
 
+## Inhaltsverzeichnis
+
+- [Prozessmodelle](#prozessmodelle)
+  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
+  - [1. User-Frontend](#1-user-frontend)
+    - [1.1 Localization](#11-localization)
+      - [Neue Sprachen hinzufügen](#neue-sprachen-hinzufügen)
+      - [Neue Inhalte in vorhandenen Dateien](#neue-inhalte-in-vorhandenen-dateien)
+    - [1.2 Bilder](#12-bilder)
+    - [1.3 Theme](#13-theme)
+  - [2. Admin-Frontend](#2-admin-frontend)
+    - [2.1 Settings](#21-settings)
+      - [2.1.1 FAQ](#211-faq)
+      - [2.1.2 Donation Questions](#212-donation-questions)
+    - [2.2 Localization](#22-localization)
+    - [2.3 Theme](#23-theme)
+        - [theme.dart](#themedart)
+
+
+---
 # 1.  <a id="prozessmodelle">Prozessmodelle</a>
 In diesem Abschnitt werden die einzelnen Prozesse erläutert und dargestellt.
 ### 1.1. App Modelle
