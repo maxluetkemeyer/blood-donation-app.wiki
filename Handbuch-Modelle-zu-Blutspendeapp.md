@@ -107,6 +107,7 @@ Der Termin beinhaltet Attribute wie ID, den Startzeitpunkt und die Dauer. Zu ein
 
 ### 3.1. Verbindungsmodell/Distributionsmodell
 ***Darstellen wie Server mit Endgerät kommuniziert. Siehe z.B. Folie aus der Zwischenpräsentation***
+Die Kommunikation der Anwendungssysteme wird via eine REST-API zur Datenbank ermöglicht. Die Verwaltungsoberfläche befindet sich dabei innerhalb der Unternehmensfirewall und eine Verbindung wird mit einem WebSocket hergestellt. Zugriffe auf die Datenbank von extern können nur über die App ermöglicht werden. Das Backend läuft in einem docker container und ist mit django designed.
 
 ### 3.2. Testmodelle
 Um die Funktionalität der Blutspende App sicherzustellen, haben wir mehrere Integration Tests in Flutter geschrieben, die die einzelnen Aspekte der App nachbilden.<br>
