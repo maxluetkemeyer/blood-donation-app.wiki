@@ -62,7 +62,7 @@ Es wird empfohlen, die App immer auf dem neuesten Stand zu halten und Updates zu
 <tr>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Homescreen_1.png" width="200"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Homescreen_1.PNG" width="200"/>
 
 </td>
 <td>
