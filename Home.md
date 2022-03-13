@@ -10,5 +10,5 @@ Quicklinks zu den einzelnen Seiten:<br>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch Installationsanweisung-App(GitHub)">Handbuch: Installationsanweisung App(GitHub)</a> [Not started][Contributors: Tim, Michael]</li>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Installationsanweisung-Backend">Handbuch Installationsanweisung Backend</a> [Not started][Contributors: LukasG, Kevin]</li>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Modelle-zu-Blutspendeapp">Handbuch: Modelle zu Blutspendeapp</a> [In progress][Contributors: LukasJ,Michael]</li>
-<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Backend-API-Doku">Handbuch: Things to Know Backend</a> [Not started][Contributors: Kevin]</li>
+<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Backend-API-Dokumentation">Handbuch: Backend API Dokumentation</a> [Not started][Contributors: Kevin]</li>
 </ul>
