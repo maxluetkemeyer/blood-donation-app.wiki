@@ -12,10 +12,6 @@ Damit Sie die App benutzen können, müssen sie zunächst auf Ihrem Smartphone i
 
 Suchen Sie nach **_"Name der App einfügen"_** mit dem Symbol **_"Bild/Cover einfügen"_**. Klicken Sie anschließend auf **_installieren_**. Die App ist für Sie **_kostenfrei_**!
 
-## !!! ANPASSEN!!! Bei fertigem Design: Screenshots einfügen (spez. unten bei Funktionsbeschreibungen)
-- Screenshots im Ordner (Teams)
-
-<br>
 <br>
 
 ## Allgemeine Hinweise zur App
