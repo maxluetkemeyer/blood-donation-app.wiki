@@ -1,5 +1,16 @@
 # Welcome to the Blood-Donation-App / Blutspende-App Wiki!
-<br>
+
+
+//TODO: Als Text und nicht als Liste. nach dem Motto:
+
+## Anpassung | Erste Konfiguration App
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Anpassung- Erste-Konfiguration-App(Organisation)">Hier</a> können sie...
+
+## Benutzeranleitung Admininterface
+
+...
+
 Quicklinks zu den einzelnen Seiten:<br>
 <ul>
 <li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Anpassung- Erste-Konfiguration-App(Organisation)">Handbuch: Anpassung | Erste Konfiguration App(Organisation)</a> [Not started][Contributors:Dominik ]</li>
