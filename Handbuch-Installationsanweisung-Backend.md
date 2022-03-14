@@ -1,31 +1,39 @@
 # Backend Installation
 
+---
+
 Das Backend ist die Software, die mit den Daten arbeitet und diese speichert. In unserem Fall ist dies ein Server, der sowohl mit der adminApi als auch mit der userApi kommuniziert. Die Software, die auf diesem Server läuft, braucht folgende Dinge:
- 
-1. Requirements: 
-
-> * [Docker](https://www.docker.com/get-started)
-> * [Python Version 3.9](https://www.python.org/downloads/)
-
-2. Packages:
-
-> * Django>=3.0,<4.0
-> * psycopg2>=2.8
-> * mysqlclient
-> * channels
-> * djangorestframework
-> * markdown
-> * django-filter
-> * channels_redis
-> * djangochannelsrestframework
-> * django_crontab
 
 ## Inhaltsverzeichnis
 
-- [Manuelle Installation](## Manuelle Installation)
-- [Installation mit Docker](Installation mit Docker)
+- [Backend Installation](#backend-installation)
+  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
+  - [1. Notwendige Installationen:](#1-notwendige-installationen)
+  - [2. zu installierende Pakete:](#2-zu-installierende-pakete)
+  - [3. Manuelle Installation](#3-manuelle-installation)
+  - [4. Installation mit Docker](#4-installation-mit-docker)
 
-## Manuelle Installation
+## 1. Notwendige Installationen:
+
+- [Docker](https://www.docker.com/get-started)
+- [Python Version 3.9](https://www.python.org/downloads/)
+
+## 2. zu installierende Pakete:
+
+- Django>=3.0,<4.0
+- psycopg2>=2.8
+- mysqlclient
+- channels
+- djangorestframework
+- markdown
+- django-filter
+- channels_redis
+- djangochannelsrestframework
+- django_crontab
+
+
+## 3. Manuelle Installation
+
 Als allererstes muss das Git Projekt  geklont werden. [https://github.com/Deebronee/Blooddonation-backend](https://github.com/Deebronee/Blooddonation-backend)
 
 Diese Packages können manuell installiert werden, oder indem man den Befehl 
@@ -48,7 +56,8 @@ Nun muss die Datenbank initialisiert werden mit:
 
 Anschließend wird der Server mit `python3 manage.py runserver` gestartet.
 
-## Installation mit Docker
+## 4. Installation mit Docker
+
 Für die Installation mit Docker ist die Installation von:
 
 [Docker](https://www.docker.com/get-started)
