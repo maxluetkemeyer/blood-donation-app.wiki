@@ -1,7 +1,3 @@
-
-
-
-
 Weitere Informationen zum Backend<br>
 Updates/Issues mit docker etc.
 
@@ -978,6 +974,6 @@ URL für den Websocket: `/websocket`
 
 </details>
 
+---
 
-=====
 * Termine löschen cronjob

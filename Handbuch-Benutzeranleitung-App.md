@@ -1,3 +1,5 @@
+//TODO: Bilder Formattieren
+
 # Benutzeranleitung App
 
 //TODO: Hinweis, was wird in diesem Abschnitt erklärt?

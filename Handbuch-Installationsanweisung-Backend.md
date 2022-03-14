@@ -2,6 +2,8 @@
 
 ---
 
+//TODO: Mehr, was macht unser Backend, wie ist es logisch eingeteilt, link zu Repository
+
 Das Backend ist die Software, die mit den Daten arbeitet und diese speichert. In unserem Fall ist dies ein Server, der sowohl mit der adminApi als auch mit der userApi kommuniziert. Die Software, die auf diesem Server läuft, braucht folgende Dinge:
 
 ## Inhaltsverzeichnis
@@ -50,13 +52,25 @@ docker run -p 6379:6379 -d redis:5
 
 Nun muss die Datenbank initialisiert werden mit:  
 
-```python3 manage.py makemigrations``` danach 
+```
+python3 manage.py makemigrations
+``` 
+danach 
 
-```python3 manage.py migrate```. 
+```
+python3 manage.py migrate
+```
+ 
 
-Anschließend wird der Server mit `python3 manage.py runserver` gestartet.
+Anschließend wird der Server mit 
+```
+python3 manage.py runserver
+```
+gestartet.
 
 ## 4. Installation mit Docker
+
+//TODO: Was ist Docker?
 
 Für die Installation mit Docker ist die Installation von:
 
