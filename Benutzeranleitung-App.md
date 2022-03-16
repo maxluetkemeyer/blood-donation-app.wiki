@@ -1,5 +1,7 @@
 //TODO: Bilder Formattieren
 
+
+
 # Benutzeranleitung App
 
 Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein Smartphone bekommt. Darüber hinaus werden die vorhanden Funktionen der App vorgestellt und erklärt. Es soll im Anschluss des Abschnittes klar werden, welche Funktionen die App bietet und welchen Verwendungszweck sie haben.

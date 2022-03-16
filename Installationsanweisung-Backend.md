@@ -1,4 +1,4 @@
-# Backend Installation
+# Installationsanweisung Backend
 
 ---
 
@@ -8,7 +8,7 @@ Das Backend ist die Software, die mit den Daten arbeitet und diese speichert. In
 
 ## Inhaltsverzeichnis
 
-- [Backend Installation](#backend-installation)
+- [Installationsanweisung Backend](#installationsanweisung-backend)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. Notwendige Installationen:](#1-notwendige-installationen)
   - [2. zu installierende Pakete:](#2-zu-installierende-pakete)

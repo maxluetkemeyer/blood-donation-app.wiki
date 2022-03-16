@@ -1,4 +1,4 @@
-# Installationsanweisung Admininterface
+# Installationsanweisung Verwaltungsoberfläche
 
 ---
     
@@ -6,7 +6,7 @@ Im Folgenden wird die Installation der Verwaltungsoberfläche erklärt, führen 
 
 ## Inhaltsverzeichnis
 
-- [Installationsanweisung Admininterface](#installationsanweisung-admininterface)
+- [Installationsanweisung Verwaltungsoberfläche](#installationsanweisung-verwaltungsoberfläche)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. Den Quell-Code über Git herunterladen:](#1-den-quell-code-über-git-herunterladen)
   - [2. Flutter installieren:](#2-flutter-installieren)

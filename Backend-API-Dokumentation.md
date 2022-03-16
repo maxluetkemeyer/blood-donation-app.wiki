@@ -1,7 +1,3 @@
-Weitere Informationen zum Backend<br>
-Updates/Issues mit docker etc.
-
-
 # 1. Endpunkte
 
 Dokumentation Endpunkte
@@ -9,6 +5,7 @@ Dokumentation Endpunkte
 ## 1.1 User-API
 
 ### 1.1.1 Freie Termine anzeigen
+
 <details>
 <summary> Details </summary>
 

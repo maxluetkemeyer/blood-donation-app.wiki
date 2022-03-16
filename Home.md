@@ -1,25 +1,53 @@
-# Welcome to the Blood-Donation-App / Blutspende-App Wiki!
+# Wilkommen zu der Blood-Donation-App / dem Blutspende-App Wiki!
 
+//TODO: Wer sind wir, was haben wir gemacht, link zu Blog und WWU
+
+//Motivation (Telefon UKM)
+
+//Projektseminar mit MS-Hack
+
+//Struktur der Dokumentation
+
+//TODO: Reihenfolge der Inhalte anpassen, erst Installation, dann Anpassung, dann Handbücher, etc.
+//eventuell Sortieren in Backend und Frontend...
 
 //TODO: Als Text und nicht als Liste. nach dem Motto:
 
+```markdown
 ## Anpassung | Erste Konfiguration App
 
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Anpassung- Erste-Konfiguration-App(Organisation)">Hier</a> können sie...
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/App-Kofiguration">Hier</a> können sie...
 
 ## Benutzeranleitung Admininterface
 
 ...
+```
 
-Quicklinks zu den einzelnen Seiten:<br>
-<ul>
-<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Anpassung- Erste-Konfiguration-App(Organisation)">Handbuch: Anpassung | Erste Konfiguration App(Organisation)</a> [Not started][Contributors:Dominik ]</li>
-<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-Verwaltungsoberfl%C3%A4che">Handbuch: Benutzeranleitung Admininterface</a> [Not started][Contributors: Max]</li>
-<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-App">Handbuch: Benutzeranleitung-App</a> [In progress][Contributors: Niels]</li>
-<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Deployment-Rollout-als-Organisation">Handbuch: Deployment | Rollout als Organisation</a> [In progress][Contributors: LukasJ]</li>
-<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Installationsanweisung-Admininterface(GitHub)">Handbuch: Installationsanweisung Admininterface(GitHub)</a> [Not started][Contributors: Tim, Michael]</li>
-<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch Installationsanweisung-App(GitHub)">Handbuch: Installationsanweisung App(GitHub)</a> [Not started][Contributors: Tim, Michael]</li>
-<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Installationsanweisung-Backend">Handbuch Installationsanweisung Backend</a> [Not started][Contributors: LukasG, Kevin]</li>
-<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Modelle-zu-Blutspendeapp">Handbuch: Modelle zu Blutspendeapp</a> [In progress][Contributors: LukasJ,Michael]</li>
-<li><a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Backend---API-Dokumentation">Backend API Dokumentation</a> [Not started][Contributors: Kevin]</li>
-</ul>
+## Inhaltsverzeichnis
+
+- [Wilkommen zu der Blood-Donation-App / dem Blutspende-App Wiki!](#wilkommen-zu-der-blood-donation-app--dem-blutspende-app-wiki)
+  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
+  - [1. Projektseminar: MS-Hack](#1-projektseminar-ms-hack)
+    - [1.1. Motivation](#11-motivation)
+    - [1.2. Projektseminar mit MS-Hack](#12-projektseminar-mit-ms-hack)
+    - [1.3. Struktur der Dokumentation](#13-struktur-der-dokumentation)
+  - [2. Inhalte der Dokumentation](#2-inhalte-der-dokumentation)
+    - [2.1. Allgemein](#21-allgemein)
+    - [2.2. Frontend](#22-frontend)
+    - [2.3. Backend](#23-backend)
+
+## 1. Projektseminar: MS-Hack
+
+### 1.1. Motivation
+
+### 1.2. Projektseminar mit MS-Hack
+
+### 1.3. Struktur der Dokumentation
+
+## 2. Inhalte der Dokumentation
+
+### 2.1. Allgemein
+
+### 2.2. Frontend
+
+### 2.3. Backend
