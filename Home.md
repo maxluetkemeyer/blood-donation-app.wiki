@@ -1,4 +1,4 @@
-# Wilkommen zu der Blood-Donation-App / dem Blutspende-App Wiki!
+# Willkommen zu der Blood-Donation-App / dem Blutspende-App Wiki!
 
 //TODO: Wer sind wir, was haben wir gemacht, link zu Blog und WWU
 
@@ -25,24 +25,56 @@
 
 ## Inhaltsverzeichnis
 
-- [Wilkommen zu der Blood-Donation-App / dem Blutspende-App Wiki!](#wilkommen-zu-der-blood-donation-app--dem-blutspende-app-wiki)
+- [Willkommen zu der Blood-Donation-App / dem Blutspende-App Wiki!](#willkommen-zu-der-blood-donation-app--dem-blutspende-app-wiki)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-  - [1. Projektseminar: MS-Hack](#1-projektseminar-ms-hack)
+  - [1. Projektseminar: Hack Münster - Make Münster jovel!](#1-projektseminar-hack-münster---make-münster-jovel)
     - [1.1. Motivation](#11-motivation)
-    - [1.2. Projektseminar mit MS-Hack](#12-projektseminar-mit-ms-hack)
+    - [1.2. Projektseminar und MÜNSTERHACK](#12-projektseminar-und-münsterhack)
     - [1.3. Struktur der Dokumentation](#13-struktur-der-dokumentation)
   - [2. Inhalte der Dokumentation](#2-inhalte-der-dokumentation)
     - [2.1. Allgemein](#21-allgemein)
     - [2.2. Frontend](#22-frontend)
     - [2.3. Backend](#23-backend)
 
-## 1. Projektseminar: MS-Hack
+## 1. Projektseminar: Hack Münster - Make Münster jovel!
 
 ### 1.1. Motivation
 
-### 1.2. Projektseminar mit MS-Hack
+Dieses Projekt ist im Rahmen des Projektseminars „Hack Münster - Make Münster jovel!“ an der Westfälische Wilhelms-Universität Münster im Wintersemester 2021/2022 entstanden.
+
+Unsere zwei Betreuer:innen, Armin und Nina, hatten sich für das Projektseminar des [Wirtschaftsinformatik-Bachelors](https://www.wi.uni-muenster.de/de/studieninteressierte/unsere-studiengaenge/bachelor) ein besonderes Konzept überlegt – die Studierenden sollten sich ihr Projekt selbst aussuchen und damit am MÜNSTERHACK teilnehmen. 
+
+>[Beim MÜNSTERHACK kommt die Tech-Szene in Münster zusammen und entwickelt gemeinsam Ideen und Prototypen, um die eigene Stadt noch lebenswerter zu machen.](https://www.muensterhack.de/) 
+
+Nach vielen Stunden Brainstorming ist uns die Idee einer Blutspende-App für das [Universitätsklinikum Münster](https://www.ukm.de/) gekommen. 
+
+In der [UKM Blutspende](https://ukm-blutspende.de/) werden Termine für die Vollblut-, Thrombozyten- und Blutplasma-Spende noch per Telefon vereinbart.
+Diesen Prozess der Terminvergabe wollten wir Studierenden digitalisieren und vereinfachen - um nicht nur die Mitarbeiter:innen der UKM Blutspende zu entlasten sondern auch die Blutspendebereitschaft der Münsteraner:innen zu erhöhen.
+
+
+### 1.2. Projektseminar und MÜNSTERHACK
+
+Am 24. und 25. September 2021 haben wir Studierenden mit der Idee einer Blutspende-App für die [UKM Blutspende](https://ukm-blutspende.de/) am MÜNSTERHACK teilgenommen.
+
+Nach der Einführung und den Ideenpitches hatten wir 30 Stunden Zeit um einen Prototypen der App zu erstellen und einen Abschlusspitch vorzubereiten. 
+
+Mit dem ersten Prototypen der Blutspende-App und dem [Abschlusspitch](https://youtu.be/1DDFkV7o2Fw?t=4837) haben wir den 2. Preis des Publikums, den 3. Platz der Jury und ein Preisgeld von 250€ gewonnen.  
+
+In den folgenden sechs Monaten haben wir die App, ihre Funktionen und ihr Design überarbeitet. 
+
+Um Inhalte der App bearbeiten und Termine erstellen zu können, wurde zusätzlich eine Verwaltungsoberfläche programmiert.
+In der Verwaltungsoberfläche finden Sie ein Dashboard, einen Kalender, alle  Terminanfragen, einen Planer und Bearbeitungsfunktionen für die FAQs und die Spendetauglichkeitsfragen.  
+
+//TODO: Backend wieso? wofür?
+//TODO: Links zu Artikeln in Doku
 
 ### 1.3. Struktur der Dokumentation
+
+In der Dokumentation des Repositorys finden Sie alle Informationen, welche Sie benötigen um die App, die Verwaltungsoberfläche und das Backend zu verstehen und an Ihre Ansprüche und/oder Verwendungszwecke anzupassen. 
+
+Zusätzlich finden Sie Installations- und Benutzeranleitungen zur App, der Verwaltungsoberfläche und dem Backend.
+
+Außerdem beinhaltet die Dokumentation Prozess-, Daten- und Konzept-Modelle und Informationen zu verwendeten Frameworks in der App, der Verwaltungsoberfläche und dem Backend. 
 
 ## 2. Inhalte der Dokumentation
 
