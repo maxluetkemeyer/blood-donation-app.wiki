@@ -294,7 +294,7 @@ final ThemeData lightTheme = ThemeData(
 </td>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app//blob/maindocumentation/images/Screen_theme_after.png" width="200"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_theme_after.png" width="200"/>
 
 </td>
 </tr>
@@ -330,7 +330,7 @@ Die "Settings" im Admin-Interface ermöglichen es, mobil und reibungslos neue FA
 <tr>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_Faq_set.png" width="700"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_Faq_set.PNG" width="700"/>
 
 </td>
 <td>
@@ -380,12 +380,12 @@ Nachdem Änderungen an den Fragen durchgeführt wurden, MÜSSEN die Änderungen 
 <tr>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Screen_Don_set.png" width="700"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_Don_set.PNG" width="700"/>
 
 </td>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Screen_Don_app.png" width="300"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_Don_app.png" width="300"/>
 
 </td>
 </tr>
