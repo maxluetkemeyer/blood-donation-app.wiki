@@ -272,7 +272,7 @@ final ThemeData lightTheme = ThemeData(
 </td>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Screen_theme_before.png" width="200"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_theme_before.png" width="200"/>
 
 </td>
 </tr>
@@ -294,7 +294,7 @@ final ThemeData lightTheme = ThemeData(
 </td>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Screen_theme_after.png" width="200"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app//blob/maindocumentation/images/Screen_theme_after.png" width="200"/>
 
 </td>
 </tr>
@@ -308,7 +308,7 @@ Das Admin-Frontend bildet neben dem User-Frontend unsere App aus der Sicht der t
 
 ### 2.1 Settings
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Settings_overview.png" width="300"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Settings_overview.png" width="300"/>
 
 Die "Settings" im Admin-Interface ermöglichen es, mobil und reibungslos neue FAQ- und Spenderfragen zu der App hinzuzufügen. Wie dies im exakten funktioniert, wird im Folgenden erklärt.
 
@@ -330,12 +330,12 @@ Die "Settings" im Admin-Interface ermöglichen es, mobil und reibungslos neue FA
 <tr>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Screen_Faq_set.png" width="700"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_Faq_set.png" width="700"/>
 
 </td>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Screen_Faq_app.png" width="300"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_Faq_app.png" width="300"/>
 
 </td>
 </tr>
