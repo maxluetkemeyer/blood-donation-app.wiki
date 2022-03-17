@@ -73,6 +73,6 @@ Zuletzt wird auch die Impressumsansicht getestet. Diese kann über das gleiche M
 
 Um einen detaillierten Überblick zu weiteren relevanten Modellen zu erhalten wählen Sie einfach eine der folgenden Seiten aus:
 
-- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend">Prozessmodelle</a>
+- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Prozesse">Prozessmodelle</a>
 
 - <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Backend">Backendmodelle</a>
