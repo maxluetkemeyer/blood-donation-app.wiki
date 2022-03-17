@@ -25,7 +25,7 @@ In dem Abschnitt zum Backend sollen vor allem das Verbindungsmodell der App them
 
 <br>
 
-***Bild einfügen***
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/Netzwerkarchitektur.png" alt="Netzwerkarchitektur-App">
 
 <br>
 
