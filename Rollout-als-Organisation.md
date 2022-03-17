@@ -12,7 +12,7 @@ Bitte beachten sie: Diese Softwareanwendungen wurden durch Studierende entwickel
 3. Für die Veröffentlichung in den gängigen App-stores beachten sie bitte die jeweiligen Bestimmungen.<br>Weitere Informationen unter:<br> 
 https://developer.apple.com/ios/submit/<br> 
 https://developer.android.com/studio/publish
-4. Installieren sie die Backend technologie auf einem Server und prüfen sie die Funktionalität. Einzelne Keys müssen hierfür je nach System angepasst werden. Weitere Informationen, wie z.B. der Aufbau der API, finden sie im Abschnitt "Things to Know Backend".
+4. Installieren sie die Backend technologie auf einem Server und prüfen sie die Funktionalität. Einzelne Keys müssen hierfür je nach System angepasst werden. Weitere Informationen, wie z.B. der Aufbau der API, finden sie im Abschnitt "Backend API".
 
 ## 3. Weitere Informationen
 
