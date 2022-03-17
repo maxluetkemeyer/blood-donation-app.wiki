@@ -1,8 +1,6 @@
 
 ## Schnellzugriff
 
----
-
 - <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki">Home</a>
 - <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/App-Konfiguration">App-Konfiguration</a>
 - <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Backend-API-Dokumentation">Backend-API-Dokumentation</a>
@@ -22,8 +20,6 @@
 
 
 ## Weitere Links
-
----
 
 - [Flutter Dokumentation](https://flutter.dev/docs)
 - [UKM Blutspende](https://ukm-blutspende.de/)
