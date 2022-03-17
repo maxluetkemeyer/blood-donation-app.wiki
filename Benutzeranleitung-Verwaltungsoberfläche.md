@@ -16,13 +16,17 @@ In diesem Abschnitt wird die Verwaltungsoberfläche der Blutspende App für den 
 
 ## 1. Dashboard
 
-<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Dashboard_screen.png" width="1000"/>
+<p align="center">
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Dashboard_screen.png" width="1000"/>
+</p>
 
 //TODO: Erklärung allgemein
 
 ## 2. Anfragen
 
-<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Anfragen_screen.png" width="1000"/>
+<p align="center">
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Anfragen_screen.png" width="1000"/>
+</p>
 
 //TODO: Erklärung allgemein
 
@@ -30,7 +34,9 @@ In diesem Abschnitt wird die Verwaltungsoberfläche der Blutspende App für den 
 
 ## 3. Kalender
 
-<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Kalendar_screen.png" width="1000"/>
+<p align="center">
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Kalendar_screen.png" width="1000"/>
+</p>
 
 //TODO: Erklärung allgemein
 
@@ -40,7 +46,9 @@ In diesem Abschnitt wird die Verwaltungsoberfläche der Blutspende App für den 
 
 ## 4. Arbeitszeiten
 
-<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Arbeitszeiten_screen.png" width="1000"/>
+<p align="center">
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Arbeitszeiten_screen.png" width="1000"/>
+</p>
 
 
 //TODO: Erklärung allgemein
@@ -55,7 +63,9 @@ Weitere Verwaltungsmöglichkeiten können über das "..." Icon erreicht werden. 
 
 ### 5.1. Einstellungen
 
-<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Settings_overview.png" width="300"/>
+<p align="center">
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Settings_overview.png" width="300"/>
+</p>
 
 <p  align="center">Menu zur Auswahl der Einstellungen</p>
 
@@ -65,6 +75,8 @@ In den Einstellungen der Verwaltungsoberfläche können Sprachen, FAQ's und Spen
 
 ### 5.2. Logbuch
 
-<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/documentation/images/Logbuch_screen.png" width="1000"/>
+<p align="center">
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/documentation/images/Logbuch_screen.png" width="1000"/>
+</p>
 
 Im Logbuch finden sich Daten und Statistiken über die Spenden der jeweiligen Blutspendeeinrichtung. Zum Beispiel kann hier beobachtet werden, wie viele Spender zwischen 18 und 24 gespendet haben über die App. Diese Statistiken können oben auf der rechten Seite beobachtet werden.
