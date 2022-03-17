@@ -1,4 +1,4 @@
-# Willkommen zu der Blood-Donation-App / dem Blutspende-App Wiki!
+# Willkommen im Wiki der Blutspende-App!
 
 //TODO: Wer sind wir, was haben wir gemacht, link zu Blog und WWU
 
@@ -25,7 +25,7 @@
 
 ## Inhaltsverzeichnis
 
-- [Willkommen zu der Blood-Donation-App / dem Blutspende-App Wiki!](#willkommen-zu-der-blood-donation-app--dem-blutspende-app-wiki)
+- [Willkommen im Wiki der Blutspende-App](#willkommen-im-wiki-der-blutspende-app)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. Projektseminar: Hack Münster - Make Münster jovel!](#1-projektseminar-hack-münster---make-münster-jovel)
     - [1.1. Motivation](#11-motivation)
@@ -40,7 +40,7 @@
 
 ### 1.1. Motivation
 
-Dieses Projekt ist im Rahmen des Projektseminars „Hack Münster - Make Münster jovel!“ an der Westfälische Wilhelms-Universität Münster im Wintersemester 2021/2022 entstanden.
+Dieses Projekt ist im Rahmen des Projektseminars „Hack Münster - Make Münster jovel!“ an der Westfälische Wilhelms-Universität Münster im Wintersemester 2021/2022 in Kooperation mit dem [Universitätsklinikum Münster](https://www.ukm.de/) und der [UKM Blutspende](https://ukm-blutspende.de/) entstanden.
 
 Unsere zwei Betreuer:innen, Armin und Nina, hatten sich für das Projektseminar des [Wirtschaftsinformatik-Bachelors](https://www.wi.uni-muenster.de/de/studieninteressierte/unsere-studiengaenge/bachelor) ein besonderes Konzept überlegt – die Studierenden sollten sich ihr Projekt selbst aussuchen und damit am MÜNSTERHACK teilnehmen. 
 
@@ -65,7 +65,8 @@ In den folgenden sechs Monaten haben wir die App, ihre Funktionen und ihr Design
 Um Inhalte der App bearbeiten und Termine erstellen zu können, wurde zusätzlich eine Verwaltungsoberfläche programmiert.
 In der Verwaltungsoberfläche finden Sie ein Dashboard, einen Kalender, alle  Terminanfragen, einen Planer und Bearbeitungsfunktionen für die FAQs und die Spendetauglichkeitsfragen.  
 
-//TODO: Backend wieso? wofür?
+Das Backend beinhaltet Funktionen zur Datenverarbeitung und -speicherung und stellt die Schnittstelle zum Datenbank-Server/Dateizugriffssystem dar. Damit die Blutspende-App und die Verwaltungsoberfläche uneingeschränkt funktionieren, ist die korrekte Einrichtung des Backends essenziell.
+
 //TODO: Links zu Artikeln in Doku
 
 ### 1.3. Struktur der Dokumentation
