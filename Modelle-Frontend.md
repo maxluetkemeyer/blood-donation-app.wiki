@@ -39,7 +39,7 @@ Nach dem Onboarding kann mit der App interagiert werden. Dabei gibt es vier Haup
 
 ### 3 Buchungsprozess
 
-https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Buchungsprozess.drawio.png
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Test_Models/Buchungsprozess.drawio.png" widgth=400>
 
 Weil für das Testen des Buchungsprozesses mögliche Termine vorhanden sein müssen, handelt es sich bei dem Buchungsprozess um einen stark-dynamischen Prozess. Dieser wurde nicht implementiert, sondern manuell getestet.
 
