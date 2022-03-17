@@ -32,7 +32,7 @@ Damit Sie die App benutzen können, müssen sie zunächst auf Ihrem Smartphone i
     <img src="https://cdn-icons-png.flaticon.com/512/831/831276.png" width="100" height="100"/>
 </p>
 
-Suchen Sie nach **_"Name der App einfügen"_** mit dem Symbol **_"Bild/Cover einfügen"_**. Klicken Sie anschließend auf **_installieren_**. Die App ist für Sie **_kostenfrei_**!
+Suchen Sie nach **_"Name der App einfügen"_** mit dem Symbol <img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/assets/images/logo_square.png" width="50" height="50"/>. Klicken Sie anschließend auf **_installieren_**. Die App ist für Sie **_kostenfrei_**!
 
 ## Allgemeine Hinweise zur App
 
