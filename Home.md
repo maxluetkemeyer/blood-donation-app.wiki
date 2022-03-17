@@ -86,7 +86,7 @@ Außerdem beinhaltet die Dokumentation Prozess-, Daten- und Konzept-Modelle und 
 
 ### 2.1. Allgemein
 
-#### Um einen möglichst schlüssigen Überblick über das gesamte Projekt zu erhalten, empfehlen wir die folgende Reihenfolge an Texten:
+Um einen möglichst schlüssigen Überblick über das gesamte Projekt zu erhalten, empfehlen wir die folgende Reihenfolge an Texten:
 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Rollout-als-Organisation">Rollout-als-Organisation:</a> Dieser Abschnitt dient als erster Einstieg in das Projekt und soll den Grundstein für eine weitere Auseinandersetzung mit eben diesem ermöglichen.
 
