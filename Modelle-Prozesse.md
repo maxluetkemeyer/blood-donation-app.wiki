@@ -20,14 +20,14 @@ Im Folgenden wird auf die Funktionalitätsweise der End User App eingegangen. Da
 <br>
 Nach Starten der App wird ein Empfangs-Screen angezeigt der verschiedene interessante Informationen sowie dazu passende Bilder zeigt. Der User kann die einzelnen Elemente durchklicken oder direkt zum "Home-Screen" springen.
 Vom "Home-Screen" aus kann zu anderen Seiten gewechselt werden. 
-- Eine dieser Optionen ist, die Terminbuchung durchzuführen. Hierzu ist unter 1.1.2. eine detaillierte Beschreibung zu finden. Sollte die Buchung beendet sein oder abgebrochen werden, gelangt der User zurück auf den Home-Screen. 
+- Eine dieser Optionen ist, die Terminbuchung durchzuführen. Eine detaillierte Beschreibung ist unter 2. Buchungsprozesse zu finden. Sollte die Buchung beendet sein oder abgebrochen werden, gelangt der User zurück auf den Home-Screen. 
 - Außerdem kann vom "Home-Screen" die Navigationsseite gestartet werden. Hier besteht die Option, mit einem Klick auf die Karte den Navigationsdienst des Endgerätes zu starten und die Routenberechnung durchzuführen. 
 - Der FAQ Bereich kann geöffnet werden.
 - Das Impressum kann geöffnet werden.
 - Die Nutzerdaten können angezeigt werden. Hier können diese auch verändert werden.
 
 ## 2. Buchungsprozess
-Der Buchungsprozess beginnt nach der Auswahl auf dem "Home-Screen" (siehe 1.1.1.). Zur Orientierung dient das BPMN Modell (siehe Abb. 2).
+Der Buchungsprozess beginnt nach der Auswahl auf dem "Home-Screen" (siehe 1. Gesamtfunktionalität). Zur Orientierung dient das BPMN Modell (siehe Abb. 2).
 
 <br>
 
