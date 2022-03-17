@@ -43,21 +43,15 @@ Der Buchungsprozess beginnt nach der Auswahl auf dem "Home-Screen" (siehe 1. Ges
 - Nun kann die Wunschuhrzeit eingegeben werden. 
 - Die Termindaten werden an den App-Server gesendet. 
 - Hier wird geprüft, ob der Termin in der Zwischenzeit reserviert wurde.
-<br>
-a. Ja, er wurde reserviert. Rückgabe an die App und ein neuer Termin muss gewählt werden.
-<br>
-b. Nein, er ist noch frei. Termin wird im System als „reserviert“ hinterlegt. 
+  * Ja, er wurde reserviert. Rückgabe an die App und ein neuer Termin muss gewählt werden.
+  * Nein, er ist noch frei. Termin wird im System als „reserviert“ hinterlegt. 
 - Jetzt müssen die Fragen beantwortet werden.
-<br>
-a. Sollte eine unzulässige Antwort gegeben werden, wird die Buchung unterbunden.
-<br>
-b. Prozess wird weitergeführt. 
+  * Sollte eine unzulässige Antwort gegeben werden, wird die Buchung unterbunden.
+  * Prozess wird weitergeführt. 
 - Je nach tatsächlicher Implementierung werden folgend die weiteren persönlichen Daten eingegeben und die Buchung bestätigt. 
 - Der Buchungsstatus wird an den App-Server übermittelt.
-<br>
-a. Buchung abgebrochen: Reservierung wird revidiert.
-<br>
-b. Buchung abgesendet: Termin an Mitarbeiter:in des Unternehmens übermitteln. 
+  * Buchung abgebrochen: Reservierung wird revidiert.
+  * Buchung abgesendet: Termin an Mitarbeiter:in des Unternehmens übermitteln. 
 - Mitarbeiter:in entscheidet, ob der Termin angenommen werden soll.  
 - Terminrückmeldung wird an die App übermittelt. 
 - Endnutzer:in wird über die Rückmeldung informiert. 
