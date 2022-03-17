@@ -16,13 +16,13 @@ In diesem Abschnitt wird die Verwaltungsoberfläche der Blutspende App für den 
 
 ## 1. Dashboard
 
-<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/Dashboard_screen.png" width="600"/>
+<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Dashboard_screen.png" width="600"/>
 
 //TODO: Erklärung allgemein
 
 ## 2. Anfragen
 
-<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/Anfragen_screen.png" width="600"/>
+<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Anfragen_screen.png" width="600"/>
 
 //TODO: Erklärung allgemein
 
@@ -30,7 +30,7 @@ In diesem Abschnitt wird die Verwaltungsoberfläche der Blutspende App für den 
 
 ## 3. Kalender
 
-<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/Kalendar_screen.png" width="600"/>
+<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Kalendar_screen.png" width="600"/>
 
 //TODO: Erklärung allgemein
 
@@ -40,7 +40,7 @@ In diesem Abschnitt wird die Verwaltungsoberfläche der Blutspende App für den 
 
 ## 4. Arbeitszeiten
 
-<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/Arbeitszeiten_screen.png" width="600"/>
+<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Arbeitszeiten_screen.png" width="600"/>
 
 
 //TODO: Erklärung allgemein
