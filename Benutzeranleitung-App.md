@@ -4,7 +4,7 @@
 
 # Benutzeranleitung App
 
-Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein Smartphone bekommt. Darüber hinaus werden die vorhanden Funktionen der App vorgestellt und erklärt. Es soll im Anschluss des Abschnittes klar werden, welche Funktionen die App bietet und welchen Verwendungszweck sie haben.
+Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein Smartphone bekommt. Darüber hinaus werden die vorhanden Funktionen der App vorgestellt und erklärt. Es soll im Anschluss des Abschnittes klar sein, welche Funktionen die App bietet und welchen Verwendungszweck sie haben.
 
 ## Inhaltsverzeichnis
 
@@ -23,6 +23,9 @@ Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein 
       - [7.1. Ihre Daten/Your Data](#71-ihre-datenyour-data)
       - [7.2. Impressum/Imprint](#72-impressumimprint)
 
+/////ÜBERARBEITEN
+/
+/
 ## App finden und installieren
 
 Damit Sie die App benutzen können, müssen sie zunächst auf Ihrem Smartphone installieren. Dafür gehen Sie in den für Ihr Smartphone vorgesehenen App Store (**Android** Geräte, bspw. Samsung, Huawei o.ä. wechseln in den **Google Play Store**, Geräte von Apple, bspw. iPhone, iPad mit iOS wechseln in den **App Store**).
@@ -33,6 +36,10 @@ Damit Sie die App benutzen können, müssen sie zunächst auf Ihrem Smartphone i
 </p>
 
 Suchen Sie nach **_"Name der App einfügen"_** mit dem Symbol <img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/assets/images/logo_square.png" width="50" height="50"/>. Klicken Sie anschließend auf **_installieren_**. Die App ist für Sie **_kostenfrei_**!
+/
+/
+////Überarbeiten
+
 
 ## Allgemeine Hinweise zur App
 

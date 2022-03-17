@@ -1,6 +1,6 @@
 # Benutzeranleitung Verwaltungsoberfläche
 
-//TODO: Was wird in diesem Abschnitt erklärt?
+In diesem Abschnitt wird die Verwaltungsoberfläche der Blutspende App für den Benutzer erklärt und vertieft. Dabei bezieht sich diese Seite nicht auf die Funktionsweise der Applikation, sondern soll eine Hilfestellung bei der Anwendung dieser sein. Es soll im Anschluss des Abschnittes klar sein, welche Funktionen die Verwaltungsoberfläche bietet und welchen Verwendungszweck sie haben.
 
 ## Inhaltsverzeichnis
 
@@ -16,13 +16,13 @@
 
 ## 1. Dashboard
 
-//TODO: Screenshot
+<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/Dashboard_screen.png" width="600"/>
 
 //TODO: Erklärung allgemein
 
 ## 2. Anfragen
 
-//TODO: Screenshot
+<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/Anfragen_screen.png" width="600"/>
 
 //TODO: Erklärung allgemein
 
@@ -30,7 +30,7 @@
 
 ## 3. Kalender
 
-//TODO: Screenshot
+<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/Kalendar_screen.png" width="600"/>
 
 //TODO: Erklärung allgemein
 
@@ -40,7 +40,8 @@
 
 ## 4. Arbeitszeiten
 
-//TODO: Screenshot
+<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/Arbeitszeiten_screen.png" width="600"/>
+
 
 //TODO: Erklärung allgemein
 
@@ -50,18 +51,20 @@
 
 ## 5. Weitere
 
-//TODO: Erklärung allgemein
+Weitere Verwaltungsmöglichkeiten können über das "..." Icon erreicht werden. Diese weiteren Möglichkeiten umfassen Einstellungen, die seltener durch die Mitarbeiter der Blutspendeeinrichtung benutzt werden. Diese beinhalten Einstellungen, Ein Logbuch, welches ebenso Statistiken enthält und einen Hilfe Tab, welcher auf das Github Repository verweist.
 
 ### 5.1. Einstellungen
 
-//TODO: Screenshot
+<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Settings_overview.png" width="300"/>
 
-//TODO: Erklärung allgemein
+<p  align="center">Menu zur Auswahl der Einstellungen</p>
 
-//TODO: Verlinkung zu App-Konfiguration
+In den Einstellungen der Verwaltungsoberfläche können Sprachen, FAQ's und Spenderfragen angepasst, gelöscht und verändert werden. Die Einstellungen enthalten dabei drei getrennte Seiten, die über das Menü oben erreicht werden können. Wie diese Menus funktionieren, wird in der <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/App-Konfiguration">App-Konfiguration</a> genauer erklärt.
+
+ > weitere Details zu der Anpassung der App finden sie <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/App-Konfiguration">hier</a>
 
 ### 5.2. Logbuch
 
-//TODO: Screenshot
+<img align="center" src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/Logbuch_screen.png" width="600"/>
 
-//TODO: Erklärung allgemein
+Im Logbuch finden sich Daten und Statistiken über die Spenden der jeweiligen Blutspendeeinrichtung. Zum Beispiel kann hier beobachtet werden, wie viele Spender zwischen 18 und 24 gespendet haben über die App. Diese Statistiken können oben auf der rechten Seite beobachtet werden.

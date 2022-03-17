@@ -315,7 +315,7 @@ Das Admin-Frontend bildet neben dem User-Frontend unsere App aus der Sicht der t
 
 ### 2.1 Settings
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Settings_overview.png" width="300"/>
+<img  align="center"  src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Settings_overview.png" width="300"/>
 
 Die "Settings" im Admin-Interface ermöglichen es, mobil und reibungslos neue FAQ- und Spenderfragen zu der App hinzuzufügen. Wie dies im exakten funktioniert, wird im Folgenden erklärt.
 
