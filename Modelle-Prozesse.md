@@ -18,7 +18,7 @@ Im Folgenden wird auf die Funktionalitätsweise der End User App eingegangen. Da
 ***Bild einfügen***
 
 <br>
-Nach Starten der App wird ein Empfangs-Screen angezeigt der verschiedene interessante Informationen sowie dazu passende Bilder zeigt. Der User kann die einzelnen Elemente durchklicken oder direkt zum "Home-Screen" springen.
+Nach Starten der App wird ein Empfangs-Screen angezeigt der verschiedene interessante Informationen sowie dazu passende Bilder zeigt. Der User kann die einzelnen Elemente durchklicken und anschließend zum "Home-Screen" springen.
 Vom "Home-Screen" aus kann zu anderen Seiten gewechselt werden. 
 - Eine dieser Optionen ist, die Terminbuchung durchzuführen. Eine detaillierte Beschreibung ist unter 2. Buchungsprozesse zu finden. Sollte die Buchung beendet sein oder abgebrochen werden, gelangt der User zurück auf den Home-Screen. 
 - Außerdem kann vom "Home-Screen" die Navigationsseite gestartet werden. Hier besteht die Option, mit einem Klick auf die Karte den Navigationsdienst des Endgerätes zu starten und die Routenberechnung durchzuführen. 
@@ -38,8 +38,8 @@ Der Buchungsprozess beginnt nach der Auswahl auf dem "Home-Screen" (siehe 1. Ges
 - Sollte kein Geburtsdatum hinterlegt sein, wird der/die Nutzer:in nach ihrem Geburtsdatum gefragt.
 - Wurde kein nach den Bestimmungen gültiges Geburtsdatum eingegeben, wird der Prozess abgebrochen. 
 - Die freien Termine und aktuellen Fragen werden vom App-Server abgefragt. 
-- Nutzer:in gibt Wunschdatum ein. 
-- Sollte ein zu dem Zeitpunkt ungültiges Datum (im Bereich der Zeitsperre) eingegeben worden sein, wird eine Überschreibung gefordert. 
+- Nutzer:in gibt das Wunschdatum ein. 
+- Sollte ein, zu dem Zeitpunkt, ungültiges Datum (im Bereich der Zeitsperre) eingegeben worden sein, wird eine Überschreibung gefordert. 
 - Nun kann die Wunschuhrzeit eingegeben werden. 
 - Die Termindaten werden an den App-Server gesendet. 
 - Hier wird geprüft, ob der Termin in der Zwischenzeit reserviert wurde.
@@ -52,7 +52,7 @@ b. Nein, er ist noch frei. Termin wird im System als „reserviert“ hinterlegt
 a. Sollte eine unzulässige Antwort gegeben werden, wird die Buchung unterbunden.
 <br>
 b. Prozess wird weitergeführt. 
-- Je nach tatsächlicher Implementierung werden jetzt die weiteren persönlichen Daten eingegeben und die Buchung bestätigt. 
+- Je nach tatsächlicher Implementierung werden folgend die weiteren persönlichen Daten eingegeben und die Buchung bestätigt. 
 - Der Buchungsstatus wird an den App-Server übermittelt.
 <br>
 a. Buchung abgebrochen: Reservierung wird revidiert.
