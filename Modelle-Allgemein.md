@@ -26,13 +26,13 @@ Dafür haben wir die Themengebiete in drei große Felder aufgeteilt: die Prozess
 
 Die Modelle beschäftigen sich allesamt mit den Prozessen der App. Sie dienen dazu, die Prozesse und insbesondere die Funktionalitätsweise der End User App zu erläutern und in vereinfachter, chronologischer Abfolge darzustellen. Hierfür wird mit Hilfe eines BPMN Models (Business Process Model and Notation) die Gesamtfunktionalität der App erläutert und vorgestellt. Der Fokus liegt hierbei natürlich auf der Hauptfunktionalität der App, dem Buchungsprozess eines Blutspendetermins.
 
-> Weitere Details und Grafiken zu den einzelnen Modellen finden Sie hier: <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend">Prozessmodelle</a>
+> Weitere Details und Grafiken zu den einzelnen Modellen finden Sie hier: <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Prozesse">Prozessmodelle</a>
 
 ## Frontendmodelle
 
 Bei dem Frontend handelt es sich wie üblich um die sog. Präsentationsebene, dh um die Ebene und Elemente, welche unmittelbar für die Nutzer:innen sichtbar sind. Hierfür wird detaillierte auf die Konzeptmodelle für die einzelnen Funktionen der App eingegangen.
 
-> Weitere Details und Grafiken zu den einzelnen Modellen finden Sie hier:<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend">Frontendmodelle</a>
+> Weitere Details und Grafiken zu den einzelnen Modellen finden Sie hier:<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend"> Frontendmodelle</a>
 ## Backendmodelle
 
 Das Backend ist das Gegenstück zum Frontend. Anders als beim Frontend hat das Backend weniger den Bezug zu den Nutzer:innen als viel mehr die Nähe zum System. Primär beschäftigt sich das Backend mit der Datenverarbeitung und -speicherung im Hintergrund unserer Blutspendeapp.
