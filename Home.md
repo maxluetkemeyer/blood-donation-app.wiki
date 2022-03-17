@@ -107,7 +107,7 @@ FILE-Links:
 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che">Installationsanweisung-Verwaltungsoberfläche</a>
 
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle">Modelle</a>
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Allgemein">Modelle</a>
 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Rollout-als-Organisation">Rollout-als-Organisation</a>
 
