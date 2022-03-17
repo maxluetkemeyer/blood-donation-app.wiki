@@ -1,13 +1,5 @@
 # Willkommen im Wiki der Blutspende-App!
 
-//TODO: Wer sind wir, was haben wir gemacht, link zu Blog und WWU
-
-//Motivation (Telefon UKM)
-
-//Projektseminar mit MS-Hack
-
-//Struktur der Dokumentation
-
 //TODO: Reihenfolge der Inhalte anpassen, erst Installation, dann Anpassung, dann Handbücher, etc.
 //eventuell Sortieren in Backend und Frontend...
 
@@ -25,7 +17,7 @@
 
 ## Inhaltsverzeichnis
 
-- [Willkommen im Wiki der Blutspende-App](#willkommen-im-wiki-der-blutspende-app)
+- [Willkommen im Wiki der Blutspende-App!](#willkommen-im-wiki-der-blutspende-app)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. Projektseminar: Hack Münster - Make Münster jovel!](#1-projektseminar-hack-münster---make-münster-jovel)
     - [1.1. Motivation](#11-motivation)
@@ -125,33 +117,3 @@ Diese Texte befassen sich mit dem Backend der Software-Lösung:
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Backend">Installationsanweisung-Backend:</a> Eine Anleitung zur Installation des Backends. Dies bedeutet welche Software wird dafür benötigt und welche Einstellungen müssen getroffen werden.
 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Backend-API-Dokumentation">Backend-API-Dokumentation:</a> Eine Auflistung aller API-Endpunkte und deren Anforderungen.
-
-<br><br><br><br><br>
-
-FILE-Links:
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki">Home</a>
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/App-Konfiguration">App-Konfiguration</a>
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Backend-API-Dokumentation">Backend-API-Dokumentation</a>
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-App">Benutzeranleitung-App</a>
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-Verwaltungsoberfl%C3%A4che">Benutzeranleitung-Verwaltungsoberfläche</a>
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Flutter-Tipps-&-Tricks">Flutter-Tipps-&-Tricks</a>
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Framework-Nutzung">Framework Nutzung</a>
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-App">Installationsanweisung-App</a>
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Backend">Installationsanweisung-Backend</a>
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che">Installationsanweisung-Verwaltungsoberfläche</a>
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Allgemein">Modelle</a>
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Rollout-als-Organisation">Rollout-als-Organisation</a>
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Weiteres-Vorgehen">Weiteres Vorgehen</a>
