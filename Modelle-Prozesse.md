@@ -29,9 +29,7 @@ Vom "Home-Screen" aus kann zu anderen Seiten gewechselt werden.
 - Die Nutzerdaten können angezeigt werden. Hier können diese auch verändert werden.
 
 ## 2. Buchungsprozess
-Der Buchungsprozess beginnt nach der Auswahl auf dem "Home-Screen" (siehe 1. Gesamtfunktionalität). Zur Orientierung dient das BPMN Modell (siehe PDF "Buchungsprozess").
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Process_Models/Buchungsprozess.pdf">Buchungsprozess</a>
+Der Buchungsprozess beginnt nach der Auswahl auf dem "Home-Screen" (siehe 1. Gesamtfunktionalität). Zur Orientierung dient das BPMN Modell (siehe PDF <a href="https://github.com/maxluetkemeyer/blood-donation-pp/blob/documentation/documentation/images/Process_Models/Buchungsprozess.pdf">_Buchungsprozess_</a>)
 
 <br>
 
