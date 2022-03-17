@@ -29,7 +29,7 @@ Mit den Tests sollen reale und sinnvolle Aktionen von Nutzern in der App abgebil
 
 https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Onboarding.drawio.png
 
-Das Onboarding findet statt, wenn eine Nutzerin oder ein Nutzer die App zum ersten Mal startet. Dabei werden vier Informationsseiten angezeigt, wie zum Beispiel Informationen zu dem A-B-0 System bei den Blutgruppen. Ziel des Tests ist die Verknüpfung zwischen den einzelnen Seiten und die Navigation über diese sicherzustellen. Wenn man das Onboarding vollständig durchlaufen hat, gelangt man zum Startbildschirm und der Test ist absolviert. Bei den weiteren Tests wird dieser Schritt durch die Funktion *init()* übersprungen.
+Das Onboarding findet statt, wenn eine Nutzerin oder ein Nutzer die App zum ersten Mal startet. Dabei werden vier Informationsseiten angezeigt, wie zum Beispiel Informationen zu dem Blutspenden am UKM. Ziel des Tests ist die Verknüpfung zwischen den einzelnen Seiten und die Navigation über diese sicherzustellen. Wenn man das Onboarding vollständig durchlaufen hat, gelangt man zum Startbildschirm und der Test ist absolviert. Bei den weiteren Tests wird dieser Schritt durch die Funktion *init()* übersprungen.
 
 ### 2. Navigation
 

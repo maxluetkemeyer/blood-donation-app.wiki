@@ -30,7 +30,7 @@ In dem Abschnitt zum Backend sollen vor allem das Verbindungsmodell der App them
 <br>
 
 
-Die Kommunikation der Anwendungssysteme wird via REST-API zur Datenbank ermöglicht. Die Verwaltungsoberfläche befindet sich dabei innerhalb der Unternehmensfirewall und eine Verbindung wird mit einem WebSocket hergestellt. Zugriffe auf die Datenbank von extern können nur über die App ermöglicht werden. Das Backend läuft in einem Docker-Container und ist mit django designed.
+Die Kommunikation der Anwendungssysteme wird via REST-API zur Datenbank ermöglicht. Die Verwaltungsoberfläche befindet sich dabei innerhalb der Unternehmensfirewall und eine Verbindung wird mit einem WebSocket hergestellt. Externe Zugriffe auf die Datenbank können nur über die App ermöglicht werden. Das Backend läuft in einem Docker-Container und ist mit Django designed.
 
 ## Datenmodelle
 
@@ -42,7 +42,7 @@ Die Kommunikation der Anwendungssysteme wird via REST-API zur Datenbank ermögli
 
 <br>
 
-Die FAQ (Freuquently Asked Questions) items können in mehreren Sprachen abgespeichert und angepasst werden. Dabei hat jede Frage eine ID und auch eine Position, an der sie am Ende zu sehen ist. Zu dieser Entität werden dann, abhängig davon wie viele Sprachen eingerichtet wurden, die passende Anzahl an Übersetzungsfragen erzeugt. Diese haben wieder eine ID. Natürlich beinhaltet diese Entität die Frage, in diesem Fall als "head" bezeichnet, und eine Antwort, der "body". Zudem wird die jeweilige Sprache abgespeichert.
+Die FAQ (Freuquently Asked Questions) Items können in mehreren Sprachen abgespeichert und angepasst werden. Dabei hat jede Frage eine ID und auch eine Position, an der sie am Ende zu sehen ist. Zu dieser Entität werden dann, abhängig davon wie viele Sprachen eingerichtet wurden, die passende Anzahl an Übersetzungsfragen erzeugt. Diese haben wieder eine ID. Natürlich beinhaltet diese Entität die Frage, in diesem Fall als "head" bezeichnet, und eine Antwort, der "body". Zudem wird die jeweilige Sprache abgespeichert.
 
 ### 2. Sicherheitsfragen
 
