@@ -2,17 +2,21 @@
 
 In diesem Abschnitt soll es um die Prozesse der App gehen. Die Modelle dienen dazu, die Prozesse und insbesondere die Funktionalitäts der End User App zu erläutern und in vereinfachter, chronologischer Abfolge darzustellen.
 
-# Inhalt
+# Inhaltsverzeichnis
 - [Prozessmodelle zur Blutspendeapp](#prozessmodelle-zur-blutspendeapp)
-- [Inhalt](#inhalt)
+- [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. Gesamtfunktionalität](#1-gesamtfunktionalität)
   - [2. Buchungsprozess](#2-buchungsprozess)
 
 ___
 ## 1. Gesamtfunktionalität
 Im Folgenden wird auf die Funktionalitätsweise der End User App eingegangen. Dabei wird sich am BPMN Modell orientiert (siehe Abb. 1). Genaue Beschreibungen zur Bedienung der App sind im Handbuch "Bedienungsanleitung App" zu finden.
+
 <br>
-***Bild einfügen***<br>
+
+***Bild einfügen***
+
+<br>
 Nach Starten der App wird ein Empfangs-Screen angezeigt der verschiedene interessante Informationen sowie dazu passende Bilder zeigt. Der User kann die einzelnen Elemente durchklicken oder direkt zum "Home-Screen" springen.
 Vom "Home-Screen" aus kann zu anderen Seiten gewechselt werden. 
 - Eine dieser Optionen ist, die Terminbuchung durchzuführen. Hierzu ist unter 1.1.2. eine detaillierte Beschreibung zu finden. Sollte die Buchung beendet sein oder abgebrochen werden, gelangt der User zurück auf den Home-Screen. 
@@ -22,8 +26,14 @@ Vom "Home-Screen" aus kann zu anderen Seiten gewechselt werden.
 - Die Nutzerdaten können angezeigt werden. Hier können diese auch verändert werden.
 
 ## 2. Buchungsprozess
-Der Buchungsprozess beginnt nach der Auswahl auf dem "Home-Screen" (siehe 1.1.1.). Zur Orientierung dient das BPMN Modell (siehe Abb. 2).<br>
-***Bild einfügen***<br>
+Der Buchungsprozess beginnt nach der Auswahl auf dem "Home-Screen" (siehe 1.1.1.). Zur Orientierung dient das BPMN Modell (siehe Abb. 2).
+
+<br>
+
+***Bild einfügen***
+
+<br>
+
 - Sollte kein Geburtsdatum hinterlegt sein, wird der/die Nutzer:in nach ihrem Geburtsdatum gefragt.
 - Wurde kein nach den Bestimmungen gültiges Geburtsdatum eingegeben, wird der Prozess abgebrochen. 
 - Die freien Termine und aktuellen Fragen werden vom App-Server abgefragt. 

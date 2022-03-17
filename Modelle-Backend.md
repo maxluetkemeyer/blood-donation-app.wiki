@@ -4,10 +4,10 @@ Das Backend ist das Gegenstück zum Frontend. Anders als beim Frontend hat das B
 
 In dem Abschnitt zum Backend sollen vor allem das Verbindungsmodell der App thematisiert werden, welches die Abhängigkeiten einzelnen Layer der App erläutert. Desweiteren werden sowohl die Datenmodelle (speziell das der FAQs, der Sicherheitsfragen und der Termindaten) und die Verwaltung der Terminkapazitäten, sowie die Buchungs- und Fragenbearbeitung erläutert und mittels Modellen näher gebracht.
 
-# Inhalt
+# Inhaltsverzeichnis
 
 - [Modelle zum Backend der Blutspendeapp](#modelle-zum-backend-der-blutspendeapp)
-- [Inhalt](#inhalt)
+- [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [Verbindungsmodell](#verbindungsmodell)
   - [Datenmodelle](#datenmodelle)
     - [1. FAQ](#1-faq)
@@ -22,25 +22,44 @@ In dem Abschnitt zum Backend sollen vor allem das Verbindungsmodell der App them
 //TODO: Bild aus Zwischen- oder Abschlusspräsi einfügen
 ***Darstellen wie Server mit Endgerät kommuniziert. Siehe z.B. Folie aus der Zwischenpräsentation***
 
+<br>
+
+***Bild einfügen***
+
+<br>
+
+
 Die Kommunikation der Anwendungssysteme wird via REST-API zur Datenbank ermöglicht. Die Verwaltungsoberfläche befindet sich dabei innerhalb der Unternehmensfirewall und eine Verbindung wird mit einem WebSocket hergestellt. Zugriffe auf die Datenbank von extern können nur über die App ermöglicht werden. Das Backend läuft in einem Docker-Container und ist mit django designed.
 
 ## Datenmodelle
 
 ### 1. FAQ
 
-***!!! Bild Einfügen***
+<br>
+
+***Bild einfügen***
+
+<br>
 
 Die FAQ (Freuquently Asked Questions) items können in mehreren Sprachen abgespeichert und angepasst werden. Dabei hat jede Frage eine ID und auch eine Position, an der sie am Ende zu sehen ist. Zu dieser Entität werden dann, abhängig davon wie viele Sprachen eingerichtet wurden, die passende Anzahl an Übersetzungsfragen erzeugt. Diese haben wieder eine ID. Natürlich beinhaltet diese Entität die Frage, in diesem Fall als "head" bezeichnet, und eine Antwort, der "body". Zudem wird die jeweilige Sprache abgespeichert.
 
 ### 2. Sicherheitsfragen
 
-***!!! Bild einfügen***
+<br>
+
+***Bild einfügen***
+
+<br>
 
 Die Sicherheitsfragen, die im Buchungsprozess verwendet werden, verhalten sich ähnlich zu den FAQ items. Die einzelnen Fragen haben eine ID, eine Position und einen Indikator, ob die Eingabe "ja" richtig ist. Für die einzelnen Textelemente werden, wieder je nach Sprachauswahl entsprechende, Übersetzungsentität erstellt. Unterschied zu den FAQ Fragen ist: Der "head" enthält die Überschrift der Frage und der "body" enthält die spezifische Frage.
 
 ### 3. Termindaten
 
-***!!! Bild einfügen***
+<br>
+
+***Bild einfügen***
+
+<br>
 
 Das Modell für die Termine beinhaltet drei Entitäten.
 

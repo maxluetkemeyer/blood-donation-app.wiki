@@ -2,10 +2,10 @@
 
 Bei dem Frontend handelt es sich wie üblich um die sog. Präsentationsebene, dh um die Ebene und Elemente, welche unmittelbar für die Nutzer:innen sichtbar sind. Hierfür wird detaillierte auf die Konzeptmodelle für die einzelnen Funktionen der App eingegangen.
 
-# Inhalt
+# Inhaltsverzeichnis
 
 - [Modelle zum Frontend der Blutspendeapp](#modelle-zum-frontend-der-blutspendeapp)
-- [Inhalt](#inhalt)
+- [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [Konzeptmodelle](#konzeptmodelle)
     - [1. Onboarding](#1-onboarding)
     - [2. Navigation](#2-navigation)
