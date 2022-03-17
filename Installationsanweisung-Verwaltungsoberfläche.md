@@ -2,7 +2,8 @@
 
 ---
     
-Im Folgenden wird die Installation der Verwaltungsoberfläche erklärt, führen Sie die aufgeführten Schritte in der hier angegebenen Reihenfolge durch, anschließend können Sie eine Testversion der Verwaltungsoberfläche auf ihrem Rechner lokal ausführen und den Quellcode nach Ihrem Belieben einsehen und verändern.
+Im Folgenden wird die Installation der Verwaltungsoberfläche erklärt, führen Sie die aufgeführten Schritte in der hier angegebenen Reihenfolge durch, anschließend können Sie eine Testversion der Verwaltungsoberfläche auf ihrem Rechner lokal ausführen und den Quellcode nach Ihrem Belieben einsehen und verändern. Eine Anleitung zur Benutzung der Verwaltungsoberfläche können Sie im Wiki in der 
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-Verwaltungsoberfl%C3%A4che">Benutzeranleitung Verwaltungsoberfläche</a> finden.
 
 ## Inhaltsverzeichnis
 
@@ -17,8 +18,8 @@ Im Folgenden wird die Installation der Verwaltungsoberfläche erklärt, führen 
 
 ## 1. Den Quell-Code über Git herunterladen:
 
-//TODO: GIT REPOSITORY ERKLÄREN, Verweis auf WIKI des ADMIN Interfaces, eventuell zur Benutzeranleitung des Admin Interfaces
-<a href="https://github.com/maxluetkemeyer/blood-donation-app">Git Repository</a>
+Zunächst müssen Sie den Quell-Code der Verwaltungsoberfläche herunterladen, hierzu klonen Sie das Git Repository der Blutspendeverwaltungsoberfläche, dieses finden Sie <a href="https://github.com/maxluetkemeyer/blood-donation-admin">hier</a>. 
+Alle Dateien, die Sie für die Bearbeitung und Veränderung der Verwaltungsoberfläche benötigen, sind in diesem Repository enthalten. 
    
 ## 2. Flutter installieren:
         

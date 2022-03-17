@@ -20,46 +20,45 @@ In dem Abschnitt zum Backend sollen vor allem das Verbindungsmodell der App them
 
 
 ## Verbindungsmodell
-//TODO: Bild aus Zwischen- oder Abschlusspräsi einfügen
-***Darstellen wie Server mit Endgerät kommuniziert. Siehe z.B. Folie aus der Zwischenpräsentation***
+
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/Netzwerkarchitektur.png" alt="Netzwerkarchitektur-App" width=800>
 
 <br>
-
-***Bild einfügen***
-
 <br>
-
 
 Die Kommunikation der Anwendungssysteme wird via REST-API zur Datenbank ermöglicht. Die Verwaltungsoberfläche befindet sich dabei innerhalb der Unternehmensfirewall und eine Verbindung wird mit einem WebSocket hergestellt. Externe Zugriffe auf die Datenbank können nur über die App ermöglicht werden. Das Backend läuft in einem Docker-Container und ist mit Django designed.
 
 ## Datenmodelle
 
-### 1. FAQ
+Das hier abgebildete Modell stellt das Datenmodell für die Termine dar. Im Folgenden wird immer mal wieder auf dieses Gesamtmodell hingewiesen.
+
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/Datenmodell.png" alt="Datenmodell" width=800>
 
 <br>
 
-***Bild einfügen***
+### 1. FAQ
 
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/FAQ.png" alt="FAQ" width=800>
+
+<br>
 <br>
 
 Die FAQ (Freuquently Asked Questions) Items können in mehreren Sprachen abgespeichert und angepasst werden. Dabei hat jede Frage eine ID und auch eine Position, an der sie am Ende zu sehen ist. Zu dieser Entität werden dann, abhängig davon wie viele Sprachen eingerichtet wurden, die passende Anzahl an Übersetzungsfragen erzeugt. Diese haben wieder eine ID. Natürlich beinhaltet diese Entität die Frage, in diesem Fall als "head" bezeichnet, und eine Antwort, der "body". Zudem wird die jeweilige Sprache abgespeichert.
 
 ### 2. Sicherheitsfragen
 
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/Sicherheits-und-Spenderfragen.png" alt="Sicherheits- und Spenderfragen" width=800>
+
 <br>
-
-***Bild einfügen***
-
 <br>
 
 Die Sicherheitsfragen, die im Buchungsprozess verwendet werden, verhalten sich ähnlich zu den FAQ items. Die einzelnen Fragen haben eine ID, eine Position und einen Indikator, ob die Eingabe "ja" richtig ist. Für die einzelnen Textelemente werden, wieder je nach Sprachauswahl entsprechende, Übersetzungsentität erstellt. Unterschied zu den FAQ Fragen ist: Der "head" enthält die Überschrift der Frage und der "body" enthält die spezifische Frage.
 
 ### 3. Termindaten
 
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/Terminbuchung.png" alt="Terminbuchung" width=800>
+
 <br>
-
-***Bild einfügen***
-
 <br>
 
 Das Modell für die Termine beinhaltet drei Entitäten.
@@ -69,7 +68,7 @@ Das Modell für die Termine beinhaltet drei Entitäten.
 <li>Die Buchungsanfrage</li>
 <li>Die Person die den termin gebucht hat</li>
 </ul>
-Der Termin beinhaltet Attribute wie ID, den Startzeitpunkt und die Dauer. Zu einem Termin kann keine oder eine Buchungsanfrage zugeordnet werde. Eine Buchungsanfrage besteht aus einer ID, dem Zeitpunkt der Erstellung und dem aktuellen Status. Gleichermaßen kann einem Termin eine oder keine Person zugeordnet werden. Folgende Attribute sind für eine Person notwendig: <br>
+Der Termin beinhaltet Attribute wie ID, den Startzeitpunkt und die Dauer. Zu einem Termin kann keine oder eine Buchungsanfrage zugeordnet werde. Eine Buchungsanfrage besteht aus einer ID, dem Zeitpunkt der Erstellung und dem aktuellen Status. Gleichermaßen kann einem Termin eine oder keine Person zugeordnet werden (vgl. Datenmodell). Folgende Attribute sind für eine Person notwendig: <br>
 <ul>
 <li>ID</li>
 <li>Name</li>
@@ -81,6 +80,10 @@ Der Termin beinhaltet Attribute wie ID, den Startzeitpunkt und die Dauer. Zu ein
 
 ## Terminkapazitätverwaltung
 
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/Kapazitaeten.png" alt="Kapazitäten" width=800>
+
+<br>
+<br>
 Die Kapazität gibt an, wie viele maximale Termine für einen Zeitraum verfügbar sind. Sie kann in der Verwaltungsoberfläche in dem Fenster „Arbeitszeiten“ verändert werden. Die Terminplanung ist im Backend implementiert und freie Termine werden automatisch generiert oder gelöscht, wenn es eine Änderung bei den Kapazitäten gab. Grundsätzlich wird die definierte Anzahl an Terminen pro Viertelstunde erstellt. Dieser Zeitraum kann jedoch auch manuell, im Backend, abgeändert werden.
 
 ## Buchungsbearbeitung

@@ -300,6 +300,13 @@ final ThemeData lightTheme = ThemeData(
 </tr>
 </table>
 
+
+Zum Schluss ist noch die Datei env.dart anzupassen. Hier lassen sich alle globalen App Konstanten bearbeiten. Neben Institutionsbezogenen Werten sind die Einstellungen für das Backend hier zu finden.
+
+So müssen für die Konfiguration des Backends die Konstanten API_ADDRESS und API_TOKEN angepasst werden.
+
+
+
 ---
 
 ## 2. Admin-Frontend
@@ -506,3 +513,7 @@ ThemeData lightTheme = ThemeData(
 </td>
 </tr>
 </table>
+
+
+Auch bei der Verwaltungsoberfläche ist zum Schluss noch die Datei 
+**lib/misc/env.dart** anzupassen. So muss für die Konfiguration des Backends die Konstante WEBSOCKETURL angepasst werden.

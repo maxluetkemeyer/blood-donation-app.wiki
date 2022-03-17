@@ -11,11 +11,13 @@ In diesem Abschnitt soll es um die Prozesse der App gehen. Die Modelle dienen da
 
 ___
 ## 1. Gesamtfunktionalität
-Im Folgenden wird auf die Funktionalitätsweise der End User App eingegangen. Dabei wird sich am BPMN Modell orientiert (siehe Abb. 1). Genaue Beschreibungen zur Bedienung der App sind im Handbuch "Bedienungsanleitung App" zu finden.
+Im Folgenden wird auf die Funktionalitätsweise der End User App eingegangen. Dabei wird sich am BPMN Modell orientiert. Genaue Beschreibungen zur Bedienung der App sind im Handbuch "Bedienungsanleitung App" zu finden.
 
 <br>
 
-***Bild einfügen***
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Process_Models/Gesamtfunktionalitaet1.png" alt="Gesamtfunktionalität-1">
+
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Process_Models/Gesamtfunktionalitaet2.png" alt="Gesamtfunktionalität-2">
 
 <br>
 Nach Starten der App wird ein Empfangs-Screen angezeigt der verschiedene interessante Informationen sowie dazu passende Bilder zeigt. Der User kann die einzelnen Elemente durchklicken und anschließend zum "Home-Screen" springen.
@@ -27,11 +29,7 @@ Vom "Home-Screen" aus kann zu anderen Seiten gewechselt werden.
 - Die Nutzerdaten können angezeigt werden. Hier können diese auch verändert werden.
 
 ## 2. Buchungsprozess
-Der Buchungsprozess beginnt nach der Auswahl auf dem "Home-Screen" (siehe 1. Gesamtfunktionalität). Zur Orientierung dient das BPMN Modell (siehe Abb. 2).
-
-<br>
-
-***Bild einfügen***
+Der Buchungsprozess beginnt nach der Auswahl auf dem "Home-Screen" (siehe 1. Gesamtfunktionalität). Zur Orientierung dient das BPMN Modell (siehe PDF <a href="https://github.com/maxluetkemeyer/blood-donation-pp/blob/documentation/documentation/images/Process_Models/Buchungsprozess.pdf">_Buchungsprozess_</a>)
 
 <br>
 
@@ -52,7 +50,7 @@ Der Buchungsprozess beginnt nach der Auswahl auf dem "Home-Screen" (siehe 1. Ges
 - Der Buchungsstatus wird an den App-Server übermittelt.
   * Buchung abgebrochen: Reservierung wird revidiert.
   * Buchung abgesendet: Termin an Mitarbeiter:in des Unternehmens übermitteln. 
-- Mitarbeiter:in entscheidet, ob der Termin angenommen werden soll.  
+0- Mitarbeiter:in entscheidet, ob der Termin angenommen werden soll.  
 - Terminrückmeldung wird an die App übermittelt. 
 - Endnutzer:in wird über die Rückmeldung informiert. 
 
