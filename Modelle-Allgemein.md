@@ -16,7 +16,7 @@ Die folgenden Seiten sollen über die von uns erstellten Modelle informieren. Es
 
 *Warum haben wir überhaupt Modelle erstellt und nicht direkt mit dem Entwickeln begonnen?* 
 
-Modellieren ist speziell in der Softwareentwicklung sehr wichtig, da es dabei hilft, komplexe Zusammenhänge relativ gut verständlich und in leichter und weniger abstrakterer Form abzubilden. Außerdem ermöglich das Modellieren sich auf das Wesentliche in einer multidimensionalen Situation zu konzentrieren.
+Modellieren ist speziell in der Softwareentwicklung sehr wichtig, da es dabei hilft, komplexe Zusammenhänge relativ gut verständlich und in leichterer und weniger abstrakterer Form abzubilden. Außerdem ermöglich das Modellieren sich auf das Wesentliche in einer multidimensionalen Situation zu konzentrieren.
 
 Genau dafür haben wir die Modelle genutz. Sie halfen uns einerseits dabei die mit der Zeit komplexer und abstrakter werdenden Programmabläufe und Funktionen beherrschen zu können und andererseits, einen Überblick über das System als solches zu behalten. Hierbei wurden sämtliche Themengebiete modelliert, beispielsweise Softwarearchitektur, die Softwareentwicklung, die Kommunikation und Datenverarbeitung der einzelnen Komponenten sowie der Prozess insgesamt. 
 
