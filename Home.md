@@ -34,8 +34,8 @@
   - [2. Inhalte der Dokumentation](#2-inhalte-der-dokumentation)
     - [2.1. Allgemein](#21-allgemein)
     - [2.2. Frontend](#22-frontend)
-      - [2.2.1. App]
-      - [2.2.1. Verwaltungsoberfläche]
+      - [2.2.1. App](#221-app)
+      - [2.2.2. Verwaltungsoberfläche](#222-verwaltungsoberfläche)
     - [2.3. Backend](#23-backend)
 
 ## 1. Projektseminar: Hack Münster - Make Münster jovel!
