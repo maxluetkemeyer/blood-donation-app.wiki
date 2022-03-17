@@ -80,10 +80,43 @@ Außerdem beinhaltet die Dokumentation Prozess-, Daten- und Konzept-Modelle und 
 
 ### 2.1. Allgemein
 
+Um einen möglichst schlüssigen Überblick über das gesamte Projekt zu erhalten, empfehlen wir die folgende Reihenfolge an Texten:
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Rollout-als-Organisation">Rollout-als-Organisation:</a> Dieser Abschnitt dient als erster Einstieg in das Projekt und soll den Grundstein für eine weitere Auseinandersetzung mit eben diesem ermöglichen.
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Framework-Nutzung">Framework Nutzung:</a> Hier wird erläutert welche Frameworks für die Entwicklung der Software verwendet wurden.
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Allgemein">Modelle:</a> Ein Einblick in die Prozesse und Hintergrundstrukturen der Software.
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Flutter-Tipps-&-Tricks">Flutter-Tipps-&-Tricks:</a> Eine simple Einführung und Hinweise in die Grundlegenden Elemente der Flutter-Entwicklungsumgebung.
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Weiteres-Vorgehen">Weiteres Vorgehen:</a> Sollten Sie interessiert sein an der Zukunft des Projektes, oder Anregungen zur weiteren Entwicklung suchen, finden Sie genau dies hier.
+
 ### 2.2. Frontend
+
+Ein Einblick in die Funktionalitäten des Frontends der App:
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-App">Benutzeranleitung-App:</a> Die Bedienungsanleitung für alle Endnutzer:innen der App. Wie werden Termine gebucht? Wo finde ich weitere Funktionalitäten?
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-App">Installationsanweisung-App:</a> Der beste Weg um den Quellcode der App zu installieren. Dieser Schritt wird benötigt bevor Anpassungen durchgeführt werden können.
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/App-Konfiguration">App-Konfiguration:</a> Hier werden die einzelnen Anpassungsmöglichkeiten der App genau erläutert. Dies erleichtert die Anpassung der App an die persönlichen Designvorstellungen.
+
+Ein Einblick in die Funktionalitäten des Frontends der Verwaltungsoberfläche:
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-Verwaltungsoberfl%C3%A4che">Benutzeranleitung-Verwaltungsoberfläche:</a> Eine Anleitung wie Termine, Sprachen und Fragen in der Verwaltungsoberfläche gemanaged werden können. 
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che">Installationsanweisung-Verwaltungsoberfläche:</a> Zur Verwendung der Verwaltungsoberfläche muss diese installiert werden.
 
 ### 2.3. Backend
 
+Diese Texte befassen sich mit dem Backend der Software-Lösung:
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Backend">Installationsanweisung-Backend:</a> Eine Anleitung zur Installation des Backends. Dies bedeutet welche Software wird dafür benötigt und welche Einstellungen müssen getroffen werden.
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Backend-API-Dokumentation">Backend-API-Dokumentation:</a> Eine Auflistung aller API-Endpunkte und deren requirements.
+
+<br><br><br><br><br>
 
 FILE-Links:
 
