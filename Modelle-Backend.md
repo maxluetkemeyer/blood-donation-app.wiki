@@ -104,6 +104,6 @@ Wenn es eine Änderung bei einer oder mehrerer der Fragen gab, aktualisiert das 
 
 Um einen detaillierten Überblick zu weiteren relevanten Modellen zu erhalten wählen Sie einfach eine der folgenden Seiten aus:
 
-- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend">Prozessmodelle</a>
+- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Prozesse">Prozessmodelle</a>
   
 - <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend">Frontendmodelle</a>
