@@ -98,7 +98,7 @@ Außerdem beinhaltet die Dokumentation Prozess-, Daten- und Konzept-Modelle und 
 
 ### 2.2. Frontend
 
-####Ein Einblick in die Funktionalitäten des Frontends der App:
+#### Ein Einblick in die Funktionalitäten des Frontends der App:
 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-App">Benutzeranleitung-App:</a> Die Bedienungsanleitung für alle Endnutzer:innen der App. Wie werden Termine gebucht? Wo finde ich weitere Funktionalitäten?
 
@@ -107,7 +107,7 @@ Außerdem beinhaltet die Dokumentation Prozess-, Daten- und Konzept-Modelle und 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/App-Konfiguration">App-Konfiguration:</a> Hier werden die einzelnen Anpassungsmöglichkeiten der App genau erläutert. Dies erleichtert die Anpassung der App an die persönlichen Designvorstellungen.
 
 
-####Ein Einblick in die Funktionalitäten des Frontends der Verwaltungsoberfläche:
+#### Ein Einblick in die Funktionalitäten des Frontends der Verwaltungsoberfläche:
 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-Verwaltungsoberfl%C3%A4che">Benutzeranleitung-Verwaltungsoberfläche:</a> Eine Anleitung wie Termine, Sprachen und Fragen in der Verwaltungsoberfläche gemanaged werden können. 
 
@@ -115,7 +115,7 @@ Außerdem beinhaltet die Dokumentation Prozess-, Daten- und Konzept-Modelle und 
 
 ### 2.3. Backend
 
-####Diese Texte befassen sich mit dem Backend der Software-Lösung:
+#### Diese Texte befassen sich mit dem Backend der Software-Lösung:
 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Backend">Installationsanweisung-Backend:</a> Eine Anleitung zur Installation des Backends. Dies bedeutet welche Software wird dafür benötigt und welche Einstellungen müssen getroffen werden.
 
