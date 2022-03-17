@@ -116,6 +116,8 @@ Die Terminbuchung stellt die Hauptfunktionalität der App dar. Nach dem Start de
 <td>
 <img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_4.PNG" width="200"/>
 </td>
+</tr>
+<tr>
 <td>
 <img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_5.PNG" width="200"/>
 </td>
