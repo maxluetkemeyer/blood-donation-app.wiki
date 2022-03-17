@@ -7,6 +7,7 @@ In diesem Abschnitt soll es um die Prozesse der App gehen. Die Modelle dienen da
 - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. Gesamtfunktionalität](#1-gesamtfunktionalität)
   - [2. Buchungsprozess](#2-buchungsprozess)
+  - [Weitere Modelle](#weitere-modelle)
 
 ___
 ## 1. Gesamtfunktionalität
@@ -62,3 +63,11 @@ b. Buchung abgesendet: Termin an Mitarbeiter:in des Unternehmens übermitteln.
 - Endnutzer:in wird über die Rückmeldung informiert. 
 
 Nach dem Absenden der Terminanfrage kann der User zum "Home-Screen" zurückkehren.
+
+## Weitere Modelle
+
+Um einen detaillierten Überblick zu weiteren relevanten Modellen zu erhalten wählen Sie einfach eine der folgenden Seiten aus:
+  
+- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend">Frontendmodelle</a>
+
+- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Backend">Backendmodelle</a>

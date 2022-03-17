@@ -14,6 +14,7 @@ Bei dem Frontend handelt es sich wie üblich um die sog. Präsentationsebene, dh
     - [5. FAQ](#5-faq)
     - [6. Nutzerdaten](#6-nutzerdaten)
     - [7. Impressum](#7-impressum)
+  - [Weitere Modelle](#weitere-modelle)
 
 
 ## Konzeptmodelle
@@ -67,3 +68,11 @@ Zu den Nutzerdaten gelangen die Nutzer:innen, indem das erweiterte Menu auswähl
 https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Impressum.drawio.png
 
 Zuletzt wird auch die Impressumsansicht getestet. Diese kann über das gleiche Menu aufgerufen werden, wie die Nutzerdaten. Das Ziel ist, dass das Impressum vollständig und fehlerfrei angezeigt wird.
+
+## Weitere Modelle
+
+Um einen detaillierten Überblick zu weiteren relevanten Modellen zu erhalten wählen Sie einfach eine der folgenden Seiten aus:
+
+- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend">Prozessmodelle</a>
+
+- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Backend">Backendmodelle</a>

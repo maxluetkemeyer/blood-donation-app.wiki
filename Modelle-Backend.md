@@ -16,6 +16,7 @@ In dem Abschnitt zum Backend sollen vor allem das Verbindungsmodell der App them
   - [Terminkapazitätverwaltung](#terminkapazitätverwaltung)
   - [Buchungsbearbeitung](#buchungsbearbeitung)
   - [Fragenbearbeitung](#fragenbearbeitung)
+  - [Weitere Modelle](#weitere-modelle)
 
 
 ## Verbindungsmodell
@@ -98,3 +99,11 @@ Aus der Sicht der Nutzer:innen: Nachdem eine Terminanfrage abgeschickt wurde, wi
 Die Fragen, die in den Frequently Asked Questions gelistet sind, sowie die Sicherheitsfragen, können über die Verwaltungsoberfläche verändert werden. Sie sind im Backend gespeichert und werden alle 15 Minuten aktualisiert.
 Die Fragen können in der Verwaltungsoberfläche über das erweiternde Menu und dann unter Einstellungen gefunden werden. Wenn eine weitere Frage angelegt wird, muss sowohl die Fragestellung als auch die Antwort in den angebotenen Sprachen eingegeben werden. Grundsätzlich sind die Sprachen Englisch und Deutsch, diese können jedoch ebenfalls verändert und angepasst werden.
 Wenn es eine Änderung bei einer oder mehrerer der Fragen gab, aktualisiert das Backend, nach einer gewissen Zeit, alle Fragen. Diese werden daraufhin den Nutzer:innen entweder bei den FAQ-Fragen, oder bei den Sicherheitsfragen angezeigt.
+
+## Weitere Modelle
+
+Um einen detaillierten Überblick zu weiteren relevanten Modellen zu erhalten wählen Sie einfach eine der folgenden Seiten aus:
+
+- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend">Prozessmodelle</a>
+  
+- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend">Frontendmodelle</a>
