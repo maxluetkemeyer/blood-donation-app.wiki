@@ -60,14 +60,14 @@ Nach der Einführung und den Ideenpitches hatten wir 30 Stunden Zeit um einen Pr
 
 Mit dem ersten Prototypen der Blutspende-App und dem [Abschlusspitch](https://youtu.be/1DDFkV7o2Fw?t=4837) haben wir den 2. Preis des Publikums, den 3. Platz der Jury und ein Preisgeld von 250€ gewonnen.  
 
-In den folgenden sechs Monaten haben wir die App, ihre Funktionen und ihr Design überarbeitet. 
+In den folgenden sechs Monaten haben wir die [App](https://github.com/maxluetkemeyer/blood-donation-app/wiki#22-frontend), ihre Funktionen und ihr Design überarbeitet. 
 
-Um Inhalte der App bearbeiten und Termine erstellen zu können, wurde zusätzlich eine Verwaltungsoberfläche programmiert.
+Um Inhalte der App bearbeiten und Termine erstellen zu können, wurde zusätzlich eine [Verwaltungsoberfläche](https://github.com/maxluetkemeyer/blood-donation-app/wiki#22-frontend) programmiert.
 In der Verwaltungsoberfläche finden Sie ein Dashboard, einen Kalender, alle  Terminanfragen, einen Planer und Bearbeitungsfunktionen für die FAQs und die Spendetauglichkeitsfragen.  
 
-Das Backend beinhaltet Funktionen zur Datenverarbeitung und -speicherung und stellt die Schnittstelle zum Datenbank-Server/Dateizugriffssystem dar. Damit die Blutspende-App und die Verwaltungsoberfläche uneingeschränkt funktionieren, ist die korrekte Einrichtung des Backends essenziell.
+//TODO: Links zu https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-Verwaltungsoberfl%C3%A4che wenn fertig
 
-//TODO: Links zu Artikeln in Doku
+Das [Backend](https://github.com/maxluetkemeyer/blood-donation-app/wiki#23-backend) beinhaltet Funktionen zur Datenverarbeitung und -speicherung und stellt die Schnittstelle zum Datenbank-Server/Dateizugriffssystem dar. Damit die Blutspende-App und die Verwaltungsoberfläche uneingeschränkt funktionieren, ist die korrekte Einrichtung des Backends essenziell.
 
 ### 1.3. Struktur der Dokumentation
 
@@ -91,7 +91,7 @@ Um einen möglichst schlüssigen Überblick über das gesamte Projekt zu erhalte
 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Flutter-Tipps-&-Tricks">Flutter-Tipps-&-Tricks:</a> Eine simple Einführung und Hinweise in die Grundlegenden Elemente der Flutter-Entwicklungsumgebung.
 
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Weiteres-Vorgehen">Weiteres Vorgehen:</a> Sollten Sie interessiert sein an der Zukunft des Projektes, oder Anregungen zur weiteren Entwicklung suchen, finden Sie genau dies hier.
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Weiteres-Vorgehen">Weiteres Vorgehen:</a> Sollten Sie interessiert sein an der Zukunft des Projektes oder Anregungen zur weiteren Entwicklung suchen, finden Sie genau das hier.
 
 ### 2.2. Frontend
 
@@ -115,7 +115,7 @@ Diese Texte befassen sich mit dem Backend der Software-Lösung:
 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Backend">Installationsanweisung-Backend:</a> Eine Anleitung zur Installation des Backends. Dies bedeutet welche Software wird dafür benötigt und welche Einstellungen müssen getroffen werden.
 
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Backend-API-Dokumentation">Backend-API-Dokumentation:</a> Eine Auflistung aller API-Endpunkte und deren requirements.
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Backend-API-Dokumentation">Backend-API-Dokumentation:</a> Eine Auflistung aller API-Endpunkte und deren Anforderungen.
 
 <br><br><br><br><br>
 
