@@ -4,7 +4,7 @@
 
 # Benutzeranleitung App
 
-Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein Smartphone bekommt. Darüber hinaus werden die vorhanden Funktionen der App vorgestellt und erklärt. Es soll im Anschluss des Abschnittes klar sein, welche Funktionen die App bietet und welchen Verwendungszweck sie haben.
+Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein Smartphone bekommt. Darüber hinaus werden die vorhanden Funktionen der App vorgestellt und erklärt. Es soll im Anschluss des Abschnittes klar sein, welche Funktionen die App bietet und welchen Verwendungszweck sie haben. Damit jedoch die App benutzbar ist, müssen zunächst die App, das Admin-Interface und das Backend installiert werden. Dafür gibt es das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-App(GitHub)">Installationsanweisung App</a>, das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che(GitHub)">Installationsanweisung Verwaltungsoberfläche</a> und zuletzt das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Backend">Installationsanweisung Backend</a>. 
 
 ## Inhaltsverzeichnis
 
