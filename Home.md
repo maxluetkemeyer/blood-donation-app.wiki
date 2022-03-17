@@ -69,6 +69,9 @@ In der Verwaltungsoberfläche finden Sie ein Dashboard, einen Kalender, alle  Te
 
 Das [Backend](https://github.com/maxluetkemeyer/blood-donation-app/wiki#23-backend) beinhaltet Funktionen zur Datenverarbeitung und -speicherung und stellt die Schnittstelle zum Datenbank-Server/Dateizugriffssystem dar. Damit die Blutspende-App und die Verwaltungsoberfläche uneingeschränkt funktionieren, ist die korrekte Einrichtung des Backends essenziell.
 
+Um die Entwicklung der Anwendungen so transparent wie möglich zu gestalten haben wir in den sechs Monaten des Projekts zusätzlich einen 
+[Blog](https://hack-muenster.uni-muenster.de/) geführt. Dort haben wir versucht so viele Einblicke wie möglich in unser Projekt und das Projektseminar zu geben. //TODO: Link ändern wenn Blog verstatischt ist
+
 ### 1.3. Struktur der Dokumentation
 
 In der Dokumentation des Repositorys finden Sie alle Informationen, welche Sie benötigen um die App, die Verwaltungsoberfläche und das Backend zu verstehen und an Ihre Ansprüche und/oder Verwendungszwecke anzupassen. 
