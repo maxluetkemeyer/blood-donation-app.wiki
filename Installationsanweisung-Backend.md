@@ -21,7 +21,8 @@ Im Folgenden können Sie nun nachlesen, wie Sie das Backend auf ihrem System ins
 - [Installationsanweisung Backend](#installationsanweisung-backend)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. Installation von Python:](#1-installation-von-python)
-  - [2. Installation von Docker:](#2-zu-installierende-pakete)
+  - [2. Installation von Docker:](#2-installation-von-docker)
+  - [3. Weitere Schritte:](#3-weitere-schritte)
 
 ## 1. Installation von Python
 Da das Backend mit dem Framework Django erstellt wurde und somit in der Programmiersprache Python geschrieben ist muss zunächst diese Sprache installiert werden. Hierzu sollte die Version 3.10.1 installiert werden, da diese bei der Entwicklung genutzt wurde und bei der Nutzung einer neueren Version eventuell Konflikte mit den benutzten Packages auftreten könnten. Die Installationsdatei kann <a href=https://www.python.org/downloads/>hier</a> heruntergeladen werden, anschließend müssen Sie den Schritten folgen, die von Ihnen während der Installation verlangt werden.
@@ -29,3 +30,5 @@ Da das Backend mit dem Framework Django erstellt wurde und somit in der Programm
 ## 2. Installation von Docker
 
 Aus Sicherheits- und Wartbarkeitsgründen wird die Container-Technologie Docker genutzt. Ein Container ermöglicht es den Zugriff, von Applikationen mit all ihren Abhängigkeiten und Codes, auf Ressourcen zu verwalten. Dies geschieht auf Ebene des Betriebssystems, daher ist es noch effizienter als die Verwendung von virtuellen Maschinen. Um Docker zu verwenden, müssen Sie es zunächst installieren, dafür müssen Sie<a href=https://docs.docker.com/engine/> auf dieser Website </a> die passende Version von Docker für ihr Betriebssystem herunterladen. 
+
+## 3. Weitere Schritte
