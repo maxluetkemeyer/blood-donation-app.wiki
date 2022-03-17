@@ -19,7 +19,7 @@ Im Folgenden wird die Installation der Verwaltungsoberfläche erklärt, führen 
 ## 1. Den Quell-Code über Git herunterladen:
 
 Zunächst müssen Sie den Quell-Code der Verwaltungsoberfläche herunterladen, hierzu klonen Sie das Git Repository der Blutspendeverwaltungsoberfläche, dieses finden Sie <a href="https://github.com/maxluetkemeyer/blood-donation-admin">hier</a>. 
-Alle Dateien, die Sie für die Bearbeitung, Veränderung oder auch veröffentlichung der Verwaltungsoberfläche benötigen sind in diesem Repository enthalten. 
+Alle Dateien, die Sie für die Bearbeitung und Veränderung der Verwaltungsoberfläche benötigen, sind in diesem Repository enthalten. 
    
 ## 2. Flutter installieren:
         
