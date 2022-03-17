@@ -105,27 +105,27 @@ Die Terminbuchung stellt die Hauptfunktionalität der App dar. Nach dem Start de
 <table>
 <tr>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_1.PNG" width="100"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_1.PNG" width="150"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_2.PNG" width="100"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_2.PNG" width="150"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_3.PNG" width="100"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_3.PNG" width="150"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_4.PNG" width="100"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_4.PNG" width="150"/>
 </td>
 </tr>
 <tr>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_5.PNG" width="100"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_5.PNG" width="150"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_6.PNG" width="100"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_6.PNG" width="150"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_7.PNG" width="100"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_7.PNG" width="150"/>
 </td>
 </tr>
 </table>
