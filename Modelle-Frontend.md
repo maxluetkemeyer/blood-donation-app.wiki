@@ -33,7 +33,7 @@ Das Onboarding findet statt, wenn eine Nutzerin oder ein Nutzer die App zum erst
 
 ### 2. Navigation
 
-https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Navigation.drawio.png
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/documentation/images/Test_Models/Navigation.drawio.png" widgth=300>
 
 Nach dem Onboarding kann mit der App interagiert werden. Dabei gibt es vier Hauptseiten, die über die Navigationsbar erreichbar sind: Den Startbildschirm, die Buchungsübersicht, die Kartenübersicht und die FAQ Übersicht. Dieser Test stellt sicher, dass von jeder Übersicht in jede beliebige andere Übersicht gewechselt werden kann. Die Pfeile sind nach den Definitionen der Navigationsaktionen benannt.
 
