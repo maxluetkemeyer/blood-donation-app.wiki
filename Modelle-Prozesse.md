@@ -15,7 +15,9 @@ Im Folgenden wird auf die Funktionalitätsweise der End User App eingegangen. Da
 
 <br>
 
-***Bild einfügen***
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Process_Models/Gesamtfunktionalitaet1.png" alt="Gesamtfunktionalität-1">
+
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Process_Models/Gesamtfunktionalitaet2.png" alt="Gesamtfunktionalität-2">
 
 <br>
 Nach Starten der App wird ein Empfangs-Screen angezeigt der verschiedene interessante Informationen sowie dazu passende Bilder zeigt. Der User kann die einzelnen Elemente durchklicken und anschließend zum "Home-Screen" springen.
@@ -52,7 +54,7 @@ Der Buchungsprozess beginnt nach der Auswahl auf dem "Home-Screen" (siehe 1. Ges
 - Der Buchungsstatus wird an den App-Server übermittelt.
   * Buchung abgebrochen: Reservierung wird revidiert.
   * Buchung abgesendet: Termin an Mitarbeiter:in des Unternehmens übermitteln. 
-- Mitarbeiter:in entscheidet, ob der Termin angenommen werden soll.  
+0- Mitarbeiter:in entscheidet, ob der Termin angenommen werden soll.  
 - Terminrückmeldung wird an die App übermittelt. 
 - Endnutzer:in wird über die Rückmeldung informiert. 
 
