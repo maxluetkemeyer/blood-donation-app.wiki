@@ -45,7 +45,7 @@ ___
 ## Verweise zu den genannten Seiten
 
 Um einen detaillierten Überblick zu den jeweiligen angesprochenen Modellen zu erhalten wählen Sie einfach eine der folgenden Seiten aus:
-- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend">Prozessmodelle</a>
+- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Prozesse">Prozessmodelle</a>
   
 - <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend">Frontendmodelle</a>
 
