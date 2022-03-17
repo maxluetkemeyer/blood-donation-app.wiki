@@ -24,7 +24,7 @@
 
 ## 1. Frontend
 
-Bei der Entwicklung des Frontends haben wir gebrauch von dem Framework Flutter gemacht.
+Bei der Entwicklung des Frontends haben wir insbesondere das Framework Flutter verwendet.
 
 ### 1.1 Flutter
 
