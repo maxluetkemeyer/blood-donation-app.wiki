@@ -6,7 +6,7 @@ Bei dem Frontend handelt es sich wie üblich um die sog. Präsentationsebene, dh
 
 - [Modelle zum Frontend der Blutspendeapp](#modelle-zum-frontend-der-blutspendeapp)
 - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-  - [Konzeptmodelle](#konzeptmodelle)
+  - [Konzeptmodelle Testen](#konzeptmodelle-testen)
     - [1. Onboarding](#1-onboarding)
     - [2. Navigation](#2-navigation)
     - [3 Buchungsprozess](#3-buchungsprozess)
@@ -17,7 +17,7 @@ Bei dem Frontend handelt es sich wie üblich um die sog. Präsentationsebene, dh
   - [Weitere Modelle](#weitere-modelle)
 
 
-## Konzeptmodelle
+## Konzeptmodelle Testen
 
 Um die Funktionalität und das Konzept der einzelnen Funktionalitäten der Blutspende App sicherzustellen, haben wir mehrere Integration Tests in Flutter geschrieben, die die einzelnen Aspekte der App nachbilden.
 
