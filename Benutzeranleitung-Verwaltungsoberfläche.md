@@ -1,6 +1,7 @@
 # Benutzeranleitung Verwaltungsoberfläche
 
-In diesem Abschnitt wird die Verwaltungsoberfläche der Blutspende App für den Benutzer erklärt und vertieft. Dabei bezieht sich diese Seite nicht auf die Funktionsweise der Applikation, sondern soll eine Hilfestellung bei der Anwendung dieser sein. Es soll im Anschluss des Abschnittes klar sein, welche Funktionen die Verwaltungsoberfläche bietet und welchen Verwendungszweck sie haben.
+In diesem Abschnitt wird die Verwaltungsoberfläche der Blutspende App für den Benutzer erklärt und vertieft. Dabei bezieht sich diese Seite nicht auf die Funktionsweise der Applikation, sondern soll eine Hilfestellung bei der Anwendung dieser sein. Es soll im Anschluss des Abschnittes klar sein, welche Funktionen die Verwaltungsoberfläche bietet und welchen Verwendungszweck sie haben. Damit jedoch die Verwaltungsoberfläche erreichbar ist, müssen zunächst die App, das Admin-Interface und das Backend installiert werden. Dafür gibt es das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-App(GitHub)">Installationsanweisung App</a>, das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che(GitHub)">Installationsanweisung Verwaltungsoberfläche</a> und zuletzt das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Backend">Installationsanweisung Backend</a>. 
+
 
 ## Inhaltsverzeichnis
 
