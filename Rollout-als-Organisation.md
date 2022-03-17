@@ -22,7 +22,7 @@ https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/
 
 Als letzten Schritt muss das Backend heruntergeladen werden. Dafür einfach das Repository des Backends clonen und in den Branch docker-2 wechseln. In der *docker-compose* Konfigurationsdatei können dann die öffentlichen Ports und der API-Token festgelegt werden. Da der Token aber auch für die erstellung des Dockerimages notwendig ist, muss auch in dem Dockerfile der User-API der Token eingetragen werden. Eine Beispiel Konfiguration könnte sein, dass die User-API lokal auf dem Port 5001 und die Admin-API auf dem Port 5002 zu erreichen sind. Sind die Konfigurationen abgeschlossen kann das Backend gestart werden.
 
-Das Backend lässt starten mit dem Befehl:
+Das Backend startet mit dem Befehl:
 ```
 docker-compose up -d
 ```
