@@ -17,8 +17,11 @@ Im Folgenden wird die Installation der App erklärt, führen Sie die aufgeführt
    
 ## Den Quell-Code von Git herunterladen:
             
-//TODO: GIT REPOSITORY ERKLÄREN, Verweis auf WIKI der APP, eventuell zur Benutzeranleitung der APP
-<a href="https://github.com/maxluetkemeyer/blood-donation-app">Git Repository</a>
+Zunächst müssen Sie den Quell-Code der App herunterladen, hierzu klonen Sie das Git Repository der Blutspende-App,
+dieses finden Sie <a href="https://github.com/maxluetkemeyer/blood-donation-app">hier</a>. Alle Dateien, die Sie für
+die Bearbeitung, Veränderung oder auch veröffentlichung der App benötigen sind in diesem Repository enthalten. Welche 
+Dateien Sie speziell für welche Aspekte der App ändern oder anpassen müssen können Sie in der Benutzeranleitung im Wiki in den 
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/App-Konfiguration">App-Konfigurationen</a> nachlesen.
        
 ## 1. Android-Studio installieren:
            
