@@ -20,15 +20,11 @@ In dem Abschnitt zum Backend sollen vor allem das Verbindungsmodell der App them
 
 
 ## Verbindungsmodell
-//TODO: Bild aus Zwischen- oder Abschlusspräsi einfügen
-***Darstellen wie Server mit Endgerät kommuniziert. Siehe z.B. Folie aus der Zwischenpräsentation***
+
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/Netzwerkarchitektur.png" alt="Netzwerkarchitektur-App">
 
 <br>
-
-***Bild einfügen***
-
 <br>
-
 
 Die Kommunikation der Anwendungssysteme wird via REST-API zur Datenbank ermöglicht. Die Verwaltungsoberfläche befindet sich dabei innerhalb der Unternehmensfirewall und eine Verbindung wird mit einem WebSocket hergestellt. Externe Zugriffe auf die Datenbank können nur über die App ermöglicht werden. Das Backend läuft in einem Docker-Container und ist mit Django designed.
 
