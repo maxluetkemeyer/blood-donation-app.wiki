@@ -12,7 +12,7 @@ Da die Aktionen, die Endnutzer der App oder Mitarbeitende der Einrichtung ausfü
 
 Damit die Verwaltungsoberfläche durchgehend aktualisiert wird und Terminanfragen von Blutspendern in Echtzeit angezeigt werden basieren die Endpunkte der sogenannten „Admin-API“ (API für die Verwaltungsoberfläche) nicht auf dem HTTPS-Protokoll sondern auf dem WebSocket-Protokoll. Dieses Protokoll ermöglicht eine bidirektionale Verbindung, somit kann das Backend automatisch die Verwaltungsoberfläche aktualisieren, ohne zuvor einen Request von dieser erhalten haben zu müssen, wie es sonst über HTTPS nötig ist.
 
-Eine Übersicht über alle Endpunkte des Backends kann im Wiki in der <a href=https://github.com/maxluetkemeyer/blood-donation-app/wiki/Backend-API-Dokumentation>backend API Dokumentation</a> gefunden werden.</br>
+Eine Übersicht über alle Endpunkte des Backends kann im Wiki in der <a href=https://github.com/maxluetkemeyer/blood-donation-app/wiki/Backend-API-Dokumentation>Backend API Dokumentation</a> gefunden werden.</br>
 Im Folgenden können Sie nun nachlesen, wie Sie das Backend auf ihrem System installieren und aufsetzen können. Nachdem Sie alle hier aufgeführten Schritte in der angegebenen Reihenfolge ausgeführt haben, können Sie das Backend auf ihrem Rechner lokal bearbeiten und nach Belieben verändern.
 
 
@@ -20,84 +20,12 @@ Im Folgenden können Sie nun nachlesen, wie Sie das Backend auf ihrem System ins
 
 - [Installationsanweisung Backend](#installationsanweisung-backend)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-  - [1. Notwendige Installationen:](#1-notwendige-installationen)
-  - [2. zu installierende Pakete:](#2-zu-installierende-pakete)
-  - [3. Manuelle Installation](#3-manuelle-installation)
-  - [4. Installation mit Docker](#4-installation-mit-docker)
+  - [1. Installation von Python:](#1-installation-von-python)
+  - [2. Installation von Docker:](#2-zu-installierende-pakete)
 
-## 1. Notwendige Installationen:
+## 1. Installation von Python
+Da das Backend mit dem Framework Django erstellt wurde und somit in der Programmiersprache Python geschrieben ist muss zunächst diese Sprache installiert werden. Hierzu sollte die Version 3.10.1 installiert werden, da diese bei der Entwicklung genutzt wurde und bei der Nutzung einer neueren Version eventuell Konflikte mit den benutzten Packages auftreten könnten. Die Installationsdatei kann <a href=https://www.python.org/downloads/>hier</a> heruntergeladen werden, anschließend müssen Sie den Schritten folgen, die von Ihnen während der Installation verlangt werden.
 
-- [Docker](https://www.docker.com/get-started)
-- [Python Version 3.9](https://www.python.org/downloads/)
+## 2. Installation von Docker
 
-## 2. zu installierende Pakete:
-
-- Django>=3.0,<4.0
-- psycopg2>=2.8
-- mysqlclient
-- channels
-- djangorestframework
-- markdown
-- django-filter
-- channels_redis
-- djangochannelsrestframework
-- django_crontab
-
-
-## 3. Manuelle Installation
-
-Als allererstes muss das Git Projekt  geklont werden. [https://github.com/Deebronee/Blooddonation-backend](https://github.com/Deebronee/Blooddonation-backend)
-
-Diese Packages können manuell installiert werden, oder indem man den Befehl 
-
-```
-pip install -r requirements.txt
-```
-
- einmal im userApi Ordner und einmal im adminApi Order ausführt. Anschließend muss der Redisserver gestartet werden. 
-
-```
-docker run -p 6379:6379 -d redis:5
-```
-
-Nun muss die Datenbank initialisiert werden mit:  
-
-```
-python3 manage.py makemigrations
-``` 
-danach 
-
-```
-python3 manage.py migrate
-```
- 
-
-Anschließend wird der Server mit 
-```
-python3 manage.py runserver
-```
-gestartet.
-
-## 4. Installation mit Docker
-
-//TODO: Was ist Docker?
-
-Für die Installation mit Docker ist die Installation von:
-
-[Docker](https://www.docker.com/get-started)
-
-und 
-
-[Docker-compose](https://docs.docker.com/compose/install/ )
-
-Benötigt.
-
-Des Weiteren muss das Git Projekt [https://github.com/Deebronee/Blooddonation-backend](https://github.com/Deebronee/Blooddonation-backend) geklont werde. Danach muss in den Docker-2 Branch gewechselt werden. In diesem wird nun der Befehl: 
-
-```
-docker-compose up
-```
-
-Eingegeben. 
-
-
+Aus Sicherheits- und Wartbarkeitsgründen wird die Container-Technologie Docker genutzt. Ein Container ermöglicht es den Zugriff, von Applikationen mit all ihren Abhängigkeiten und Codes, auf Ressourcen zu verwalten. Dies geschieht auf Ebene des Betriebssystems, daher ist es noch effizienter als die Verwendung von virtuellen Maschinen. Um Docker zu verwenden, müssen Sie es zunächst installieren, dafür müssen Sie<a href=“https://docs.docker.com/engine/“> auf dieser Website </a> die passende Version von Docker für ihr Betriebssystem herunterladen. 
