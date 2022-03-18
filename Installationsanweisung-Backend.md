@@ -83,4 +83,4 @@ ausführen. Wenn alle diese Schritte erfolgreich abgeschlossen wurden können Si
 ```
 python manage.py runserver
 ```
-starten und asnchließend mit Strg+C wieder schließen.
+starten und anschließend mit Strg+C wieder schließen.
