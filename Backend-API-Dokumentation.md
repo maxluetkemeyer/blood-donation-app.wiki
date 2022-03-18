@@ -2,7 +2,7 @@
 
 Auf dieser Seite sind alle Endpunkte des Backends dokumentiert. 
 
- > Das Backend finden sie [hier](https://github.com/Deebronee/Blooddonation-backend)
+ > Das Git Repository des Backends finden sie [hier](https://github.com/Deebronee/Blooddonation-backend)
 
 
 ## 1.1 User-API
