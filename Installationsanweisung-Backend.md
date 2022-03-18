@@ -20,9 +20,9 @@ Im Folgenden können Sie nun nachlesen, wie Sie das Backend auf ihrem System ins
 
 - [Installationsanweisung Backend](#installationsanweisung-backend)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-  - [1. Installation von Python:](#1-installation-von-python)
-  - [2. Installation von Docker:](#2-installation-von-docker)
-  - [3. Weitere Schritte:](#3-weitere-schritte)
+  - [1. Installation von Python](#1-installation-von-python)
+  - [2. Installation von Docker](#2-installation-von-docker)
+  - [3. Starten des gesamten Backends](#3-starten-des-gesamten-backends)
 
 ## 1. Installation von Python
 Da das Backend mit dem Framework Django erstellt wurde und somit in der Programmiersprache Python geschrieben ist, muss zunächst diese Sprache installiert werden. Hierzu sollte die Version 3.10.1 installiert werden, da diese bei der Entwicklung genutzt wurde und bei der Nutzung einer neueren Version eventuell Konflikte mit den benutzten Packages auftreten könnten. Die Installationsdatei kann <a href=https://www.python.org/downloads/>hier</a> heruntergeladen werden, anschließend müssen Sie den Schritten folgen, die von Ihnen während der Installation verlangt werden.
@@ -31,4 +31,9 @@ Da das Backend mit dem Framework Django erstellt wurde und somit in der Programm
 
 Aus Sicherheits- und Wartbarkeitsgründen wird die Container-Technologie Docker genutzt. Ein Container ermöglicht es den Zugriff, von Applikationen, mit all ihren Abhängigkeiten und Codes, auf Ressourcen zu verwalten. Dies geschieht auf Ebene des Betriebssystems, daher ist es noch effizienter als die Verwendung von virtuellen Maschinen. Um Docker zu verwenden, müssen Sie es zunächst installieren, dafür müssen Sie auf<a href=https://docs.docker.com/engine/> dieser Website </a> die passende Version von Docker für Ihr Betriebssystem herunterladen. Wenn Sie Docker unter Linux nutzen, müssen Sie zusätzlich zum Docker Engine auch Docker Compose installieren, Windows- und Mac-Nutzer benötigen nur Docker Desktop und haben bereits alles Notwendige installiert. Die für die Installation von Docker Compose notwendige Datei können Sie ebenfalls auf<a href=https://docs.docker.com/engine/> dieser Website </a>finden.
 
-## 3. Weitere Schritte
+## 3. Starten des gesamten Backends
+Um nun das Backend als Ganzes, also beide APIs, sowohl die User-API als auch die Admin-API gleichzeitig, zu starten, müssen Sie zunächst den Branch docker-2 des Git Repositorys ausschecken. Um einen Docker Container zu starten, muss der Docker Engine auf dem PC oder Server laufen. Nun kann einfach im Projektordner ein Terminal geöffnet werden und der Befehl
+'''
+docker-compose up -d
+'''
+ausgeführt werden.  Hierdurch startet der Docker-Container und alle nötigen Befehle zum Starten der beiden Django-Projekte werden innerhalb, dieses Containers, ausgeführt. Anschließend können beide APIs über den Localhost genutzt und getestet werden. Das Backend kann nun mit dem Befehl docker-compose down wieder beendet werden. Für weitere Infos des Aufsetzens des gesamten Backends im Rahmen eines Roll-Outs können Sie im Wiki unter [Link] finden.
