@@ -8,12 +8,12 @@ Im Folgenden wird die Installation der App erklärt, führen Sie die aufgeführt
 
 - [Installationsanweisung App](#installationsanweisung-app)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-  - [1. Den Quell-Code von Git herunterladen:](#1-den-quell-code-von-git-herunterladen)
-  - [2. Android-Studio installieren:](#2-android-studio-installieren)
-  - [3. Flutter installieren:](#3-flutter-installieren)
-  - [4. Die passende IDE:](#4-die-passende-ide)
-  - [5. Letzte Vorbereitungen:](#5-letzte-vorbereitungen)
-  - [6. Starten der App:](#6-starten-der-app)
+  - [1. Den Quell-Code von Git herunterladen](#1-den-quell-code-von-git-herunterladen)
+  - [2. Android-Studio installieren](#2-android-studio-installieren)
+  - [3. Flutter installieren](#3-flutter-installieren)
+  - [4. Die passende IDE](#4-die-passende-ide)
+  - [5. Letzte Vorbereitungen](#5-letzte-vorbereitungen)
+  - [6. Starten der App](#6-starten-der-app)
    
 ## 1. Den Quell-Code von Git herunterladen:
             
