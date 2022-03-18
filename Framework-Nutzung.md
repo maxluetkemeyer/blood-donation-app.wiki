@@ -2,15 +2,13 @@
 
 //TODO: Warum wir die verwendet haben
 
-# Genutzte Frameworks
+# genutzte Frameworks
 
-- Flutter
-- Django
-- Docker
+---
 
 ## Inhaltsverzeichnis
 
-- [Genutzte Frameworks](#genutzte-frameworks)
+- [genutzte Frameworks](#genutzte-frameworks)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. Frontend](#1-frontend)
     - [1.1 Flutter](#11-flutter)
@@ -20,31 +18,28 @@
     - [2.2. Warum Django](#22-warum-django)
   - [3. Netzwerkarchitektur](#3-netzwerkarchitektur)
     - [3.1. Docker](#31-docker)
-    - [3.2. Warum Docker](#32-warum-docker)
 
 ## 1. Frontend
 
-Bei der Entwicklung des Frontends haben wir insbesondere das Framework Flutter verwendet.
-
 ### 1.1 Flutter
 
-Flutter ist ein Framework von Google, welches für die Entwicklung von Apps optimiert ist. Mit Flutter können Apps entwickelt werden, die sowohl auf Android, als auch auf iOS Endgeräten laufen. Zusätzlich können diese auch über einen gewöhnlichen Browser aufgerufen werden.
+Flutter ist ein kostenloses Open-Source UI-Toolkit zur Erstellung von Apps von Google, dass auf der Programmiersprache Dart basiert. Das Toolkit besteht einerseits aus einer SDK (Software Development Kit), das mehrere Hilfsmittel zur Entwicklung von Apps anbietet und andererseits aus einem Framework bzw. einer UI-Bibliothek, die auf UI-Elementen (Widgets) basiert. 
 
 ### 1.2. Warum Flutter
 
-Wir haben uns für die Nutzung von Flutter entschieden, da man gleichzeitig eine Android-App, eine iOS-App und eine Management Web-App erstellen kann. Zwischen den einzelnen Versionen gibt es nur kleine Unterschiede, wodurch die Programmierung schnell erfolgen kann. Weiterhin arbeitet Flutter mit der Programmiersprache Dart, welche vergleichsweise leicht zu Lernen ist.
-
+Der größte Vorteil von Flutter ist die deutlich vereinfachte Multiplattformentwicklung. Flutter erlaubt es auf einer einzigen Codebasis alle relevanten Plattformen wie iOS, Android und Web abzudecken. Die mitgebrachte UI-Bibliothek stellt außerdem viele anpassbare Funktionalitäten bereit, was weiterhin zur Reduzierung des Codeaufwands beiträgt. Zur selben Zeit kann dadurch ein sogenanntes "Brand Design", oder genauer ein auf allen Plattformen gleiches Design beibehalten werden, was auch für dieses Projekt gewünscht war. 
+Darüber hinaus ist Flutter leicht erlernbar, insbesondere für Programmierer aus anderen bekannten Programmiersprachen wie Java, Python oder C# stellt die Umstellung auf Dart aufgrund der Ähnlichkeit keine Herausforderung dar. Zusätzlich hat Flutter eine sehr ausführliche [Dokumentation](https://docs.flutter.dev/) und eine große Community, die bei Problemen aushelfen kann.
 ## 2. Backend
-
-Um unser Backend zu implementieren haben wir uns für Django entschieden. Mit Django wird unsere REST-API, der Websocket-Server, sowie unsere Datenbanken implementiert.
 
 ### 2.1. Django
 
-Django ist ein Framework, welches mit der Programmiersprache Python genutzt werden kann. Mit Django können unter vielem Anderem auch Datenbanken angelegt und verwaltet werden. 
+Django ist ein kostenloses Open-Source Webframework, basierend auf der Programmiersprache Python. Das Webframework ist von erfahrenden Entwickler erstellt worden und derart konzipiert die schwierigsten Disziplinen der Webentwicklung zu übernehmen, sodass der Fokus auf das Programmieren der tatsächlichen App liegen kann.
 
 ### 2.2. Warum Django
 
-Die Nutzung von Django für unser Backend hat sich angeboten, da Django viele Add-Ons und Frameworks beinhaltet. So haben wir unsere REST-API mit dem "Django REST framework" umgesetzt. Zusätzlich wurde Django 2005 veröffentlicht, wodurch es häufig getestet wurde und somit als sicher angesehen werden kann.
+In Django lässt sich alles wiederfinden, was für die Webentwicklung relevant ist ("Batteries included"). Hierbei ist besonders durch Django bereitgestellte Sicherheitsaspekt von besonderer Relevanz, da durch Django alleine viele Sicherheitsschwachstellen gedeckt werden können. Zusätzlich bietet Django Middleware-Support, was für das Verschlüsselungskonzept eingesetzt wird. Außerdem lassen sich weitere Toolkits, wie z.B. das ["Django REST framework"](https://www.django-rest-framework.org/) hinzufügen, die weiteren Programmieraufwand reduzieren. 
+Dementsprechend können bei Django beliebig Dinge angepasst oder hinzugefügt werden, was das Framework vielseitig einsetzbar macht. In diesem Fall wird Django für die Umsetzung und Instandhaltung einer REST-API, einer Websocket-API und der Datenbank genutzt.  
+Zuletzt gilt zu sagen, dass sich Django über lange Zeit von vielen Entwicklern genutzt und getestet wurde und sich bis heute gut bewährt hat. Wie schon bei Flutter steht auch hinter Django eine große Community und eine ausführliche [Dokumentation](https://docs.djangoproject.com/en/4.0/).
 
 ## 3. Netzwerkarchitektur
 
