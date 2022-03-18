@@ -24,6 +24,7 @@ Im Folgenden können Sie nun nachlesen, wie Sie das Backend auf ihrem System ins
   - [2. Installation von Docker](#2-installation-von-docker)
   - [3. Starten des gesamten Backends](#3-starten-des-gesamten-backends)
   - [4. Starten der User-API](#4-starten-der-user-api)
+  - [5. Starten der Admin-API](#4-starten-der-admin-api)
 
 ## 1. Installation von Python
 Da das Backend mit dem Framework Django erstellt wurde und somit in der Programmiersprache Python geschrieben ist, muss zunächst diese Sprache installiert werden. Hierzu sollte die Version 3.10.1 installiert werden, da diese bei der Entwicklung genutzt wurde und bei der Nutzung einer neueren Version eventuell Konflikte mit den benutzten Packages auftreten könnten. Die Installationsdatei kann <a href=https://www.python.org/downloads/>hier</a> heruntergeladen werden, anschließend müssen Sie den Schritten folgen, die von Ihnen während der Installation verlangt werden.
@@ -60,3 +61,26 @@ und
 python manage.py runserver
 ```
 (in mac os und linux python3 anstatt python verwenden). Durch Strg+C, innerhalb der Konsole in der der Server gestartet wurde kann dieser wieder beendet werden.
+
+## 5. Starten der Admin-API
+Um die Admin API zu starten, muss ein Terminal innerhalb des Ordners adminAPI geöffnet werden, nun muss der Befehl
+```
+pip install -r requirements.txt
+```
+ausgeführt werden. Nachdem alle Packages installiert wurden, können Sie die Modelle der Datenbank migrieren und führen hierzu
+```
+python manage.py makemigrations 
+```
+und anschließend 
+```
+python manage.py migrate
+```
+aus. Anschließend muss nun Redis gestartet werden (für das Websocket-Protokoll), hierzu müssen Sie den Befehl
+```
+docker run -p 6379:6379 -d redis:5
+```
+ausführen. Wenn alle diese Schritte erfolgreich abgeschlossen wurden können Sie nun den Server mit dem Befehl
+```
+python manage.py runserver
+```
+starten und asnchließend mit Strg+C wieder schließen.
