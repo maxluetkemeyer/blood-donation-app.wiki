@@ -1,5 +1,4 @@
 # App-Konfiguration
-___
 
 In dem Folgenden Wiki Abschnitt, wird erklärt, wie jede Blutspendeeinrichtung die App und auch das Admin-Interface konfigurieren und anpassen kann. Dafür gibt es einige Möglichkeiten, wie Logos, Wortwahl, oder auch ganze Fragen im FAQ ändern. Damit all diese Editierungsmöglichkeiten erreichbar sind, müssen zunächst die App, das Admin-Interface und das Backend Installiert werden. Dafür gibt es das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-App">Installationsanweisung App (GitHub)</a>, das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che">Installationsanweisung Verwaltungsoberfläche (GitHub)</a> und zuletzt das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Backend">Installationsanweisung Backend</a>. 
 
@@ -22,9 +21,6 @@ Wenn all diese Schritte erfolgreich durchgeführt wurden, kann mit der Konfigura
     - [2.2 Localization](#22-localization)
     - [2.3 Theme](#23-theme)
         - [theme.dart](#themedart)
-
-
----
 
 ## 1. User-Frontend
 
@@ -304,10 +300,6 @@ final ThemeData lightTheme = ThemeData(
 Zum Schluss ist noch die Datei env.dart anzupassen. Hier lassen sich alle globalen App Konstanten bearbeiten. Neben Institutionsbezogenen Werten sind die Einstellungen für das Backend hier zu finden.
 
 So müssen für die Konfiguration des Backends die Konstanten API_ADDRESS und API_TOKEN angepasst werden.
-
-
-
----
 
 ## 2. Admin-Frontend
 
