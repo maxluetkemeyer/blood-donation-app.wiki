@@ -2,8 +2,6 @@
 
 ---
 
-//TODO: Mehr, was macht unser Backend, wie ist es logisch eingeteilt, link zu Repository
-
 Im Gegensatz zur App und der Verwaltungsoberfläche bildet das Backend keine Benutzeroberfläche für Blutspender/innen oder Mitarbeitende der Blutspende-Einrichtung selbst, sondern eine Schnittstelle zur Datenbank und bestimmten Funktionalitäten, die diese Benutzeroberflächen erst ermöglicht. Diese Schnittstelle wird „API“ (Application Programming Interface) genannt. Um eine funktionsfähige App und Verwaltungsoberfläche zu gewährleisten, muss dieses Backend parallel auf einem Server laufen, um so die Anfragen der App als auch die der Verwaltungsoberfläche verarbeiten zu können.
 
 Jede Aktion der App und Verwaltungsoberfläche, die Daten der Datenbank abruft oder verändert, muss mit dem Backend und somit der „API“ kommunizieren, dies geschieht über sogenannte Endpunkte.
@@ -27,7 +25,7 @@ Im Folgenden können Sie nun nachlesen, wie Sie das Backend auf ihrem System ins
   - [5. Starten der Admin-API](#4-starten-der-admin-api)
 
 ## 1. Installation von Python
-Da das Backend mit dem Framework Django erstellt wurde und somit in der Programmiersprache Python geschrieben ist, muss zunächst diese Sprache installiert werden. Hierzu sollte die Version 3.10.1 installiert werden, da diese bei der Entwicklung genutzt wurde und bei der Nutzung einer neueren Version eventuell Konflikte mit den benutzten Packages auftreten könnten. Die Installationsdatei kann <a href=https://www.python.org/downloads/>hier</a> heruntergeladen werden, anschließend müssen Sie den Schritten folgen, die von Ihnen während der Installation verlangt werden.
+Da das Backend mit dem Framework Django erstellt wurde und somit in der Programmiersprache Python geschrieben ist, muss zunächst diese Sprache installiert werden. Hierzu sollte die Version 3.10.1 installiert werden, da diese bei der Entwicklung genutzt wurde und bei der Nutzung einer neueren Version eventuell Konflikte mit den benutzten Packages auftreten könnten. Die Installationsdatei kann <a href=https://www.python.org/downloads/>hier</a> heruntergeladen werden, anschließend müssen Sie den Schritten folgen, die von Ihnen während der Installation verlangt werden. Wenn Sie sich weiter zum Framework Django informieren wollen können Sie dieses in der <a href=https://docs.djangoproject.com/en/4.0/>offiziellen Dokumentation</a> oder im Wiki unter den Frameworks tun.
 
 ## 2. Installation von Docker
 
