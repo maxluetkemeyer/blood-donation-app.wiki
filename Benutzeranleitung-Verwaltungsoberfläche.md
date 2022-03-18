@@ -126,7 +126,7 @@ In den Einstellungen der Verwaltungsoberfläche können Sprachen, FAQ's und Spen
 ### 5.2. Logbuch
 
 <p align="center">
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/documentation/images/Logbuch_screen.png" width="1000"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Logbuch_screen.png" width="1000"/>
 </p>
 
 Im Logbuch finden sich Daten und Statistiken über die Spenden der jeweiligen Blutspendeeinrichtung. Zum Beispiel kann hier beobachtet werden, wie viele Spender zwischen 18 und 24 gespendet haben über die App. Diese Statistiken können oben auf der rechten Seite beobachtet werden.
