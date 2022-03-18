@@ -21,6 +21,8 @@
 
 ## 1. Frontend
 
+Für die Erstellung der Verwaltungsoberfläche und der App wurde durch das Framework Flutter eingesetzt.
+
 ### 1.1 Flutter
 
 Flutter ist ein kostenloses Open-Source UI-Toolkit zur Erstellung von Apps von Google, dass auf der Programmiersprache Dart basiert. Das Toolkit besteht einerseits aus einer SDK (Software Development Kit), das mehrere Hilfsmittel zur Entwicklung von Apps anbietet und andererseits aus einem Framework bzw. einer UI-Bibliothek, die auf UI-Elementen (Widgets) basiert. 
@@ -30,6 +32,8 @@ Flutter ist ein kostenloses Open-Source UI-Toolkit zur Erstellung von Apps von G
 Der größte Vorteil von Flutter ist die deutlich vereinfachte Multiplattformentwicklung. Flutter erlaubt es auf einer einzigen Codebasis alle relevanten Plattformen wie iOS, Android und Web abzudecken. Die mitgebrachte UI-Bibliothek stellt außerdem viele anpassbare Funktionalitäten bereit, was weiterhin zur Reduzierung des Codeaufwands beiträgt. Zur selben Zeit kann dadurch ein sogenanntes "Brand Design", oder genauer ein auf allen Plattformen gleiches Design beibehalten werden, was auch für dieses Projekt gewünscht war. 
 Darüber hinaus ist Flutter leicht erlernbar, insbesondere für Programmierer aus anderen bekannten Programmiersprachen wie Java, Python oder C# stellt die Umstellung auf Dart aufgrund der Ähnlichkeit keine Herausforderung dar. Zusätzlich hat Flutter eine sehr ausführliche [Dokumentation](https://docs.flutter.dev/) und eine große Community, die bei Problemen aushelfen kann.
 ## 2. Backend
+
+Das Backend wurde auf Basis des Frameworks Django geschrieben.
 
 ### 2.1. Django
 
