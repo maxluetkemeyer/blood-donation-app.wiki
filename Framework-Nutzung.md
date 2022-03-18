@@ -21,6 +21,8 @@
 
 ## 1. Frontend
 
+//TODO: hier mehr text
+
 Für die Erstellung der Verwaltungsoberfläche und der App wurde durch das Framework Flutter eingesetzt.
 
 ### 1.1 Flutter
@@ -32,6 +34,8 @@ Flutter ist ein kostenloses Open-Source UI-Toolkit zur Erstellung von Apps von G
 Der größte Vorteil von Flutter ist die deutlich vereinfachte Multiplattformentwicklung. Flutter erlaubt es auf einer einzigen Codebasis alle relevanten Plattformen wie iOS, Android und Web abzudecken. Die mitgebrachte UI-Bibliothek stellt außerdem viele anpassbare Funktionalitäten bereit, was weiterhin zur Reduzierung des Codeaufwands beiträgt. Zur selben Zeit kann dadurch ein sogenanntes "Brand Design", oder genauer ein auf allen Plattformen gleiches Design beibehalten werden, was auch für dieses Projekt gewünscht war. 
 Darüber hinaus ist Flutter leicht erlernbar, insbesondere für Programmierer aus anderen bekannten Programmiersprachen wie Java, Python oder C# stellt die Umstellung auf Dart aufgrund der Ähnlichkeit keine Herausforderung dar. Zusätzlich hat Flutter eine sehr ausführliche [Dokumentation](https://docs.flutter.dev/) und eine große Community, die bei Problemen aushelfen kann.
 ## 2. Backend
+
+//TODO: hier mehr text
 
 Das Backend wurde auf Basis des Frameworks Django geschrieben.
 
@@ -46,6 +50,8 @@ Dementsprechend können bei Django beliebig Dinge angepasst oder hinzugefügt we
 Zuletzt gilt zu sagen, dass sich Django über lange Zeit von vielen Entwicklern genutzt und getestet wurde und sich bis heute gut bewährt hat. Wie schon bei Flutter steht auch hinter Django eine große Community und eine ausführliche [Dokumentation](https://docs.djangoproject.com/en/4.0/).
 
 ## 3. Netzwerkarchitektur
+
+//TODO: hier mehr Text+Netwerkarchitektur Bild
 
 Unsere Netzwerkarchitektur wird durch einen Docker Container bereitgestellt.
 
