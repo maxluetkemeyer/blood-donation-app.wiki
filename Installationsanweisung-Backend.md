@@ -23,6 +23,7 @@ Im Folgenden können Sie nun nachlesen, wie Sie das Backend auf ihrem System ins
   - [1. Installation von Python](#1-installation-von-python)
   - [2. Installation von Docker](#2-installation-von-docker)
   - [3. Starten des gesamten Backends](#3-starten-des-gesamten-backends)
+  - [4. Starten der User-API](#4-starten-der-user-api)
 
 ## 1. Installation von Python
 Da das Backend mit dem Framework Django erstellt wurde und somit in der Programmiersprache Python geschrieben ist, muss zunächst diese Sprache installiert werden. Hierzu sollte die Version 3.10.1 installiert werden, da diese bei der Entwicklung genutzt wurde und bei der Nutzung einer neueren Version eventuell Konflikte mit den benutzten Packages auftreten könnten. Die Installationsdatei kann <a href=https://www.python.org/downloads/>hier</a> heruntergeladen werden, anschließend müssen Sie den Schritten folgen, die von Ihnen während der Installation verlangt werden.
@@ -41,3 +42,21 @@ ausgeführt werden.  Hierdurch startet der Docker-Container und alle nötigen Be
 docker-compose down
 ```
 wieder beendet werden. Weitere Informationen über das Aufsetzen des gesamten Backends im Rahmen eines Roll-Outs können Sie im Wiki unter <a href=https://github.com/maxluetkemeyer/blood-donation-app/wiki/Rollout-als-Organisation>Rollout-als-Organisation</a> finden.
+
+## 4. Starten der User-API
+Um die User API einzeln zu starten, müssen Sie manuell alle Schritte ausführen, um das Django-Projekt zu starten. Hierzu öffnen Sie einen terminal innerhalb des Ordners userApi und führen den Befehl
+```
+pip install -r requirements.txt
+```
+aus, dieser Befehl installiert alle für diese API nötigen Packages und berücksichtigt hierbei zusätzlich auch die Versionen. Nun führen Sie die Befehle
+```
+python manage.py makemigrations 
+```
+```
+python manage.py migrate 
+```
+und
+```
+python manage.py runserver
+```
+(in mac os und linux python3 anstatt python verwenden). Durch Strg+C, innerhalb der Konsole in der der Server gestartet wurde kann dieser wieder beendet werden.
