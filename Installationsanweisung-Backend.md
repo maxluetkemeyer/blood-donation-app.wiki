@@ -33,7 +33,7 @@ Aus Sicherheits- und Wartbarkeitsgründen wird die Container-Technologie Docker 
 
 ## 3. Starten des gesamten Backends
 Um nun das Backend als Ganzes, also beide APIs, sowohl die User-API als auch die Admin-API gleichzeitig, zu starten, müssen Sie zunächst den Branch docker-2 des Git Repositorys ausschecken. Um einen Docker Container zu starten, muss der Docker Engine auf dem PC oder Server laufen. Nun kann einfach im Projektordner ein Terminal geöffnet werden und der Befehl
-'''
+```
 docker-compose up -d
-'''
+```
 ausgeführt werden.  Hierdurch startet der Docker-Container und alle nötigen Befehle zum Starten der beiden Django-Projekte werden innerhalb, dieses Containers, ausgeführt. Anschließend können beide APIs über den Localhost genutzt und getestet werden. Das Backend kann nun mit dem Befehl docker-compose down wieder beendet werden. Für weitere Infos des Aufsetzens des gesamten Backends im Rahmen eines Roll-Outs können Sie im Wiki unter [Link] finden.
