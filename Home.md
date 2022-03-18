@@ -1,20 +1,5 @@
 # Willkommen im Wiki der Blutspende-App!
 
-//TODO: Reihenfolge der Inhalte anpassen, erst Installation, dann Anpassung, dann Handbücher, etc.
-//eventuell Sortieren in Backend und Frontend...
-
-//TODO: Als Text und nicht als Liste. nach dem Motto:
-
-```markdown
-## Anpassung | Erste Konfiguration App
-
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/App-Kofiguration">Hier</a> können sie...
-
-## Benutzeranleitung Admininterface
-
-...
-```
-
 ## Inhaltsverzeichnis
 
 - [Willkommen im Wiki der Blutspende-App!](#willkommen-im-wiki-der-blutspende-app)
