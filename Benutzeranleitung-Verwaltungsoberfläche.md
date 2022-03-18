@@ -37,7 +37,7 @@ Die Anfragen können über die Appbar oben erreicht werden unter dem Reiter "Anf
 //TODO: bild anpassen, lieber mit menu dazu
 
 <p align="center">
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Kalendar_screen.png" width="1000"/>
+<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Kalender_screen.png" width="1000"/>
 </p>
 
 Der Kalender kann auch über die Appbar oben erreicht werden unter dem Reiter "Kalender". Wenn dieser geöffnet wurde, kann hier die Termine des aktuellen Tages begutachtet werden und durch das Auswählen eines anderen Tages im Kalender oben rechts im Fenster auch jeder andere Tag. Zusätzlich können hier neue Termine ohne das Vorhandensein von Anfragen hinzugefügt und bereits gebuchte Termine bearbeitet werden.
