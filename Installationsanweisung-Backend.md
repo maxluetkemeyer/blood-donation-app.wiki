@@ -36,4 +36,8 @@ Um nun das Backend als Ganzes, also beide APIs, sowohl die User-API als auch die
 ```
 docker-compose up -d
 ```
-ausgeführt werden.  Hierdurch startet der Docker-Container und alle nötigen Befehle zum Starten der beiden Django-Projekte werden innerhalb, dieses Containers, ausgeführt. Anschließend können beide APIs über den Localhost genutzt und getestet werden. Das Backend kann nun mit dem Befehl docker-compose down wieder beendet werden. Für weitere Infos des Aufsetzens des gesamten Backends im Rahmen eines Roll-Outs können Sie im Wiki unter <a href=https://github.com/maxluetkemeyer/blood-donation-app/wiki/Rollout-als-Organisation>Rollout-als-Organisation</a> finden.
+ausgeführt werden.  Hierdurch startet der Docker-Container und alle nötigen Befehle zum Starten der beiden Django-Projekte werden innerhalb, dieses Containers, ausgeführt. Anschließend können beide APIs über den Localhost genutzt und getestet werden. Das Backend kann nun mit dem Befehl
+```
+docker-compose down
+```
+wieder beendet werden. Weitere Informationen über das Aufsetzen des gesamten Backends im Rahmen eines Roll-Outs können Sie im Wiki unter <a href=https://github.com/maxluetkemeyer/blood-donation-app/wiki/Rollout-als-Organisation>Rollout-als-Organisation</a> finden.
