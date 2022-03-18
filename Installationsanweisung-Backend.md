@@ -6,9 +6,9 @@ Im Gegensatz zur App und der Verwaltungsoberfläche bildet das Backend keine Ben
 
 Jede Aktion der App und Verwaltungsoberfläche, die Daten der Datenbank abruft oder verändert, muss mit dem Backend und somit der „API“ kommunizieren, dies geschieht über sogenannte Endpunkte.
 
-Da die Aktionen, die Endnutzer der App oder Mitarbeitende der Einrichtung ausführen, sich in ihren Rechten, in Bezug auf Zugriff auf die Datenbank, unterscheiden, existieren im Backend zwei „APIs“, eine für die App und eine für die Verwaltungsoberfläche. Somit werden  verschiedene Aktionen für verschiedene Rollen an Nutzern ermöglicht(z. B. sollte ein Blutspender nicht eine Terminanfrage annehmen können).
+Da die Aktionen, die Endnutzer/innen der App oder Mitarbeitende der Einrichtung ausführen, sich in ihren Rechten, in Bezug auf Zugriff auf die Datenbank, unterscheiden, existieren im Backend zwei „APIs“, eine für die App und eine für die Verwaltungsoberfläche. Somit werden verschiedene Aktionen für verschiedene Rollen an Nutzern/innen ermöglicht(z. B. sollte ein/e Blutspender/in nicht eine Terminanfrage annehmen können).
 
-Damit die Verwaltungsoberfläche durchgehend aktualisiert wird und Terminanfragen von Blutspendern in Echtzeit angezeigt werden basieren die Endpunkte der sogenannten „Admin-API“ (API für die Verwaltungsoberfläche) nicht auf dem HTTPS-Protokoll sondern auf dem WebSocket-Protokoll. Dieses Protokoll ermöglicht eine bidirektionale Verbindung, somit kann das Backend automatisch die Verwaltungsoberfläche aktualisieren, ohne zuvor einen Request von dieser erhalten haben zu müssen, wie es sonst über HTTPS nötig ist.
+Damit die Verwaltungsoberfläche durchgehend aktualisiert wird und Terminanfragen von Blutspendern/innen in Echtzeit angezeigt werden basieren die Endpunkte der sogenannten „Admin-API“ (API für die Verwaltungsoberfläche) nicht auf dem HTTPS-Protokoll sondern auf dem WebSocket-Protokoll. Dieses Protokoll ermöglicht eine bidirektionale Verbindung, somit kann das Backend automatisch die Verwaltungsoberfläche aktualisieren, ohne zuvor einen Request von dieser erhalten haben zu müssen, wie es sonst über HTTPS nötig ist.
 
 Eine Übersicht über alle Endpunkte des Backends kann im Wiki in der <a href=https://github.com/maxluetkemeyer/blood-donation-app/wiki/Backend-API-Dokumentation>Backend API Dokumentation</a> gefunden werden.</br>
 Im Folgenden können Sie nun nachlesen, wie Sie das Backend auf ihrem System installieren und aufsetzen können. Nachdem Sie alle hier aufgeführten Schritte in der angegebenen Reihenfolge ausgeführt haben, können Sie das Backend auf ihrem Rechner lokal bearbeiten und nach Belieben verändern.
@@ -29,7 +29,7 @@ Da das Backend mit dem Framework Django erstellt wurde und somit in der Programm
 
 ## 2. Installation von Docker
 
-Aus Sicherheits- und Wartbarkeitsgründen wird die Container-Technologie Docker genutzt. Ein Container ermöglicht es den Zugriff, von Applikationen, mit all ihren Abhängigkeiten und Codes, auf Ressourcen zu verwalten. Dies geschieht auf Ebene des Betriebssystems, daher ist es noch effizienter als die Verwendung von virtuellen Maschinen. Um Docker zu verwenden, müssen Sie es zunächst installieren, dafür müssen Sie auf<a href=https://docs.docker.com/engine/> dieser Website </a> die passende Version von Docker für Ihr Betriebssystem herunterladen. Wenn Sie Docker unter Linux nutzen, müssen Sie zusätzlich zum Docker Engine auch Docker Compose installieren, Windows- und Mac-Nutzer benötigen nur Docker Desktop und haben bereits alles Notwendige installiert. Die für die Installation von Docker Compose notwendige Datei können Sie ebenfalls auf<a href=https://docs.docker.com/engine/> dieser Website </a>finden.
+Aus Sicherheits- und Wartbarkeitsgründen wird die Container-Technologie Docker genutzt. Ein Container ermöglicht es den Zugriff, von Applikationen, mit all ihren Abhängigkeiten und Codes, auf Ressourcen zu verwalten. Dies geschieht auf Ebene des Betriebssystems, daher ist es noch effizienter als die Verwendung von virtuellen Maschinen. Um Docker zu verwenden, müssen Sie es zunächst installieren, dafür müssen Sie auf <a href=https://docs.docker.com/engine/>dieser Website</a> die passende Version von Docker für Ihr Betriebssystem herunterladen. Wenn Sie Docker unter Linux nutzen, müssen Sie zusätzlich zum Docker Engine auch Docker Compose installieren, Windows- und Mac-Nutzer benötigen nur Docker Desktop und haben bereits alles Notwendige installiert. Die für die Installation von Docker Compose notwendige Datei können Sie ebenfalls auf <a href=https://docs.docker.com/engine/>dieser Website</a> finden.
 
 ## 3. Starten des gesamten Backends
 Um nun das Backend als Ganzes, also beide APIs, sowohl die User-API als auch die Admin-API gleichzeitig, zu starten, müssen Sie zunächst den Branch docker-2 des Git Repositorys ausschecken. Um einen Docker Container zu starten, muss der Docker Engine auf dem PC oder Server laufen. Nun kann einfach im Projektordner ein Terminal geöffnet werden und der Befehl
@@ -43,7 +43,7 @@ docker-compose down
 wieder beendet werden. Weitere Informationen über das Aufsetzen des gesamten Backends im Rahmen eines Roll-Outs können Sie im Wiki unter <a href=https://github.com/maxluetkemeyer/blood-donation-app/wiki/Rollout-als-Organisation>Rollout-als-Organisation</a> finden.
 
 ## 4. Starten der User-API
-Um die User API einzeln zu starten, müssen Sie manuell alle Schritte ausführen, um das Django-Projekt zu starten. Hierzu öffnen Sie einen terminal innerhalb des Ordners userApi und führen den Befehl
+Um die User API einzeln zu starten, müssen Sie manuell alle Schritte ausführen, um das Django-Projekt zu starten. Hierzu öffnen Sie einen Terminal innerhalb des Ordners userApi und führen den Befehl
 ```
 pip install -r requirements.txt
 ```
@@ -58,7 +58,7 @@ und
 ```
 python manage.py runserver
 ```
-(in mac os und linux python3 anstatt python verwenden). Durch Strg+C, innerhalb der Konsole in der der Server gestartet wurde kann dieser wieder beendet werden.
+aus (in mac os und linux python3 anstatt python verwenden). Durch Strg+C, innerhalb der Konsole in der der Server gestartet wurde kann dieser wieder beendet werden.
 
 ## 5. Starten der Admin-API
 Um die Admin API zu starten, muss ein Terminal innerhalb des Ordners adminAPI geöffnet werden, nun muss der Befehl
