@@ -1,6 +1,8 @@
 # Rollout als Organisation
 ___
 
+//TODO: Links zu installationsanweisungen
+
 ## 1. Grundsätzliches
 
 Bitte beachten sie: Diese Softwareanwendungen wurden durch Studierende entwickelt und es wird keine Haftung übernommen. Ob und wie die Software verwendet werden kann, ist in der Lizenz festgehalten. Da auch andere OpenSource Quellen verwendet werden, müssen außerdem diese jeweiligen Lizenzen beachtet werden.
