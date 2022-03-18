@@ -9,11 +9,11 @@ Im Folgenden wird die Installation der Verwaltungsoberfläche erklärt, führen 
 
 - [Installationsanweisung Verwaltungsoberfläche](#installationsanweisung-verwaltungsoberfläche)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-  - [1. Den Quell-Code über Git herunterladen:](#1-den-quell-code-über-git-herunterladen)
-  - [2. Flutter installieren:](#2-flutter-installieren)
-  - [3. Die passende IDE:](#3-die-passende-ide)
-  - [4. Letzte Vorbereitungen:](#4-letzte-vorbereitungen)
-  - [5. Starten der App:](#5-starten-der-app)
+  - [1. Den Quell-Code über Git herunterladen](#1-den-quell-code-über-git-herunterladen)
+  - [2. Flutter installieren](#2-flutter-installieren)
+  - [3. Die passende IDE](#3-die-passende-ide)
+  - [4. Letzte Vorbereitungen](#4-letzte-vorbereitungen)
+  - [5. Starten der App](#5-starten-der-app)
 
 
 ## 1. Den Quell-Code über Git herunterladen:
