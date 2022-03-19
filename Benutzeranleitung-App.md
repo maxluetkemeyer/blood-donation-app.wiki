@@ -26,6 +26,10 @@ Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein 
 
 ## App finden und installieren
 
+
+TODO: DIE APP WIRD NICHT IM APPSTORE HERUNTERGELADEN!!! WIR HABEN DA EINEN INSTALLATIONSGUIDE, DER SOLLTE VERLINKT WERDEN!
+
+
 Um die App verwenden zu können müssen Sie diese zunächst auf ihrem Smartphone installieren. Hierzu wechseln Sie in den für ihr Handy vorgesehenen App-Store (abhängig davon, ob das Betriebssystem iOS oder Android ist; vgl. Logos) und suchen nach der Blutspender-App. 
 <p align="center">
     <img src="https://i.computer-bild.de/imgs/9/2/0/6/8/9/5/Google-Play-Store-1024x576-9ce09826a7d684a4.jpg" width="180"/>
