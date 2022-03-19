@@ -1,10 +1,6 @@
-
-
-
-
 # Benutzeranleitung App
 
-Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein Smartphone bekommt. Darüber hinaus werden die vorhanden Funktionen der App vorgestellt und erklärt. Es soll im Anschluss des Abschnittes klar sein, welche Funktionen die App bietet und welchen Verwendungszweck sie haben. Damit jedoch die App benutzbar ist, müssen zunächst die App, das Admin-Interface und das Backend installiert werden. Dafür gibt es das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-App(GitHub)">Installationsanweisung App</a>, das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che(GitHub)">Installationsanweisung Verwaltungsoberfläche</a> und zuletzt das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Backend">Installationsanweisung Backend</a>. 
+Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein Smartphone bekommt. Darüber hinaus werden die vorhandenen Funktionen der App vorgestellt und erklärt. Es soll im Anschluss des Abschnittes klar sein, welche Funktionen die App bietet und welchen Verwendungszweck sie haben. Damit jedoch die App benutzbar ist, müssen zunächst die App, das Admin-Interface und das Backend installiert werden. Dafür gibt es das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-App(GitHub)">Installationsanweisung App</a>, das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che(GitHub)">Installationsanweisung Verwaltungsoberfläche</a> und zuletzt das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Backend">Installationsanweisung Backend</a>. 
 
 ## Inhaltsverzeichnis
 
@@ -30,13 +26,13 @@ Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein 
 TODO: DIE APP WIRD NICHT IM APPSTORE HERUNTERGELADEN!!! WIR HABEN DA EINEN INSTALLATIONSGUIDE, DER SOLLTE VERLINKT WERDEN!
 
 
-Um die App verwenden zu können müssen Sie diese zunächst auf ihrem Smartphone installieren. Hierzu wechseln Sie in den für ihr Handy vorgesehenen App-Store (abhängig davon, ob das Betriebssystem iOS oder Android ist; vgl. Logos) und suchen nach der Blutspender-App. 
+Um die App verwenden zu können, müssen Sie diese zunächst auf ihrem Smartphone installieren. Hierzu wechseln Sie in den für ihr Handy vorgesehenen App-Store (abhängig davon, ob das Betriebssystem iOS oder Android ist; vgl. Logos) und suchen nach der Blutspender-App. 
 <p align="center">
     <img src="https://i.computer-bild.de/imgs/9/2/0/6/8/9/5/Google-Play-Store-1024x576-9ce09826a7d684a4.jpg" width="180"/>
     <img src="https://cdn-icons-png.flaticon.com/512/831/831276.png" width="100" height="100"/>
 </p>
 
-Wenn Sie mehr über die App erfahren wollen können Sie sich technische Details oder die Meinung anderer Benutzer:innen vorher durchlesen. Möchten Sie die App installieren, tippen Sie auf ***installieren*** und die App wird auf Ihr Smartphone runtergeladen. Sie müssen sich keine Sorgen bezüglich (versteckter) Kosten oder Ähnlichem machen, denn die App ist für Nutzer:innen vollständig kostenlos.
+Wenn Sie mehr über die App erfahren wollen, können Sie sich technische Details oder die Meinung anderer Benutzer:innen vorher durchlesen. Möchten Sie die App installieren, tippen Sie auf ***installieren*** und die App wird auf Ihr Smartphone heruntergeladen. Sie müssen sich keine Sorgen bezüglich (versteckter) Kosten oder Ähnlichem machen, denn die App ist für Nutzer:innen vollständig kostenlos.
 
 ## Allgemeine Hinweise zur App
 
@@ -49,7 +45,7 @@ Es wird empfohlen, die App immer auf dem neuesten Stand zu halten und Updates zu
 
 ### 1. Onboarding Screen
     
-Der <b>Onboarding Screen</b> dient in erster Linie dazu die Nutzer:innen zu begrüßen und sie über Neuigkeiten der jeweiligen Blutspendeeinrichtung zu informieren. Darüber hinaus kann er für einen zusätzlichen Wissenstransfer genutzt werden. Der <b>Onboarding Screen</b> erscheint beim ersten Start der App. 
+Der <b>Onboarding Screen</b> dient in erster Linie dazu, die Nutzer:innen zu begrüßen und sie über Neuigkeiten der jeweiligen Blutspendeeinrichtung zu informieren. Darüber hinaus kann er für einen zusätzlichen Wissenstransfer genutzt werden. Der <b>Onboarding Screen</b> erscheint beim ersten Start der App. 
 
 <p align="center">
 <table>
@@ -103,7 +99,7 @@ Durch die Navigationsanzeige können sich Nutzer:innen zum Startbildschirm, der 
 
 ### 4. Terminbuchung/Appointments
     
-Die Terminbuchung stellt die Hauptfunktionalität der App dar. Nach dem Start der Terminbuchung kann der Nutzer oder die Nutzerin ein für sich passendes Datum auswählen und sich die verfügbaren Termine an diesem Tag anzeigen lassen. Nach der Auswahl einer Uhrzeit werden den Nutzer:innen Fragen zu Ihrem aktuellen Gesundheitszustand gestellt, um die Spendetauglichkeit zu ermitteln. Sollte eine oder mehrere dieser Fragen inkorrekt beantwortet werden, wird die Terminbuchung wegen Spendeuntauglichkeit abgebrochen. Ist dies nicht der Fall, gelangt der Nutzer oder die Nutzerin zum letzten Schritt der Terminbuchung - den Personalien. Diese (Name und Geburtsdatum) müssen nun angegeben und anschließend zusammen mit dem ausgewählten Termin bestätigt werden. In einer kleinen Bestätigungsmeldung wird den Nutzer:innen nun der gebuchte Termin angezeigt.
+Die Terminbuchung stellt die Hauptfunktionalität der App dar. Nach dem Start der Terminbuchung kann der Nutzer oder die Nutzerin ein für sich passendes Datum auswählen und sich die verfügbaren Termine an diesem Tag anzeigen lassen. Nach der Auswahl einer Uhrzeit werden den Nutzer:innen Fragen zu Ihrem aktuellen Gesundheitszustand gestellt, um die Spendetauglichkeit zu ermitteln. Sollte eine oder mehrere dieser Fragen inkorrekt beantwortet werden, wird die Terminbuchung wegen Spendeuntauglichkeit abgebrochen. Ist dies nicht der Fall, gelangt der Nutzer oder die Nutzerin zum letzten Schritt der Terminbuchung - den Personalien. Diese (Name und Geburtsdatum) müssen nun angegeben und anschließend zusammen mit dem ausgewählten Termin bestätigt werden. In einer kleinen Bestätigungsmeldung wird den Nutzer:innen dann der gebuchte Termin angezeigt.
 
 <p align="center">
 <table>
@@ -167,7 +163,7 @@ Das FAQ (Frequently Asked Questions) ist eine Sammlung häufig gestellter Fragen
     
 #### 7.1. Ihre Daten/Your Data
 
-Dieser Abschnitt dient der Bearbeitung der persönlichen Daten. Die angegebenen Daten (Vorname, Nachname, Geburtsdatum) werden lediglich lokal auf dem Smartphone der Nutzer gespeichert und werden dafür genutzt die gebuchten Blutspendetermine den jeweiligen Spender:innen zu zuordnen. Bei einer wiederholten Terminbuchung werden diese Angaben automatisch für die Nutzer übernommen. Sollen die angegebenen Daten verändert werden, ist dies über einen Klick auf das jeweilige Feld möglich. 
+Dieser Abschnitt dient der Bearbeitung der persönlichen Daten. Die angegebenen Daten (Vorname, Nachname, Geburtsdatum) werden lediglich lokal auf dem Smartphone der Nutzer gespeichert und werden dafür genutzt, die gebuchten Blutspendetermine den jeweiligen Spender:innen zuzuordnen. Bei einer wiederholten Terminbuchung werden diese Angaben automatisch für die Nutzer übernommen. Sollen die angegebenen Daten verändert werden, ist dies über einen Klick auf das jeweilige Feld möglich. 
 
 <p align="center">
 <table>
@@ -181,7 +177,7 @@ Dieser Abschnitt dient der Bearbeitung der persönlichen Daten. Die angegebenen 
 
 #### 7.2. Impressum/Imprint
 
-Das Impressum ist in erster Linie eine Kennzeichnung der Verantworlichen/Herausgeber und dient dem Verbraucherschutz. Die Nutzer:innen haben durch die Angaben im Impressum die Möglichkeit, die angebotenen Dienste auf Seriösität zu prüfen, bevor sie diese in Anspruch nehmen.
+Das Impressum ist in erster Linie eine Kennzeichnung der Verantworlichen/Herausgeber und dient dem Verbraucherschutz. Die Nutzer:innen haben durch die Angaben im Impressum die Möglichkeit, die angebotenen Dienste auf Seriosität zu prüfen, bevor sie diese in Anspruch nehmen.
 
 <p align="center">
 <table>
