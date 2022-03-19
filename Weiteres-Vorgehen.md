@@ -1,3 +1,0 @@
-//TODO: Aufbau zu weiterem Vorgehen...
-
-//Dinge, die noch nicht funktionieren und von der Open Source Community adaptiert werden sollten
