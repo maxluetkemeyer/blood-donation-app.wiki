@@ -71,8 +71,6 @@ Um einen möglichst schlüssigen Überblick über das gesamte Projekt zu erhalte
 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Allgemein">Modelle:</a> Ein Einblick in die Prozesse und Hintergrundstrukturen der Software.
 
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Weiteres-Vorgehen">Weiteres Vorgehen:</a> Sollten Sie interessiert sein an der Zukunft des Projektes oder Anregungen zur weiteren Entwicklung suchen, finden Sie genau das hier.
-
 ### 2.2. Frontend
 
 #### 2.2.1. App
