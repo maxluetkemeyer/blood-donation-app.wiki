@@ -23,7 +23,7 @@ Flutter ist ein kostenloses Open-Source UI-Toolkit zur Erstellung von Apps von G
 
 ### 1.2. Warum Flutter
 
-Der größte Vorteil von Flutter ist die deutlich vereinfachte Multiplattformentwicklung. Flutter erlaubt es auf einer einzigen Codebasis alle relevanten Plattformen wie iOS, Android und Web abzudecken. Die mitgebrachte UI-Bibliothek stellt außerdem viele anpassbare Funktionalitäten bereit, was weiterhin zur Reduzierung des Codeaufwands beiträgt. Zur selben Zeit kann dadurch ein sogenanntes "Brand Design", oder genauer ein auf allen Plattformen gleiches Design beibehalten werden, was auch für dieses Projekt gewünscht war. 
+Der größte Vorteil von Flutter ist die deutlich vereinfachte Multiplattform-Entwicklung. Flutter erlaubt es auf einer einzigen Codebasis alle relevanten Plattformen wie iOS, Android und Web abzudecken. Die mitgebrachte UI-Bibliothek stellt außerdem viele anpassbare Funktionalitäten bereit, was weiterhin zur Reduzierung des Codeaufwands beiträgt. Zur selben Zeit kann dadurch ein sogenanntes "Brand Design", oder genauer ein auf allen Plattformen gleiches Design beibehalten werden, was auch für dieses Projekt gewünscht war. 
 Darüber hinaus ist Flutter leicht erlernbar, insbesondere für Programmierer aus anderen bekannten Programmiersprachen wie Java, Python oder C# stellt die Umstellung auf Dart aufgrund der Ähnlichkeit keine Herausforderung dar. Zusätzlich hat Flutter eine sehr ausführliche [Dokumentation](https://docs.flutter.dev/) und eine große Community, die bei Problemen aushelfen kann.
 ## 2. Backend
 
@@ -49,4 +49,4 @@ Docker bietet eine Umgebung, in der mehrere Dateien in einem Container zusammeng
 
 ### 3.2. Warum Docker
 
-Wir haben uns dazu entschieden, unser Backend und unsere Datenbank in einem Container zusammenzufassen. Auf diese Weise haben wir eine isolierte Umgebung, in der innerhalb des Backend mit den Datenbanken interagieren kann. Durch die Containerisierung wird ebenfalls die Entwicklung erleichtert, da es weniger Umgebungsbrüche gibt. Zusätzlich kann unsere Netzwerkarchitektur auf diese Weise einfach bereitgestellt werden und mögliche Nutzer müssen nur den Container installieren.
+Wir haben uns dazu entschieden, unser Backend und unsere Datenbank in einem Container zusammenzufassen. Auf diese Weise haben wir eine isolierte Umgebung, in der innerhalb des Backendes mit den Datenbanken interagieren kann. Durch die Containerisierung wird ebenfalls die Entwicklung erleichtert, da es weniger Umgebungsbrüche gibt. Zusätzlich kann unsere Netzwerkarchitektur auf diese Weise einfach bereitgestellt werden und mögliche Nutzer müssen nur den Container installieren.
