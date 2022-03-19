@@ -15,7 +15,6 @@
   - <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Frontend">Frontend-modelle</a>
   - <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Backend">Backend-modelle</a>
 - <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Rollout-als-Organisation">Rollout-als-Organisation</a>
-- <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Weiteres-Vorgehen">Weiteres Vorgehen</a>
 
 
 ## Weitere Links
