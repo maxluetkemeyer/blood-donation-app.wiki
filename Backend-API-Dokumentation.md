@@ -976,4 +976,4 @@ URL für den Websocket: `/websocket`
 
 ---
 
-* Termine löschen cronjob
+Termine, die länger als zwei Wochen zurück liegen, werden jeden Tag um 0.00Uhr gelöscht. Hierzu wird das Package <a href=https://pypi.org/project/django-crontab/>django-crontab</a> genutzt. Die Funktion cron_job() in der Datei cron in der adminApi wird durch diese Package geschedult und filtert und löscht alle Termine, die der Bedingung (Startdatum älter als vierzehn Tage)entsprechen. <b>Wichtig: Django-crontabs funktioniert nicht unter Windows.</b>
