@@ -42,9 +42,9 @@ Mit dem ersten Prototypen der Blutspende-App und dem [Abschlusspitch](https://yo
 In den folgenden sechs Monaten haben wir die [App](#221-app), ihre Funktionen und ihr Design überarbeitet. 
 
 Um Inhalte der App bearbeiten und Termine erstellen zu können, wurde zusätzlich eine [Verwaltungsoberfläche](#222-verwaltungsoberfläche) programmiert.
-In der Verwaltungsoberfläche finden Sie ein Dashboard, einen Kalender, alle  Terminanfragen, einen Planer und Bearbeitungsfunktionen für die FAQs und die Spendetauglichkeitsfragen.  
+In der Verwaltungsoberfläche finden Sie ein Dashboard, einen Kalender, alle Terminanfragen, einen Planer und Bearbeitungsfunktionen für die FAQs und die Spendetauglichkeitsfragen.  
 
-//TODO: Links zu https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-Verwaltungsoberfl%C3%A4che wenn fertig
+Mehr Informationen können in der [Dokumentation der Verwaltungsoberfläche](https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-Verwaltungsoberfl%C3%A4che) gefunden werden.
 
 Das [Backend](#23-backend) beinhaltet Funktionen zur Datenverarbeitung und -speicherung und stellt die Schnittstelle zum Datenbank-Server/Dateizugriffssystem dar. Damit die Blutspende-App und die Verwaltungsoberfläche uneingeschränkt funktionieren, ist die korrekte Einrichtung des Backends essenziell.
 
