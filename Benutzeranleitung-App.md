@@ -23,23 +23,16 @@ Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein 
       - [7.1. Ihre Daten/Your Data](#71-ihre-datenyour-data)
       - [7.2. Impressum/Imprint](#72-impressumimprint)
 
-/////ÜBERARBEITEN
-/
-/
+
 ## App finden und installieren
 
-Damit Sie die App benutzen können, müssen sie zunächst auf Ihrem Smartphone installieren. Dafür gehen Sie in den für Ihr Smartphone vorgesehenen App Store (**Android** Geräte, bspw. Samsung, Huawei o.ä. wechseln in den **Google Play Store**, Geräte von Apple, bspw. iPhone, iPad mit iOS wechseln in den **App Store**).
-
+Um die App verwenden zu können müssen Sie diese zunächst auf ihrem Smartphone installieren. Hierzu wechseln Sie in den für ihr Handy vorgesehenen App-Store (abhängig davon, ob das Betriebssystem iOS oder Android ist; vgl. Logos) und suchen nach der Blutspender-App. 
 <p align="center">
     <img src="https://i.computer-bild.de/imgs/9/2/0/6/8/9/5/Google-Play-Store-1024x576-9ce09826a7d684a4.jpg" width="180"/>
     <img src="https://cdn-icons-png.flaticon.com/512/831/831276.png" width="100" height="100"/>
 </p>
 
-Suchen Sie nach **_"Name der App einfügen"_** mit dem Symbol <img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/assets/images/logo_square.png" width="50" height="50"/>. Klicken Sie anschließend auf **_installieren_**. Die App ist für Sie **_kostenfrei_**!
-/
-/
-////Überarbeiten
-
+Wenn Sie mehr über die App erfahren wollen können Sie sich technische Details oder die Meinung anderer Benutzer:innen vorher durchlesen. Möchten Sie die App installieren, tippen Sie auf ***installieren*** und die App wird auf Ihr Smartphone runtergeladen. Sie müssen sich keine Sorgen bezüglich (versteckter) Kosten oder Ähnlichem machen, denn die App ist für Nutzer:innen vollständig kostenlos.
 
 ## Allgemeine Hinweise zur App
 
