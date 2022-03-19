@@ -1,10 +1,4 @@
-//TODO: Welche Frameworks verwendet
-
-//TODO: Warum wir die verwendet haben
-
-# genutzte Frameworks
-
----
+# Frameworks
 
 ## Inhaltsverzeichnis
 
@@ -21,13 +15,11 @@
 
 ## 1. Frontend
 
-//TODO: hier mehr text
-
-Für die Erstellung der Verwaltungsoberfläche und der App wurde durch das Framework Flutter eingesetzt.
+Für die Erstellung der Verwaltungsoberfläche und der App wurde durch das Framework Flutter eingesetzt. Was Flutter ist und wieso wir uns für dieses Frontend-Framework entschieden haben, wird im Folgenden erklärt.
 
 ### 1.1 Flutter
 
-Flutter ist ein kostenloses Open-Source UI-Toolkit zur Erstellung von Apps von Google, dass auf der Programmiersprache Dart basiert. Das Toolkit besteht einerseits aus einer SDK (Software Development Kit), das mehrere Hilfsmittel zur Entwicklung von Apps anbietet und andererseits aus einem Framework bzw. einer UI-Bibliothek, die auf UI-Elementen (Widgets) basiert. 
+Flutter ist ein kostenloses Open-Source UI-Toolkit zur Erstellung von Apps von Google, das auf der Programmiersprache Dart basiert. Das Toolkit besteht einerseits aus einer SDK (Software Development Kit), das mehrere Hilfsmittel zur Entwicklung von Apps anbietet und andererseits aus einem Framework bzw. einer UI-Bibliothek, die auf UI-Elementen (Widgets) basiert. 
 
 ### 1.2. Warum Flutter
 
@@ -35,13 +27,11 @@ Der größte Vorteil von Flutter ist die deutlich vereinfachte Multiplattforment
 Darüber hinaus ist Flutter leicht erlernbar, insbesondere für Programmierer aus anderen bekannten Programmiersprachen wie Java, Python oder C# stellt die Umstellung auf Dart aufgrund der Ähnlichkeit keine Herausforderung dar. Zusätzlich hat Flutter eine sehr ausführliche [Dokumentation](https://docs.flutter.dev/) und eine große Community, die bei Problemen aushelfen kann.
 ## 2. Backend
 
-//TODO: hier mehr text
-
-Das Backend wurde auf Basis des Frameworks Django geschrieben.
+Das Backend wurde auf Basis des Frameworks Django geschrieben. Was das Backend-Framework Django ist und wieso wir uns für Django entschieden haben, wird im Folgenden erklärt.
 
 ### 2.1. Django
 
-Django ist ein kostenloses Open-Source Webframework, basierend auf der Programmiersprache Python. Das Webframework ist von erfahrenden Entwickler erstellt worden und derart konzipiert die schwierigsten Disziplinen der Webentwicklung zu übernehmen, sodass der Fokus auf das Programmieren der tatsächlichen App liegen kann.
+Django ist ein kostenloses Open-Source Web-Framework, basierend auf der Programmiersprache Python. Das Web-Framework ist von erfahrenden Entwickler erstellt worden und derart konzipiert, die schwierigsten Disziplinen der Webentwicklung zu übernehmen, sodass der Fokus auf das Programmieren der tatsächlichen App liegen kann.
 
 ### 2.2. Warum Django
 
@@ -51,9 +41,7 @@ Zuletzt gilt zu sagen, dass sich Django über lange Zeit von vielen Entwicklern 
 
 ## 3. Netzwerkarchitektur
 
-//TODO: hier mehr Text+Netwerkarchitektur Bild
-
-Unsere Netzwerkarchitektur wird durch einen Docker Container bereitgestellt.
+Unsere Netzwerkarchitektur wird durch einen Docker Container bereitgestellt. Was Docker ist und wieso wir uns für die Containerlösung mit Docker entschieden haben, wird im Folgenden erklärt.
 
 ### 3.1. Docker
 
@@ -61,4 +49,4 @@ Docker bietet eine Umgebung, in der mehrere Dateien in einem Container zusammeng
 
 ### 3.2. Warum Docker
 
-Wir haben uns dazu entschieden, unser Backend und unsere Datenbank in einem Container zusammenzufassen. Auf diese Weise haben wir eine isolierte Umgebung, in der innerhalb das Backend mit den Datenbanken interagieren kann. Durch die Containerisierung wird ebenfalls die Entwicklung erleichtert, da es weniger Umgebungsbrüche gibt. Zusätzlich kann unsere Netzwerkarchitektur auf diese Weise einfach bereitgestellt werden und mögliche Nutzer müssen nur den Container installieren.
+Wir haben uns dazu entschieden, unser Backend und unsere Datenbank in einem Container zusammenzufassen. Auf diese Weise haben wir eine isolierte Umgebung, in der innerhalb des Backend mit den Datenbanken interagieren kann. Durch die Containerisierung wird ebenfalls die Entwicklung erleichtert, da es weniger Umgebungsbrüche gibt. Zusätzlich kann unsere Netzwerkarchitektur auf diese Weise einfach bereitgestellt werden und mögliche Nutzer müssen nur den Container installieren.
