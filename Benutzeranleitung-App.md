@@ -72,7 +72,7 @@ Der <b>Onboarding Screen</b> dient in erster Linie dazu die Nutzer:innen zu begr
 
 ### 2. Homescreen (Start Button)
     
-Der Homescreen ist der Startbildschirm der App und wird den Nutzer:innen nach dem Beenden des Onboardings angezeigt. Vom Homescreen aus können sich die Nutzer:innen durch den Button "XXXXXXXXX" zur Terminbuchung führen lassen.
+Der Homescreen ist der Startbildschirm der App und wird den Nutzer:innen nach dem Beenden des Onboardings angezeigt. Vom Homescreen aus können sich die Nutzer:innen durch den Button "Termin finden" zur Terminbuchung führen lassen.
 
 <p align="center">
 <table>
