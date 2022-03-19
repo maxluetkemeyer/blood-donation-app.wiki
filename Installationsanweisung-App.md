@@ -1,7 +1,5 @@
  # Installationsanweisung App
 
- ---
-
 Im Folgenden wird die Installation der App erklärt, führen Sie die aufgeführten Schritte in der hier angegebenen Reihenfolge durch, anschließend können Sie auf ihrem Rechner lokal eine Testversion der App ausführen und den Quellcode nach Ihrem Belieben einsehen und verändern. Eine Anleitung zur Benutzung der App können Sie im Wiki in der 
 <a href=https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-App>Benutzeranleitung App</a> finden.
 
