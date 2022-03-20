@@ -81,6 +81,8 @@ Ein Einblick in die Funktionalitäten des Frontends der App:
 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-App">Installationsanweisung-App:</a> Der beste Weg um den Quellcode der App zu installieren. Dieser Schritt wird benötigt, bevor Anpassungen durchgeführt werden können.
 
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Arichitektur-der-App">App-Architektur:</a> Hier werden die einzelnen Teile der App auf Entwickler:innen Ebene erläutert.
+
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/App-Konfiguration">App-Konfiguration:</a> Hier werden die einzelnen Anpassungsmöglichkeiten der App genau erläutert. Dies erleichtert die Anpassung der App an die persönlichen Designvorstellungen.
 
 #### 2.2.2. Verwaltungsoberfläche
