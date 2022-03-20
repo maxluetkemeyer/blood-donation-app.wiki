@@ -1,10 +1,6 @@
-//TODO: Bilder Formattieren
-
-
-
 # Benutzeranleitung App
 
-Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein Smartphone bekommt. Darüber hinaus werden die vorhanden Funktionen der App vorgestellt und erklärt. Es soll im Anschluss des Abschnittes klar werden, welche Funktionen die App bietet und welchen Verwendungszweck sie haben.
+Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein Smartphone bekommt. Darüber hinaus werden die vorhandenen Funktionen der App vorgestellt und erklärt. Es soll im Anschluss des Abschnittes klar sein, welche Funktionen die App bietet und welchen Verwendungszweck sie haben. Damit jedoch die App benutzbar ist, müssen zunächst die App, das Admin-Interface und das Backend installiert werden. Dafür gibt es das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-App(GitHub)">Installationsanweisung App</a>, das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che(GitHub)">Installationsanweisung Verwaltungsoberfläche</a> und zuletzt das <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Backend">Installationsanweisung Backend</a>. 
 
 ## Inhaltsverzeichnis
 
@@ -23,16 +19,11 @@ Dieser Abschnitt soll darüber informieren, wie man die Blutspende-App auf sein 
       - [7.1. Ihre Daten/Your Data](#71-ihre-datenyour-data)
       - [7.2. Impressum/Imprint](#72-impressumimprint)
 
+
 ## App finden und installieren
 
-Damit Sie die App benutzen können, müssen sie zunächst auf Ihrem Smartphone installieren. Dafür gehen Sie in den für Ihr Smartphone vorgesehenen App Store (**Android** Geräte, bspw. Samsung, Huawei o.ä. wechseln in den **Google Play Store**, Geräte von Apple, bspw. iPhone, iPad mit iOS wechseln in den **App Store**).
 
-<p align="center">
-    <img src="https://i.computer-bild.de/imgs/9/2/0/6/8/9/5/Google-Play-Store-1024x576-9ce09826a7d684a4.jpg" width="180"/>
-    <img src="https://cdn-icons-png.flaticon.com/512/831/831276.png" width="100" height="100"/>
-</p>
-
-Suchen Sie nach **_"Name der App einfügen"_** mit dem Symbol <img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/assets/images/logo_square.png" width="50" height="50"/>. Klicken Sie anschließend auf **_installieren_**. Die App ist für Sie **_kostenfrei_**!
+Unter folgendem Link [Installationsanleitung App](https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-App) finden Sie eine Anleitung für die Installation einer lokalen Testversion der App. Führen Sie die aufgeführten Schritte in der dort angegebenen Reihenfolge durch. Der Quellcode kann nach Ihrem Belieben eingesehen und verändert werden.
 
 ## Allgemeine Hinweise zur App
 
@@ -45,7 +36,7 @@ Es wird empfohlen, die App immer auf dem neuesten Stand zu halten und Updates zu
 
 ### 1. Onboarding Screen
     
-Der <b>Onboarding Screen</b> dient in erster Linie dazu die Nutzer:innen zu begrüßen und sie über Neuigkeiten der jeweiligen Blutspendeeinrichtung zu informieren. Darüber hinaus kann er für einen zusätzlichen Wissenstransfer genutzt werden. Der <b>Onboarding Screen</b> erscheint beim ersten Start der App. 
+Der <b>Onboarding Screen</b> dient in erster Linie dazu, die Nutzer:innen zu begrüßen und sie über Neuigkeiten der jeweiligen Blutspendeeinrichtung zu informieren. Darüber hinaus kann er für einen zusätzlichen Wissenstransfer genutzt werden. Der <b>Onboarding Screen</b> erscheint beim ersten Start der App. 
 
 <p align="center">
 <table>
@@ -68,7 +59,7 @@ Der <b>Onboarding Screen</b> dient in erster Linie dazu die Nutzer:innen zu begr
 
 ### 2. Homescreen (Start Button)
     
-Der Homescreen ist der Startbildschirm der App und wird den Nutzer:innen nach dem Beenden des Onboardings angezeigt. Vom Homescreen aus können sich die Nutzer:innen durch den Button "XXXXXXXXX" zur Terminbuchung führen lassen.
+Der Homescreen ist der Startbildschirm der App und wird den Nutzer:innen nach dem Beenden des Onboardings angezeigt. Vom Homescreen aus können sich die Nutzer:innen durch den Button "Termin finden" zur Terminbuchung führen lassen.
 
 <p align="center">
 <table>
@@ -99,7 +90,7 @@ Durch die Navigationsanzeige können sich Nutzer:innen zum Startbildschirm, der 
 
 ### 4. Terminbuchung/Appointments
     
-Die Terminbuchung stellt die Hauptfunktionalität der App dar. Nach dem Start der Terminbuchung kann der Nutzer oder die Nutzerin ein für sich passendes Datum auswählen und sich die verfügbaren Termine an diesem Tag anzeigen lassen. Nach der Auswahl einer Uhrzeit werden den Nutzer:innen Fragen zu Ihrem aktuellen Gesundheitszustand gestellt, um die Spendetauglichkeit zu ermitteln. Sollte eine oder mehrere dieser Fragen inkorrekt beantwortet werden, wird die Terminbuchung wegen Spendeuntauglichkeit abgebrochen. Ist dies nicht der Fall, gelangt der Nutzer oder die Nutzerin zum letzten Schritt der Terminbuchung - den Personalien. Diese (Name und Geburtsdatum) müssen nun angegeben und anschließend zusammen mit dem ausgewählten Termin bestätigt werden. In einer kleinen Bestätigungsmeldung wird den Nutzer:innen nun der gebuchte Termin angezeigt.
+Die Terminbuchung stellt die Hauptfunktionalität der App dar. Nach dem Start der Terminbuchung kann der Nutzer oder die Nutzerin ein für sich passendes Datum auswählen und sich die verfügbaren Termine an diesem Tag anzeigen lassen. Nach der Auswahl einer Uhrzeit werden den Nutzer:innen Fragen zu Ihrem aktuellen Gesundheitszustand gestellt, um die Spendetauglichkeit zu ermitteln. Sollte eine oder mehrere dieser Fragen inkorrekt beantwortet werden, wird die Terminbuchung wegen Spendeuntauglichkeit abgebrochen. Ist dies nicht der Fall, gelangt der Nutzer oder die Nutzerin zum letzten Schritt der Terminbuchung - den Personalien. Diese (Name und Geburtsdatum) müssen nun angegeben und anschließend zusammen mit dem ausgewählten Termin bestätigt werden. In einer kleinen Bestätigungsmeldung wird den Nutzer:innen dann der gebuchte Termin angezeigt.
 
 <p align="center">
 <table>
@@ -163,7 +154,7 @@ Das FAQ (Frequently Asked Questions) ist eine Sammlung häufig gestellter Fragen
     
 #### 7.1. Ihre Daten/Your Data
 
-Dieser Abschnitt dient der Bearbeitung der persönlichen Daten. Die angegebenen Daten (Vorname, Nachname, Geburtsdatum) werden lediglich lokal auf dem Smartphone der Nutzer gespeichert und werden dafür genutzt die gebuchten Blutspendetermine den jeweiligen Spender:innen zu zuordnen. Bei einer wiederholten Terminbuchung werden diese Angaben automatisch für die Nutzer übernommen. Sollen die angegebenen Daten verändert werden, ist dies über einen Klick auf das jeweilige Feld möglich. 
+Dieser Abschnitt dient der Bearbeitung der persönlichen Daten. Die angegebenen Daten (Vorname, Nachname, Geburtsdatum) werden lediglich lokal auf dem Smartphone der Nutzer gespeichert und werden dafür genutzt, die gebuchten Blutspendetermine den jeweiligen Spender:innen zuzuordnen. Bei einer wiederholten Terminbuchung werden diese Angaben automatisch für die Nutzer übernommen. Sollen die angegebenen Daten verändert werden, ist dies über einen Klick auf das jeweilige Feld möglich. 
 
 <p align="center">
 <table>
@@ -177,7 +168,7 @@ Dieser Abschnitt dient der Bearbeitung der persönlichen Daten. Die angegebenen 
 
 #### 7.2. Impressum/Imprint
 
-Das Impressum ist in erster Linie eine Kennzeichnung der Verantworlichen/Herausgeber und dient dem Verbraucherschutz. Die Nutzer:innen haben durch die Angaben im Impressum die Möglichkeit, die angebotenen Dienste auf Seriösität zu prüfen, bevor sie diese in Anspruch nehmen.
+Das Impressum ist in erster Linie eine Kennzeichnung der Verantworlichen/Herausgeber und dient dem Verbraucherschutz. Die Nutzer:innen haben durch die Angaben im Impressum die Möglichkeit, die angebotenen Dienste auf Seriosität zu prüfen, bevor sie diese in Anspruch nehmen.
 
 <p align="center">
 <table>

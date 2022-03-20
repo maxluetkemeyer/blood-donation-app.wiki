@@ -1,6 +1,9 @@
 # 1. Endpunkte
 
-Dokumentation Endpunkte
+Auf dieser Seite sind alle Endpunkte des Backends dokumentiert. 
+
+ > Das Git Repository des Backends finden sie [hier](https://github.com/Deebronee/Blooddonation-backend)
+
 
 ## 1.1 User-API
 
@@ -973,4 +976,10 @@ URL für den Websocket: `/websocket`
 
 ---
 
-* Termine löschen cronjob
+### 2.1.12 Cronjob
+<details>
+<summary> Details </summary>
+
+Termine, die länger als zwei Wochen zurückliegen, werden jeden Tag um 0.00 Uhr gelöscht. Hierzu wird das Package <a href=https://pypi.org/project/django-crontab/>django-crontab</a> genutzt. Die Funktion cron_job() in der Datei cron in der adminApi wird durch diese Package geplant und filtert und löscht alle Termine, die der Bedingung (Startdatum älter als vierzehn Tage) entsprechen. <b>Wichtig: Django-crontabs funktioniert nicht unter Windows.</b>
+
+</details>
