@@ -1,11 +1,11 @@
-# Modelle zum Frontend der Blutspende-App
+# Frontend Modelle
 
 Bei dem Frontend handelt es sich wie üblich um die sog. Präsentationsebene, d. h. um die Ebene und Elemente, welche unmittelbar für die Nutzer:innen sichtbar sind. Hierfür wird detaillierte auf die Konzeptmodelle für die einzelnen Funktionen der App eingegangen.
 
-# Inhaltsverzeichnis
+## Inhaltsverzeichnis
 
-- [Modelle zum Frontend der Blutspende-App](#modelle-zum-frontend-der-blutspendeapp)
-- [Inhaltsverzeichnis](#inhaltsverzeichnis)
+- [Frontend Modelle](#frontend-modelle)
+  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [Konzeptmodelle Testen](#konzeptmodelle-testen)
     - [1. Onboarding](#1-onboarding)
     - [2. Navigation](#2-navigation)
@@ -27,19 +27,19 @@ Mit den Tests sollen reale und sinnvolle Aktionen von Nutzern in der App abgebil
 
 ### 1. Onboarding
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Test_Models/Onboarding.drawio.png" widgth=200>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Test_Models/Onboarding.drawio.png" widgth=200>
 
 Das Onboarding findet statt, wenn eine Nutzerin oder ein Nutzer die App zum ersten Mal startet. Dabei werden vier Informationsseiten angezeigt, wie zum Beispiel Informationen zu den Blutspenden am UKM. Ziel des Tests ist, die Verknüpfung zwischen den einzelnen Seiten und die Navigation über diese sicherzustellen. Wenn man das Onboarding vollständig durchlaufen hat, gelangt man zum Startbildschirm und der Test ist absolviert. Bei den weiteren Tests wird dieser Schritt durch die Funktion *init()* übersprungen.
 
 ### 2. Navigation
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Test_Models/Navigation.drawio.png" widgth=200>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Test_Models/Navigation.drawio.png" widgth=200>
 
 Nach dem Onboarding kann mit der App interagiert werden. Dabei gibt es vier Hauptseiten, die über die Navigationsbar erreichbar sind: den Startbildschirm, die Buchungsübersicht, die Kartenübersicht und die FAQ Übersicht. Dieser Test stellt sicher, dass von jeder Übersicht in jede beliebige andere Übersicht gewechselt werden kann. Die Pfeile sind nach den Definitionen der Navigationsaktionen benannt.
 
 ### 3 Buchungsprozess
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Test_Models/Buchungsprozess.drawio.png" widgth=200>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Test_Models/Buchungsprozess.drawio.png" widgth=200>
 
 Weil für das Testen des Buchungsprozesses mögliche Termine vorhanden sein müssen, handelt es sich bei dem Buchungsprozess um einen stark-dynamischen Prozess. Dieser wurde nicht implementiert, sondern manuell getestet.
 
@@ -47,25 +47,25 @@ Der Buchungsprozess ist der Kern der Blutspende-App. Dabei gibt es zwei Abfragen
 
 ### 4. Karte
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Test_Models/Karte.drawio.png" widgth=200>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Test_Models/Karte.drawio.png" widgth=200>
 
 Die Übersicht der Karte wird getestet, indem einmal das angezeigte 360° Bild ausgewählt wird. Dazu wird noch die Anzeige der Karte, sowie die Verlinkung zu Google Maps getestet, wo der richtige Eingang zum Unternehmen bereits als Zielort eingetragen sein soll. 
 
 ### 5. FAQ
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Test_Models/Faq.drawio.png" widgth=200>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Test_Models/Faq.drawio.png" widgth=200>
 
 Bei den FAQ sollen die Nutzer:innen häufig gestellte Fragen angezeigt bekommen, falls etwas unklar ist oder sich ein generelles Bild geschaffen werden möchte. Dabei soll maximal eine Antwort für eine entsprechende Frage angezeigt werden. Dementsprechend wird durch das Ausklappen einer weiteren Antwort die bisher angezeigt geschlossen. Auch durch das erneute Auswählen der gleichen Frage wird die Antwort wieder eingeklappt. Da die einzelnen Fragen durch das Admin-Interface definiert werden, wurden auch diese Tests nur manuell durchgeführt.
 
 ### 6. Nutzerdaten
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Test_Models/UserData.drawio.png" widgth=200>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Test_Models/UserData.drawio.png" widgth=200>
 
 Zu den Nutzerdaten gelangen die Nutzer:innen, indem das erweiterte Menu auswählt wird und dort die Nutzerdaten angeklickt werden. Auf der Seite werden der Name, das Geburtsdatum, das Geschlecht, die Telefonnummer, sowie der letzte Blutspendetermin angezeigt. Indem die Felder ausgewählt werden, können die gespeicherten Daten verändert werden. Wie auch schon bei dem Buchungsprozess werden dabei verschiedene Namen und Daten eingegeben, um auf die Funktionalität zu prüfen. So werden beispielsweise Angaben von Telefonnummern mit Slash oder einem Bindestrich getestet.
 
 ### 7. Impressum
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Test_Models/Impressum.drawio.png" widgth=200>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Test_Models/Impressum.drawio.png" widgth=200>
 
 Zuletzt wird auch die Impressums-Ansicht getestet. Diese kann über das gleiche Menu aufgerufen werden, wie die Nutzerdaten. Das Ziel ist, dass das Impressum vollständig und fehlerfrei angezeigt wird.
 

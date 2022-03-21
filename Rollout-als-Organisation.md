@@ -1,5 +1,16 @@
 # Rollout als Organisation
 
+## Inhaltsverzeichnis
+
+- [Rollout als Organisation](#rollout-als-organisation)
+  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
+  - [1. Grundsätzliches](#1-grundsätzliches)
+  - [2. Reihenfolge der Tätigkeiten](#2-reihenfolge-der-tätigkeiten)
+    - [2.1 Aufsetzen des Backendes](#21-aufsetzen-des-backendes)
+    - [2.2 Aufsetzen der Verwaltungsoberfläche](#22-aufsetzen-der-verwaltungsoberfläche)
+    - [2.3 Aufsetzen der Apps](#23-aufsetzen-der-apps)
+  - [3. Weitere Informationen](#3-weitere-informationen)
+
 ## 1. Grundsätzliches
 
 Bitte beachten Sie: Diese Softwareanwendungen wurden durch Studierende entwickelt und es wird keine Haftung übernommen. Ob und wie die Software verwendet werden kann, ist in der Lizenz festgehalten. Da auch andere Open Source Quellen verwendet werden, müssen außerdem diese jeweiligen Lizenzen beachtet werden.

@@ -42,16 +42,16 @@ Der <b>Onboarding Screen</b> dient in erster Linie dazu, die Nutzer:innen zu beg
 <table>
 <tr>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Onbordscreen_1.PNG" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Onbordscreen_1.PNG" width="200"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Onbordscreen_2.PNG" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Onbordscreen_2.PNG" width="200"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Onbordscreen_3.PNG" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Onbordscreen_3.PNG" width="200"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Onbordscreen_4.PNG" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Onbordscreen_4.PNG" width="200"/>
 </td>
 </tr>
 </table>
@@ -65,10 +65,10 @@ Der Homescreen ist der Startbildschirm der App und wird den Nutzer:innen nach de
 <table>
 <tr>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Homescreen_1.PNG" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Homescreen_1.PNG" width="200"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Homescreen_2.PNG" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Homescreen_2.PNG" width="200"/>
 </td>
 </tr>
 </table>
@@ -82,7 +82,7 @@ Durch die Navigationsanzeige können sich Nutzer:innen zum Startbildschirm, der 
 <table>
 <tr>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Navigationsanzeige_1.PNG" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Navigationsanzeige_1.PNG" width="200"/>
 </td>
 </tr>
 </table>
@@ -96,27 +96,27 @@ Die Terminbuchung stellt die Hauptfunktionalität der App dar. Nach dem Start de
 <table>
 <tr>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_1.PNG" width="150"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Terminbuchen_1.PNG" width="150"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_2.PNG" width="150"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Terminbuchen_2.PNG" width="150"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_3.PNG" width="150"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Terminbuchen_3.PNG" width="150"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_4.PNG" width="150"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Terminbuchen_4.PNG" width="150"/>
 </td>
 </tr>
 <tr>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_5.PNG" width="150"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Terminbuchen_5.PNG" width="150"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_6.PNG" width="150"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Terminbuchen_6.PNG" width="150"/>
 </td>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Terminbuchen_7.PNG" width="150"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Terminbuchen_7.PNG" width="150"/>
 </td>
 </tr>
 </table>
@@ -130,7 +130,7 @@ Die Kartenfunktion dient zur besseren Orientierung für die Blutspender:innen vo
 <table>
 <tr>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Karte_1.PNG" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Karte_1.PNG" width="200"/>
 </td>
 </tr>
 </table>
@@ -144,7 +144,7 @@ Das FAQ (Frequently Asked Questions) ist eine Sammlung häufig gestellter Fragen
 <table>
 <tr>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/FAQ_1.PNG" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/FAQ_1.PNG" width="200"/>
 </td>
 </tr>
 </table>
@@ -160,7 +160,7 @@ Dieser Abschnitt dient der Bearbeitung der persönlichen Daten. Die angegebenen 
 <table>
 <tr>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Sidemenu_1.PNG" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Sidemenu_1.PNG" width="200"/>
 </td>
 </tr>
 </table>
@@ -174,7 +174,7 @@ Das Impressum ist in erster Linie eine Kennzeichnung der Verantworlichen/Herausg
 <table>
 <tr>
 <td>
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Karte_1.PNG" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Karte_1.PNG" width="200"/>
 </td>
 </tr>
 </table>

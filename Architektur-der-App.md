@@ -1,5 +1,23 @@
 # Architektur der App
 
+## Inhaltsverzeichnis
+
+- [Architektur der App](#architektur-der-app)
+  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
+  - [1. Ordnerstruktur](#1-ordnerstruktur)
+    - [Flutter](#flutter)
+    - [Platform](#platform)
+    - [Sonstiges](#sonstiges)
+  - [2. Features](#2-features)
+    - [Feature `booking`](#feature-booking)
+    - [Feature `faq`](#feature-faq)
+    - [Feature `home`](#feature-home)
+    - [Feature `imprint`](#feature-imprint)
+    - [Feature `location`](#feature-location)
+    - [Feature `onboarding`](#feature-onboarding)
+    - [Feature `user_data`](#feature-user_data)
+  - [3. Datenebene](#3-datenebene)
+
 ## 1. Ordnerstruktur
 
 ### Flutter

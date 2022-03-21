@@ -19,7 +19,7 @@ In diesem Abschnitt wird die Verwaltungsoberfläche der Blutspende App für den 
 ## 1. Dashboard
 
 <p align="center">
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Dashboard_screen.png" width="1000"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Dashboard_screen.png" width="1000"/>
 </p>
 
 Das Dashboard der Verwaltungsoberfläche dient neben der Funktion als Home Seite, einen Überblick über den jeweiligen Tag und der folgenden Woche zu geben. Dafür werden auf der linken Seite alle Termine angezeigt, die von den Mitarbeitern der Blutspende-Einrichtung bestätigt wurden. Auf der rechten Seite des Dashboards finden sich die Auslastung des jeweiligen und des Folgetages und die Anzahl der Anfragen der nächsten Tage.
@@ -27,7 +27,7 @@ Das Dashboard der Verwaltungsoberfläche dient neben der Funktion als Home Seite
 ## 2. Anfragen
 
 <p align="center">
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Anfragen_screen.png" width="1000"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Anfragen_screen.png" width="1000"/>
 </p>
 
 Die Anfragen können über die Appbar oben erreicht werden unter dem Reiter "Anfragen". Wenn die Ansicht geöffnet wurde, können hier eingehende Terminanfragen bestätigt oder abgelehnt werden. Dafür werden auf der linken Seite zunächst alle Anfragen des an den jeweiligen Tag angezeigt und dann alle anderen. Um weitere Informationen über den Nutzer zu erfahren, kann auf die jeweilige Anfrage geklickt werden, um eine erweiterte Anzeige zu bieten. Parallel zum Erweitern der einzelnen Anfrage wird auf der rechten Seite ein Kalender angezeigt, für den jeweiligen Termintag und dessen Auslastung.
@@ -35,7 +35,7 @@ Die Anfragen können über die Appbar oben erreicht werden unter dem Reiter "Anf
 ## 3. Kalender
 
 <p align="center">
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Kalender_screen.png" width="1000"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Kalender_screen.png" width="1000"/>
 </p>
 
 Der Kalender kann auch über die Appbar oben erreicht werden unter dem Reiter "Kalender". Wenn dieser geöffnet wurde, kann hier die Termine des aktuellen Tages begutachtet werden und durch das Auswählen eines anderen Tages im Kalender oben rechts im Fenster auch jeder andere Tag. Zusätzlich können hier neue Termine ohne das Vorhandensein von Anfragen hinzugefügt und bereits gebuchte Termine bearbeitet werden.
@@ -60,7 +60,7 @@ Der Kalender bietet ebenso wie die Anfragenansicht eine Übersicht, aber nicht A
 ## 4. Arbeitszeiten
 
 <p align="center">
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Arbeitszeiten_screen.png" width="1000"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Arbeitszeiten_screen.png" width="1000"/>
 </p>
 
 Die Arbeitszeiten können über die Appbar oben erreicht werden unter dem Reiter "Arbeitszeiten". Nach dem Öffnen können hier die verfügbaren Termine erstellt, bearbeitet und gelöscht werden. Dies geschieht, indem der Nutzer oben die Wochenauswahl ausklappt, die gewünschte Woche auswählt und dann über die Aktionen im Fenster die Termine an seine Wünsche anpasst
@@ -112,7 +112,7 @@ Weitere Verwaltungsmöglichkeiten können über das "..." Icon erreicht werden. 
 ### 5.1. Einstellungen
 
 <p align="center">
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Settings_overview.png" width="300"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Settings_overview.png" width="300"/>
 </p>
 
 <p  align="center">Menu zur Auswahl der Einstellungen</p>
@@ -124,7 +124,7 @@ In den Einstellungen der Verwaltungsoberfläche können Sprachen, FAQs und Spend
 ### 5.2. Logbuch
 
 <p align="center">
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Logbuch_screen.png" width="1000"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Logbuch_screen.png" width="1000"/>
 </p>
 
 Im Logbuch finden sich Daten und Statistiken über die Spenden der jeweiligen Blutspende-Einrichtung. Zum Beispiel kann hier beobachtet werden, wie viele Spender zwischen 18 und 27 gespendet haben über die App. Diese Statistiken können oben auf der rechten Seite beobachtet werden.

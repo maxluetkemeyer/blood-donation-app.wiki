@@ -1,5 +1,5 @@
 # Installationsanweisung Verwaltungsoberfläche
-    
+
 Im Folgenden wird die Installation der Verwaltungsoberfläche erklärt, führen Sie die aufgeführten Schritte in der hier angegebenen Reihenfolge durch, anschließend können Sie eine Testversion der Verwaltungsoberfläche auf ihrem Rechner lokal ausführen und den Quellcode nach Ihrem Belieben einsehen und verändern. Eine Anleitung zur Benutzung der Verwaltungsoberfläche können Sie im Wiki in der 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-Verwaltungsoberfl%C3%A4che">Benutzeranleitung Verwaltungsoberfläche</a> finden.
 
@@ -7,11 +7,11 @@ Im Folgenden wird die Installation der Verwaltungsoberfläche erklärt, führen 
 
 - [Installationsanweisung Verwaltungsoberfläche](#installationsanweisung-verwaltungsoberfläche)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-  - [1. Den Quellcode über Git herunterladen](#1-den-quell-code-über-git-herunterladen)
-  - [2. Flutter installieren](#2-flutter-installieren)
-  - [3. Die passende IDE](#3-die-passende-ide)
-  - [4. Letzte Vorbereitungen](#4-letzte-vorbereitungen)
-  - [5. Starten der App](#5-starten-der-app)
+  - [1. Den Quellcode über Git herunterladen:](#1-den-quellcode-über-git-herunterladen)
+  - [2. Flutter installieren:](#2-flutter-installieren)
+  - [3. Die passende IDE:](#3-die-passende-ide)
+  - [4. Letzte Vorbereitungen:](#4-letzte-vorbereitungen)
+  - [5. Starten der App:](#5-starten-der-app)
 
 
 ## 1. Den Quellcode über Git herunterladen:

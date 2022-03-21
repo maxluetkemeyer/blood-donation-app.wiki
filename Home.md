@@ -1,19 +1,16 @@
-# Willkommen im Wiki der Blutspende-App!
-
 ## Inhaltsverzeichnis
 
-- [Willkommen im Wiki der Blutspende-App!](#willkommen-im-wiki-der-blutspende-app)
-  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-  - [1. Projektseminar: Hack Münster - Make Münster jovel!](#1-projektseminar-hack-münster---make-münster-jovel)
-    - [1.1. Motivation](#11-motivation)
-    - [1.2. Projektseminar und MÜNSTERHACK](#12-projektseminar-und-münsterhack)
-    - [1.3. Struktur der Dokumentation](#13-struktur-der-dokumentation)
-  - [2. Inhalte der Dokumentation](#2-inhalte-der-dokumentation)
-    - [2.1. Allgemein](#21-allgemein)
-    - [2.2. Frontend](#22-frontend)
-      - [2.2.1. App](#221-app)
-      - [2.2.2. Verwaltungsoberfläche](#222-verwaltungsoberfläche)
-    - [2.3. Backend](#23-backend)
+- [Inhaltsverzeichnis](#inhaltsverzeichnis)
+- [1. Projektseminar: Hack Münster - Make Münster jovel!](#1-projektseminar-hack-münster---make-münster-jovel)
+  - [1.1. Motivation](#11-motivation)
+  - [1.2. Projektseminar und MÜNSTERHACK](#12-projektseminar-und-münsterhack)
+  - [1.3. Struktur der Dokumentation](#13-struktur-der-dokumentation)
+- [2. Inhalte der Dokumentation](#2-inhalte-der-dokumentation)
+  - [2.1. Allgemein](#21-allgemein)
+  - [2.2. Frontend](#22-frontend)
+    - [2.2.1. App](#221-app)
+    - [2.2.2. Verwaltungsoberfläche](#222-verwaltungsoberfläche)
+  - [2.3. Backend](#23-backend)
 
 ## 1. Projektseminar: Hack Münster - Make Münster jovel!
 

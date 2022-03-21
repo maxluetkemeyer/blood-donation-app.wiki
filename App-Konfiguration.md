@@ -171,11 +171,11 @@ BLOOD-DONATION-APP
 
 
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/assets/images/logo_square.png" width="300"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/assets/images/logo_square.png" width="300"/>
 
 **logo.png**
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/assets/images/logo.jpeg" width="300"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/assets/images/logo.jpeg" width="300"/>
 
 </td>
 </tr>
@@ -268,7 +268,7 @@ final ThemeData lightTheme = ThemeData(
 </td>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_theme_before.png" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Screen_theme_before.png" width="200"/>
 
 </td>
 </tr>
@@ -290,7 +290,7 @@ final ThemeData lightTheme = ThemeData(
 </td>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_theme_after.png" width="200"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Screen_theme_after.png" width="200"/>
 
 </td>
 </tr>
@@ -306,8 +306,9 @@ So müssen für die Konfiguration des Backends die Konstanten API_ADDRESS und AP
 Das Admin-Frontend bildet neben dem User-Frontend unsere App aus der Sicht der tatsächlichen Nutzer. Dabei ist stellt das Admin-Frontend das Interface dar, welches Mitarbeiter benutzen, um Termine freizuschalten, Termine zu akzeptieren und die App selbst zu editieren. Wie das Admin-Interface funktioniert, wird im <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Handbuch-Benutzeranleitung-Admininterface">Handbuch: Benutzeranleitung Admininterface</a> erklärt
 
 ### 2.1 Settings
-
-<img  align="center"  src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Settings_overview.png" width="300"/>
+<p align="center">
+<img  src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Settings_overview.png" width="300"/>
+</p>
 
 Die "Settings" im Admin-Interface ermöglichen es, mobil und reibungslos neue FAQ- und Spenderfragen zu der App hinzuzufügen. Wie dies im exakten funktioniert, wird im Folgenden erklärt.
 
@@ -329,12 +330,12 @@ Die "Settings" im Admin-Interface ermöglichen es, mobil und reibungslos neue FA
 <tr>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_Faq_set.PNG" width="700"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Screen_Faq_set.PNG" width="700"/>
 
 </td>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_Faq_app.png" width="300"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Screen_Faq_app.png" width="300"/>
 
 </td>
 </tr>
@@ -379,12 +380,12 @@ Nachdem Änderungen an den Fragen durchgeführt wurden, MÜSSEN die Änderungen 
 <tr>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_Don_set.PNG" width="700"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Screen_Don_set.PNG" width="700"/>
 
 </td>
 <td>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/main/documentation/images/Screen_Don_app.png" width="300"/>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/main/documentation/images/Screen_Don_app.png" width="300"/>
 
 </td>
 </tr>

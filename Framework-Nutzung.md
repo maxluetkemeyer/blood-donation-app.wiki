@@ -2,7 +2,7 @@
 
 ## Inhaltsverzeichnis
 
-- [genutzte Frameworks](#genutzte-frameworks)
+- [Frameworks](#frameworks)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. Frontend](#1-frontend)
     - [1.1 Flutter](#11-flutter)
@@ -12,6 +12,7 @@
     - [2.2. Warum Django](#22-warum-django)
   - [3. Netzwerkarchitektur](#3-netzwerkarchitektur)
     - [3.1. Docker](#31-docker)
+    - [3.2. Warum Docker](#32-warum-docker)
 
 ## 1. Frontend
 

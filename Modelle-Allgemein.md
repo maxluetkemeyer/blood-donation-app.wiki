@@ -1,8 +1,8 @@
-# Modelle zur Blutspende-App
+# Modelle Allgemein
 
-# Inhaltsverzeichnis
-- [Modelle zur Blutspende-App](#modelle-zur-blutspendeapp)
-- [Inhaltsverzeichnis](#inhaltsverzeichnis)
+## Inhaltsverzeichnis
+- [Modelle Allgemein](#modelle-allgemein)
+  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [Einführung](#einführung)
   - [Prozessmodelle](#prozessmodelle)
   - [Frontendmodelle](#frontendmodelle)

@@ -1,10 +1,10 @@
-# Prozessmodelle zur Blutspende-App
+# Prozessmodelle
 
 In diesem Abschnitt soll es um die Prozesse der App gehen. Die Modelle dienen dazu, die Prozesse und insbesondere die Funktionalität der End-User App zu erläutern und in vereinfachter, chronologischer Abfolge darzustellen.
 
-# Inhaltsverzeichnis
-- [Prozessmodelle zur Blutspende-App](#prozessmodelle-zur-blutspendeapp)
-- [Inhaltsverzeichnis](#inhaltsverzeichnis)
+## Inhaltsverzeichnis
+- [Prozessmodelle](#prozessmodelle)
+  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. Gesamtfunktionalität](#1-gesamtfunktionalität)
   - [2. Buchungsprozess](#2-buchungsprozess)
   - [Weitere Modelle](#weitere-modelle)
@@ -15,9 +15,9 @@ Im Folgenden wird auf die Funktionsweise der End-User App eingegangen. Dabei wir
 
 <br>
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Process_Models/Gesamtfunktionalitaet1.png" alt="Gesamtfunktionalität-1">
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Process_Models/Gesamtfunktionalitaet1.png" alt="Gesamtfunktionalität-1">
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Process_Models/Gesamtfunktionalitaet2.png" alt="Gesamtfunktionalität-2">
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Process_Models/Gesamtfunktionalitaet2.png" alt="Gesamtfunktionalität-2">
 
 <br>
 Nach Starten der App wird ein Empfangs-Screen angezeigt, der verschiedene interessante Informationen sowie dazu passende Bilder zeigt. Der User kann die einzelnen Elemente durchklicken und anschließend zum "Homescreen" springen.

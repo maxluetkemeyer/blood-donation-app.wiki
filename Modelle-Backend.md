@@ -1,13 +1,13 @@
-# Modelle zum Backend der Blutspende-App
+# Backend Modelle
 
 Das Backend ist das Gegenstück zum Frontend. Anders als beim Frontend hat das Backend weniger den Bezug zu den Nutzer:innen als viel mehr die Nähe zum System. Primär beschäftigt sich das Backend mit der Datenverarbeitung und -speicherung im Hintergrund unserer Blutspende-App.
 
 In dem Abschnitt zum Backend sollen vor allem das Verbindungsmodell der App thematisiert werden, welches die Abhängigkeiten einzelnen Layer der App erläutert. Des Weiteren werden sowohl die Datenmodelle (speziell das der FAQs, der Sicherheitsfragen und der Termindaten) und die Verwaltung der Terminkapazitäten, sowie die Buchungs- und Fragebearbeitung erläutert und mittels Modellen näher gebracht.
 
-# Inhaltsverzeichnis
+## Inhaltsverzeichnis
 
-- [Modelle zum Backend der Blutspende-App](#modelle-zum-backend-der-blutspendeapp)
-- [Inhaltsverzeichnis](#inhaltsverzeichnis)
+- [Backend Modelle](#backend-modelle)
+  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [Verbindungsmodell](#verbindungsmodell)
   - [Datenmodelle](#datenmodelle)
     - [1. FAQ](#1-faq)
@@ -21,7 +21,7 @@ In dem Abschnitt zum Backend sollen vor allem das Verbindungsmodell der App them
 
 ## Verbindungsmodell
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/Netzwerkarchitektur.png" alt="Netzwerkarchitektur-App" width=800>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Backend_Models/Netzwerkarchitektur.png" alt="Netzwerkarchitektur-App" width=800>
 
 <br>
 <br>
@@ -32,13 +32,13 @@ Die Kommunikation der Anwendungssysteme wird via REST-API zur Datenbank ermögli
 
 Das hier abgebildete Modell stellt das Datenmodell für die Termine dar. Im Folgenden wird immer mal wieder auf dieses Gesamtmodell hingewiesen.
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/Datenmodell.png" alt="Datenmodell" width=800>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Backend_Models/Datenmodell.png" alt="Datenmodell" width=800>
 
 <br>
 
 ### 1. FAQ
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/FAQ.png" alt="FAQ" width=800>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Backend_Models/FAQ.png" alt="FAQ" width=800>
 
 <br>
 <br>
@@ -47,7 +47,7 @@ Die FAQ (Freuquently Asked Questions) Items können in mehreren Sprachen abgespe
 
 ### 2. Sicherheitsfragen
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/Sicherheits-und-Spenderfragen.png" alt="Sicherheits- und Spenderfragen" width=800>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Backend_Models/Sicherheits-und-Spenderfragen.png" alt="Sicherheits- und Spenderfragen" width=800>
 
 <br>
 <br>
@@ -56,7 +56,7 @@ Die Sicherheitsfragen, die im Buchungsprozess verwendet werden, verhalten sich �
 
 ### 3. Termindaten
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/Terminbuchung.png" alt="Terminbuchung" width=800>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Backend_Models/Terminbuchung.png" alt="Terminbuchung" width=800>
 
 <br>
 <br>
@@ -80,7 +80,7 @@ Der Termin beinhaltet Attribute wie ID, den Startzeitpunkt und die Dauer. Zu ein
 
 ## Terminkapazitätsverwaltung
 
-<img src="https://github.com/maxluetkemeyer/blood-donation-app/blob/documentation/documentation/images/Backend_Models/Kapazitaeten.png" alt="Kapazitäten" width=800>
+<img src="https://raw.githubusercontent.com/maxluetkemeyer/blood-donation-app/documentation/documentation/images/Backend_Models/Kapazitaeten.png" alt="Kapazitäten" width=800>
 
 <br>
 <br>

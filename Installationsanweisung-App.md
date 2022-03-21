@@ -1,4 +1,4 @@
- # Installationsanweisung App
+# Installationsanweisung App
 
 Im Folgenden wird die Installation der App erklärt, führen Sie die aufgeführten Schritte in der hier angegebenen Reihenfolge durch, anschließend können Sie auf ihrem Rechner lokal eine Testversion der App ausführen und den Quellcode nach Ihrem Belieben einsehen und verändern. Eine Anleitung zur Benutzung der App können Sie im Wiki in der 
 <a href=https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-App>Benutzeranleitung App</a> finden.
@@ -7,12 +7,12 @@ Im Folgenden wird die Installation der App erklärt, führen Sie die aufgeführt
 
 - [Installationsanweisung App](#installationsanweisung-app)
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
-  - [1. Den Quellcode von Git herunterladen](#1-den-quell-code-von-git-herunterladen)
-  - [2. Android-Studio installieren](#2-android-studio-installieren)
-  - [3. Flutter installieren](#3-flutter-installieren)
-  - [4. Die passende IDE](#4-die-passende-ide)
-  - [5. Letzte Vorbereitungen](#5-letzte-vorbereitungen)
-  - [6. Starten der App](#6-starten-der-app)
+  - [1. Den Quellcode von Git herunterladen:](#1-den-quellcode-von-git-herunterladen)
+  - [2. Android-Studio installieren:](#2-android-studio-installieren)
+  - [3. Flutter installieren:](#3-flutter-installieren)
+  - [4. Die passende IDE:](#4-die-passende-ide)
+  - [5. Letzte Vorbereitungen:](#5-letzte-vorbereitungen)
+  - [6. Starten der App:](#6-starten-der-app)
    
 ## 1. Den Quellcode von Git herunterladen:
             

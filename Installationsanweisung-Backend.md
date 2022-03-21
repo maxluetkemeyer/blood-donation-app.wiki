@@ -18,9 +18,9 @@ Im Folgenden können Sie nun nachlesen, wie Sie das Backend auf ihrem System ins
   - [Inhaltsverzeichnis](#inhaltsverzeichnis)
   - [1. Installation von Python](#1-installation-von-python)
   - [2. Installation von Docker](#2-installation-von-docker)
-  - [3. Starten des gesamten Backendes](#3-starten-des-gesamten-backends)
+  - [3. Starten des gesamten Backendes](#3-starten-des-gesamten-backendes)
   - [4. Starten der User-API](#4-starten-der-user-api)
-  - [5. Starten der Admin-API](#4-starten-der-admin-api)
+  - [5. Starten der Admin-API](#5-starten-der-admin-api)
 
 ## 1. Installation von Python
 Da das Backend mit dem Framework Django erstellt wurde und somit in der Programmiersprache Python geschrieben ist, muss zunächst diese Sprache installiert werden. Hierzu sollte die Version 3.10.1 installiert werden, da diese bei der Entwicklung genutzt wurde und bei der Nutzung einer neueren Version eventuell Konflikte mit den benutzten Packages auftreten könnten. Die Installationsdatei kann <a href=https://www.python.org/downloads/>hier</a> heruntergeladen werden, anschließend müssen Sie den Schritten folgen, die von Ihnen während der Installation verlangt werden. Wenn Sie sich weiter zum Framework Django informieren wollen, können Sie dieses in der <a href=https://docs.djangoproject.com/en/4.0/>offiziellen Dokumentation</a> oder im Wiki unter der <a href=https://github.com/maxluetkemeyer/blood-donation-app/wiki/Framework-Nutzung>Framework Nutzung</a> tun.

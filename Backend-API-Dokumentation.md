@@ -1,3 +1,32 @@
+# Backend API Dokumentation
+
+## Inhaltsverzeichnis
+
+- [Backend API Dokumentation](#backend-api-dokumentation)
+  - [Inhaltsverzeichnis](#inhaltsverzeichnis)
+- [1. Endpunkte](#1-endpunkte)
+  - [1.1 User-API](#11-user-api)
+    - [1.1.1 Freie Termine anzeigen](#111-freie-termine-anzeigen)
+    - [1.1.2 Termin buchen](#112-termin-buchen)
+    - [1.1.3 Terminstatus anzeigen](#113-terminstatus-anzeigen)
+    - [1.1.4 Termin stornieren](#114-termin-stornieren)
+    - [1.1.5 FAQ-Fragen anzeigen](#115-faq-fragen-anzeigen)
+    - [1.1.6 Spenderfragen anzeigen](#116-spenderfragen-anzeigen)
+  - [1.2 Admin-API](#12-admin-api)
+    - [1.2.1 Termin erstellen](#121-termin-erstellen)
+    - [1.2.2 Kapazitäten erstellen](#122-kapazitäten-erstellen)
+    - [1.2.3 Spenderfragen erstellen](#123-spenderfragen-erstellen)
+    - [1.2.4 FAQ-Fragen erstellen](#124-faq-fragen-erstellen)
+    - [1.2.5 Alle Termine anzeigen](#125-alle-termine-anzeigen)
+    - [1.2.6 Alle Kapazitäten anzeigen](#126-alle-kapazitäten-anzeigen)
+    - [1.2.7 Termin bearbeiten](#127-termin-bearbeiten)
+    - [1.2.8 Termin löschen](#128-termin-löschen)
+    - [1.2.9 Neue Termine abfragen](#129-neue-termine-abfragen)
+    - [1.2.10 Alle FAQ-Fragen abfragen](#1210-alle-faq-fragen-abfragen)
+    - [1.2.11 Alle Spenderfragen abfragen](#1211-alle-spenderfragen-abfragen)
+    - [1.2.12 Statistik abfragen](#1212-statistik-abfragen)
+    - [1.2.12 Cronjob](#1212-cronjob)
+
 # 1. Endpunkte
 
 Auf dieser Seite sind alle Endpunkte des Backends dokumentiert. 
@@ -214,11 +243,11 @@ successful
 
 </details>
 
-## 2.1 Admin-API
+## 1.2 Admin-API
 
 URL für den Websocket: `/websocket`
 
-### 2.1.1 Termin erstellen
+### 1.2.1 Termin erstellen
 <details>
 <summary> Details </summary>
 
@@ -273,7 +302,7 @@ URL für den Websocket: `/websocket`
 
 </details>
 
-### 2.1.2 Kapazitäten erstellen
+### 1.2.2 Kapazitäten erstellen
 <details>
 <summary> Details </summary>
 
@@ -335,7 +364,7 @@ URL für den Websocket: `/websocket`
 
 </details>
 
-### 2.1.3 Spenderfragen erstellen
+### 1.2.3 Spenderfragen erstellen
 <details>
 <summary> Details </summary>
 
@@ -427,7 +456,7 @@ URL für den Websocket: `/websocket`
 
 </details>
 
-### 2.1.4 FAQ-Fragen erstellen
+### 1.2.4 FAQ-Fragen erstellen
 <details>
 <summary> Details </summary>
 
@@ -518,7 +547,7 @@ URL für den Websocket: `/websocket`
 
 </details>
 
-### 2.1.5 Alle Termine anzeigen
+### 1.2.5 Alle Termine anzeigen
 <details>
 <summary> Details </summary>
 
@@ -573,7 +602,7 @@ URL für den Websocket: `/websocket`
 
 </details>
 
-### 2.1.6 Alle Kapazitäten anzeigen
+### 1.2.6 Alle Kapazitäten anzeigen
 <details>
 <summary> Details </summary>
 
@@ -619,7 +648,7 @@ URL für den Websocket: `/websocket`
 ```
 </details>
 
-### 2.1.7 Termin bearbeiten
+### 1.2.7 Termin bearbeiten
 <details>
 <summary> Details </summary>
 
@@ -679,7 +708,7 @@ URL für den Websocket: `/websocket`
 
 </details>
 
-### 2.1.8 Termin löschen
+### 1.2.8 Termin löschen
 <details>
 <summary> Details </summary>
 
@@ -715,7 +744,7 @@ URL für den Websocket: `/websocket`
 
 </details>
 
-### 2.1.9 Neue Termine abfragen
+### 1.2.9 Neue Termine abfragen
 <details>
 <summary> Details </summary>
 
@@ -793,7 +822,7 @@ URL für den Websocket: `/websocket`
 
 </details>
 
-### 2.1.10 Alle FAQ-Fragen abfragen
+### 1.2.10 Alle FAQ-Fragen abfragen
 <details>
 <summary> Details </summary>
 
@@ -858,7 +887,7 @@ URL für den Websocket: `/websocket`
 </details>
 
 
-### 2.1.11 Alle Spenderfragen abfragen
+### 1.2.11 Alle Spenderfragen abfragen
 <details>
 <summary> Details </summary>
 
@@ -922,7 +951,7 @@ URL für den Websocket: `/websocket`
 
 </details>
 
-### 2.1.12 Statistik abfragen
+### 1.2.12 Statistik abfragen
 <details>
 <summary> Details </summary>
 
@@ -976,7 +1005,7 @@ URL für den Websocket: `/websocket`
 
 ---
 
-### 2.1.12 Cronjob
+### 1.2.12 Cronjob
 <details>
 <summary> Details </summary>
 
