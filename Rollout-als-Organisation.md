@@ -1,5 +1,4 @@
 # Rollout als Organisation
-___
 
 ## 1. Grundsätzliches
 
