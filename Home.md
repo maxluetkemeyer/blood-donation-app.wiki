@@ -77,9 +77,9 @@ Um einen möglichst schlüssigen Überblick über das gesamte Projekt zu erhalte
 
 Ein Einblick in die Funktionalitäten des Frontends der App:
 
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-App">Benutzeranleitung-App:</a> Die Bedienungsanleitung für alle Endnutzer:innen der App. Wie werden Termine gebucht? Wo finde ich weitere Funktionalitäten?
-
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-App">Installationsanweisung-App:</a> Der beste Weg um den Quellcode der App zu installieren. Dieser Schritt wird benötigt, bevor Anpassungen durchgeführt werden können.
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-App">Benutzeranleitung-App:</a> Die Bedienungsanleitung für alle Endnutzer:innen der App. Wie werden Termine gebucht? Wo finde ich weitere Funktionalitäten?
 
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Architektur-der-App">App-Architektur:</a> Hier werden die einzelnen Teile der App auf Entwickler:innen Ebene erläutert.
 
@@ -89,9 +89,9 @@ Ein Einblick in die Funktionalitäten des Frontends der App:
 
 Ein Einblick in die Funktionalitäten des Frontends der Verwaltungsoberfläche:
 
-<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-Verwaltungsoberfl%C3%A4che">Benutzeranleitung-Verwaltungsoberfläche:</a> Eine Anleitung wie Termine, Sprachen und Fragen in der Verwaltungsoberfläche gemanagt werden können. 
-
 <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che">Installationsanweisung-Verwaltungsoberfläche:</a> Zur Verwendung der Verwaltungsoberfläche muss diese installiert werden.
+
+<a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Benutzeranleitung-Verwaltungsoberfl%C3%A4che">Benutzeranleitung-Verwaltungsoberfläche:</a> Eine Anleitung wie Termine, Sprachen und Fragen in der Verwaltungsoberfläche gemanagt werden können. 
 
 ### 2.3. Backend
 
