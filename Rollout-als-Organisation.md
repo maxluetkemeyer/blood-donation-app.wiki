@@ -40,7 +40,7 @@ docker-compose down
 
 Als Erstes müssen im Code der Verwaltungsoberfläche die Konstanten für das Backend gesetzt werden, dann kann das Projekt als Webseite kompiliert werden und zum Schluss intern als Webseite bereitgestellt werden.
 
-Für die Code-Konfiguration kann der <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che">Installationsanleitung für die Verwaltungsoberfläche"</a> folgen. Bei der Konfiguration muss nun die WEBSOCKETURL auf den Docker Container der Admin zeigen, je nachdem wie sie in dem docker-compose file eingestellt ist (hier Port 5002). Ist die Anpassung abgeschlossen, kann das Projekt kompiliert werden.
+Für die Code-Konfiguration kann der <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che">Installationsanleitung für die Verwaltungsoberfläche</a> folgen. Bei der Konfiguration muss nun die WEBSOCKETURL auf den Docker Container der Admin zeigen, je nachdem wie sie in dem docker-compose file eingestellt ist (hier Port 5002). Ist die Anpassung abgeschlossen, kann das Projekt kompiliert werden.
 ```
 flutter build web --release
 ```
