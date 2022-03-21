@@ -1,8 +1,6 @@
 # Rollout als Organisation
 ___
 
-//TODO: Links zu installationsanweisungen
-
 ## 1. Grundsätzliches
 
 Bitte beachten Sie: Diese Softwareanwendungen wurden durch Studierende entwickelt und es wird keine Haftung übernommen. Ob und wie die Software verwendet werden kann, ist in der Lizenz festgehalten. Da auch andere Open Source Quellen verwendet werden, müssen außerdem diese jeweiligen Lizenzen beachtet werden.
@@ -42,7 +40,7 @@ docker-compose down
 
 Als Erstes müssen im Code der Verwaltungsoberfläche die Konstanten für das Backend gesetzt werden, dann kann das Projekt als Webseite kompiliert werden und zum Schluss intern als Webseite bereitgestellt werden.
 
-Für die Code-Konfiguration kann der "Installationsanleitung für die Verwaltungsoberfläche" folgen. Bei der Konfiguration muss nun die WEBSOCKETURL auf den Docker Container der Admin zeigen, je nachdem wie sie in dem docker-compose file eingestellt ist (hier Port 5002). Ist die Anpassung abgeschlossen, kann das Projekt kompiliert werden.
+Für die Code-Konfiguration kann der <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-Verwaltungsoberfl%C3%A4che">Installationsanleitung für die Verwaltungsoberfläche"</a> folgen. Bei der Konfiguration muss nun die WEBSOCKETURL auf den Docker Container der Admin zeigen, je nachdem wie sie in dem docker-compose file eingestellt ist (hier Port 5002). Ist die Anpassung abgeschlossen, kann das Projekt kompiliert werden.
 ```
 flutter build web --release
 ```
@@ -56,7 +54,7 @@ https://docs.nginx.com/nginx/admin-guide/web-server/web-server/
 
 Auch hier müssen erst im Code der App Konstanten angepasst werden, danach können dann die Apps kompiliert werden. Die Android-App kann auf jedem Gerät erstellt werden, jedoch ist für die iOS-Version ein Computer mit macOS erforderlich.
 
-Für die Anpassung der kann auch hier einfach der "Installationsanleitung für die App" gefolgt werden. Der API_TOKEN muss der gleiche sein, wie in der Konfiguration des Backendes. Die API_ADDRESS muss aus dem Internet erreichbar sein, dazu muss die Firewall den passenden Port durchlassen (Hier der Port des nginx reverse-proxy, also 5000) und es muss eine öffentliche IP-Adresse/ Domain sein.
+Für die Anpassung der kann auch hier einfach der <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Installationsanweisung-App">Installationsanleitung für die App</a> gefolgt werden. Der API_TOKEN muss der gleiche sein, wie in der Konfiguration des Backendes. Die API_ADDRESS muss aus dem Internet erreichbar sein, dazu muss die Firewall den passenden Port durchlassen (Hier der Port des nginx reverse-proxy, also 5000) und es muss eine öffentliche IP-Adresse/ Domain sein.
 
 Das App-Icon wird mit dem Packet *flutter_launcher_icons* gesetzt:<br>
 https://pub.dev/packages/flutter_launcher_icons<br>
