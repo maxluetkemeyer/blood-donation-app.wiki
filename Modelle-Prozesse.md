@@ -9,7 +9,7 @@ In diesem Abschnitt soll es um die Prozesse der App gehen. Die Modelle dienen da
   - [2. Buchungsprozess](#2-buchungsprozess)
   - [Weitere Modelle](#weitere-modelle)
 
-___
+
 ## 1. Gesamtfunktionalität
 Im Folgenden wird auf die Funktionsweise der End-User App eingegangen. Dabei wird sich am BPMN Modell orientiert. Genaue Beschreibungen zur Bedienung der App sind im Handbuch "Bedienungsanleitung App" zu finden.
 
