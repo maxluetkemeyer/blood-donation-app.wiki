@@ -9,7 +9,7 @@
   - [Backendmodelle](#backendmodelle)
   - [Verweise zu den genannten Seiten](#verweise-zu-den-genannten-seiten)
 
-___
+
 ## Einführung
 
 Die folgenden Seiten sollen über die von uns erstellten Modelle informieren. Es soll ein Einblick in unsere Arbeitsweise geben, um Gedankengänge und Herangehensweisen besser nachvollziehen zu können.
@@ -41,7 +41,7 @@ In dem Abschnitt zum Backend sollen vor allem das Verbindungsmodell der App them
 
 > Weitere Details und Grafiken zu den einzelnen Modellen finden Sie hier: <a href="https://github.com/maxluetkemeyer/blood-donation-app/wiki/Modelle-Backend">Backendmodelle</a>
 
-___
+
 ## Verweise zu den genannten Seiten
 
 Um einen detaillierten Überblick zu den jeweiligen angesprochenen Modellen zu erhalten, wählen Sie einfach eine der folgenden Seiten aus:
